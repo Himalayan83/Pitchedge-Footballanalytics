@@ -1,0 +1,39 @@
+name: PitchEdge Daily Sync & Self-Learning
+
+on:
+  schedule:
+    # 06:00 UTC = 07:00 MEZ (Morgendliches Datenbank-Update)
+    - cron: '0 6 * * *'
+    # 22:45 UTC = 23:45 MEZ (Post-Matchday-Audit nach Abend-/CL-Spielen)
+    - cron: '45 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-learn:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Python 3.11 einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Daten aktualisieren, Prognosen berechnen & Lern-Engine ausführen
+        run: python scripts/update_database.py
+
+      - name: Änderungen automatisch speichern & veröffentlichen
+        run: |
+          git config user.name "PitchEdge Bot"
+          git config user.email "bot@pitchedge.local"
+          git add database.json data/history.json LEARNING_REPORT.md
+          if git diff --staged --quiet; then
+            echo "Keine Änderungen vorhanden."
+          else
+            git commit -m "Auto-Update $(date -u +'%Y-%m-%d %H:%M UTC'): Sync & Learning Audit"
+            git push
+          fi
