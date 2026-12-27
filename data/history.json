@@ -38,7 +38,287 @@
     }
   },
   "team_residuals": {},
-  "locked_predictions": {},
+  "locked_predictions": {
+    "espn_eng.1_401878736": {
+      "league_id": "pl",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "locked_at": "2026-12-27T12:10:02Z",
+      "basis": {
+        "elo_home": 1620.3,
+        "elo_away": 1731.0,
+        "form_home": "",
+        "form_away": "",
+        "fatigue_home": false,
+        "fatigue_away": false,
+        "ft": {
+          "home": 0.2288,
+          "draw": 0.2234,
+          "away": 0.5478,
+          "over25": 0.6898,
+          "btts": 0.673,
+          "xg_home": 1.378,
+          "xg_away": 2.183,
+          "top_scores": [
+            {
+              "score": "1:1",
+              "prob": 0.095
+            },
+            {
+              "score": "1:2",
+              "prob": 0.0935
+            },
+            {
+              "score": "1:3",
+              "prob": 0.068
+            }
+          ]
+        },
+        "ht": {
+          "home": 0.213,
+          "draw": 0.3732,
+          "away": 0.4139,
+          "xg_home": 0.607,
+          "xg_away": 0.961,
+          "over05": 0.7915
+        },
+        "scorers": {
+          "home": [],
+          "away": []
+        }
+      },
+      "adaptive": {
+        "elo_home": 1620.3,
+        "elo_away": 1731.0,
+        "form_home": "",
+        "form_away": "",
+        "fatigue_home": false,
+        "fatigue_away": false,
+        "ft": {
+          "home": 0.2054,
+          "draw": 0.2176,
+          "away": 0.577,
+          "over25": 0.6873,
+          "btts": 0.6601,
+          "xg_home": 1.302,
+          "xg_away": 2.246,
+          "top_scores": [
+            {
+              "score": "1:2",
+              "prob": 0.0947
+            },
+            {
+              "score": "1:1",
+              "prob": 0.0936
+            },
+            {
+              "score": "0:2",
+              "prob": 0.0727
+            }
+          ]
+        },
+        "ht": {
+          "home": 0.1972,
+          "draw": 0.3703,
+          "away": 0.4325,
+          "xg_home": 0.573,
+          "xg_away": 0.988,
+          "over05": 0.7901
+        },
+        "scorers": {
+          "home": [],
+          "away": []
+        }
+      },
+      "audited": false
+    },
+    "espn_eng.1_401879195": {
+      "league_id": "pl",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "locked_at": "2026-12-27T12:10:02Z",
+      "basis": {
+        "elo_home": 1582.8,
+        "elo_away": 1672.5,
+        "form_home": "",
+        "form_away": "",
+        "fatigue_home": false,
+        "fatigue_away": false,
+        "ft": {
+          "home": 0.2884,
+          "draw": 0.2631,
+          "away": 0.4485,
+          "over25": 0.5761,
+          "btts": 0.6077,
+          "xg_home": 1.316,
+          "xg_away": 1.682,
+          "top_scores": [
+            {
+              "score": "1:1",
+              "prob": 0.1226
+            },
+            {
+              "score": "1:2",
+              "prob": 0.0929
+            },
+            {
+              "score": "2:1",
+              "prob": 0.0727
+            }
+          ]
+        },
+        "ht": {
+          "home": 0.2424,
+          "draw": 0.4168,
+          "away": 0.3408,
+          "xg_home": 0.579,
+          "xg_away": 0.74,
+          "over05": 0.7326
+        },
+        "scorers": {
+          "home": [],
+          "away": []
+        }
+      },
+      "adaptive": {
+        "elo_home": 1582.8,
+        "elo_away": 1672.5,
+        "form_home": "",
+        "form_away": "",
+        "fatigue_home": false,
+        "fatigue_away": false,
+        "ft": {
+          "home": 0.2631,
+          "draw": 0.2607,
+          "away": 0.4762,
+          "over25": 0.5706,
+          "btts": 0.5974,
+          "xg_home": 1.243,
+          "xg_away": 1.731,
+          "top_scores": [
+            {
+              "score": "1:1",
+              "prob": 0.1221
+            },
+            {
+              "score": "1:2",
+              "prob": 0.0952
+            },
+            {
+              "score": "0:2",
+              "prob": 0.0766
+            }
+          ]
+        },
+        "ht": {
+          "home": 0.226,
+          "draw": 0.4167,
+          "away": 0.3572,
+          "xg_home": 0.547,
+          "xg_away": 0.761,
+          "over05": 0.7296
+        },
+        "scorers": {
+          "home": [],
+          "away": []
+        }
+      },
+      "audited": false
+    },
+    "espn_eng.1_401878735": {
+      "league_id": "pl",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "locked_at": "2026-12-27T12:10:02Z",
+      "basis": {
+        "elo_home": 1586.7,
+        "elo_away": 1892.0,
+        "form_home": "",
+        "form_away": "",
+        "fatigue_home": false,
+        "fatigue_away": false,
+        "ft": {
+          "home": 0.0577,
+          "draw": 0.1218,
+          "away": 0.8205,
+          "over25": 0.7485,
+          "btts": 0.5314,
+          "xg_home": 0.799,
+          "xg_away": 3.137,
+          "top_scores": [
+            {
+              "score": "0:3",
+              "prob": 0.102
+            },
+            {
+              "score": "0:2",
+              "prob": 0.0976
+            },
+            {
+              "score": "1:3",
+              "prob": 0.0815
+            }
+          ]
+        },
+        "ht": {
+          "home": 0.0861,
+          "draw": 0.2938,
+          "away": 0.6201,
+          "xg_home": 0.352,
+          "xg_away": 1.38,
+          "over05": 0.8231
+        },
+        "scorers": {
+          "home": [],
+          "away": []
+        }
+      },
+      "adaptive": {
+        "elo_home": 1586.7,
+        "elo_away": 1892.0,
+        "form_home": "",
+        "form_away": "",
+        "fatigue_home": false,
+        "fatigue_away": false,
+        "ft": {
+          "home": 0.0497,
+          "draw": 0.1124,
+          "away": 0.8379,
+          "over25": 0.755,
+          "btts": 0.5136,
+          "xg_home": 0.755,
+          "xg_away": 3.227,
+          "top_scores": [
+            {
+              "score": "0:3",
+              "prob": 0.1063
+            },
+            {
+              "score": "0:2",
+              "prob": 0.0988
+            },
+            {
+              "score": "0:4",
+              "prob": 0.0858
+            }
+          ]
+        },
+        "ht": {
+          "home": 0.0782,
+          "draw": 0.2849,
+          "away": 0.6369,
+          "xg_home": 0.332,
+          "xg_away": 1.42,
+          "over05": 0.8266
+        },
+        "scorers": {
+          "home": [],
+          "away": []
+        }
+      },
+      "audited": false
+    }
+  },
   "audited_matches": [],
   "previous_day_probs": {
     "oldb_ucl_87494": {
