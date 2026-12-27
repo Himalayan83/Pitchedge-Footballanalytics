@@ -1,0 +1,875 @@
+{
+  "schema_version": "3.1",
+  "params": {
+    "ucl": {
+      "home_adv": 1.12,
+      "rho": -0.11,
+      "ht_share": 0.44
+    },
+    "bl1": {
+      "home_adv": 1.15,
+      "rho": -0.1,
+      "ht_share": 0.45
+    },
+    "bl2": {
+      "home_adv": 1.14,
+      "rho": -0.1,
+      "ht_share": 0.44
+    },
+    "pl": {
+      "home_adv": 1.14,
+      "rho": -0.11,
+      "ht_share": 0.44
+    },
+    "laliga": {
+      "home_adv": 1.16,
+      "rho": -0.12,
+      "ht_share": 0.43
+    },
+    "seriea": {
+      "home_adv": 1.13,
+      "rho": -0.12,
+      "ht_share": 0.43
+    },
+    "ligue1": {
+      "home_adv": 1.15,
+      "rho": -0.11,
+      "ht_share": 0.44
+    }
+  },
+  "team_residuals": {},
+  "locked_predictions": {},
+  "audited_matches": [],
+  "previous_day_probs": {
+    "oldb_ucl_87494": {
+      "home": 0.5255,
+      "draw": 0.2144,
+      "away": 0.2601,
+      "over25": 0.7527,
+      "btts": 0.7316,
+      "xg_home": 2.321,
+      "xg_away": 1.622,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.085
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0813
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0689
+        }
+      ]
+    },
+    "oldb_ucl_87478": {
+      "home": 0.6192,
+      "draw": 0.1785,
+      "away": 0.2023,
+      "over25": 0.8367,
+      "btts": 0.7771,
+      "xg_home": 2.915,
+      "xg_away": 1.695,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.0724
+        },
+        {
+          "score": "3:1",
+          "prob": 0.0704
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0614
+        }
+      ]
+    },
+    "oldb_ucl_87479": {
+      "home": 0.5903,
+      "draw": 0.2007,
+      "away": 0.209,
+      "over25": 0.759,
+      "btts": 0.7168,
+      "xg_home": 2.508,
+      "xg_away": 1.48,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.0867
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0767
+        },
+        {
+          "score": "3:1",
+          "prob": 0.0724
+        }
+      ]
+    },
+    "oldb_ucl_87480": {
+      "home": 0.6029,
+      "draw": 0.1804,
+      "away": 0.2167,
+      "over25": 0.8449,
+      "btts": 0.7904,
+      "xg_home": 2.911,
+      "xg_away": 1.777,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.07
+        },
+        {
+          "score": "3:1",
+          "prob": 0.068
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0622
+        }
+      ]
+    },
+    "oldb_ucl_87481": {
+      "home": 0.3194,
+      "draw": 0.2106,
+      "away": 0.47,
+      "over25": 0.8,
+      "btts": 0.7807,
+      "xg_home": 1.938,
+      "xg_away": 2.347,
+      "top_scores": [
+        {
+          "score": "1:2",
+          "prob": 0.0738
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0715
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0698
+        }
+      ]
+    },
+    "oldb_ucl_87482": {
+      "home": 0.5877,
+      "draw": 0.1889,
+      "away": 0.2234,
+      "over25": 0.8196,
+      "btts": 0.7717,
+      "xg_home": 2.744,
+      "xg_away": 1.708,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.0755
+        },
+        {
+          "score": "3:1",
+          "prob": 0.0691
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0645
+        }
+      ]
+    },
+    "oldb_ucl_87483": {
+      "home": 0.387,
+      "draw": 0.2214,
+      "away": 0.3916,
+      "over25": 0.7702,
+      "btts": 0.7623,
+      "xg_home": 2.025,
+      "xg_away": 2.037,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.079
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0734
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0725
+        }
+      ]
+    },
+    "oldb_ucl_87484": {
+      "home": 0.3938,
+      "draw": 0.2555,
+      "away": 0.3507,
+      "over25": 0.6264,
+      "btts": 0.6528,
+      "xg_home": 1.667,
+      "xg_away": 1.565,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1144
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0859
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0807
+        }
+      ]
+    },
+    "oldb_ucl_87485": {
+      "home": 0.5178,
+      "draw": 0.2214,
+      "away": 0.2608,
+      "over25": 0.7255,
+      "btts": 0.7111,
+      "xg_home": 2.215,
+      "xg_away": 1.554,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.0884
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0882
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0685
+        }
+      ]
+    },
+    "oldb_ucl_87486": {
+      "home": 0.3314,
+      "draw": 0.2239,
+      "away": 0.4448,
+      "over25": 0.752,
+      "btts": 0.7452,
+      "xg_home": 1.821,
+      "xg_away": 2.116,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.0836
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0797
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0726
+        }
+      ]
+    },
+    "oldb_ucl_87487": {
+      "home": 0.2964,
+      "draw": 0.2417,
+      "away": 0.4619,
+      "over25": 0.6663,
+      "btts": 0.6758,
+      "xg_home": 1.515,
+      "xg_away": 1.918,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1042
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0901
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0711
+        }
+      ]
+    },
+    "oldb_ucl_87488": {
+      "home": 0.165,
+      "draw": 0.2277,
+      "away": 0.6073,
+      "over25": 0.5896,
+      "btts": 0.562,
+      "xg_home": 1.0,
+      "xg_away": 2.06,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1073
+        },
+        {
+          "score": "0:2",
+          "prob": 0.0997
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0996
+        }
+      ]
+    },
+    "oldb_ucl_87489": {
+      "home": 0.3321,
+      "draw": 0.2137,
+      "away": 0.4541,
+      "over25": 0.7921,
+      "btts": 0.7761,
+      "xg_home": 1.947,
+      "xg_away": 2.276,
+      "top_scores": [
+        {
+          "score": "1:2",
+          "prob": 0.0741
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0723
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0722
+        }
+      ]
+    },
+    "oldb_ucl_87490": {
+      "home": 0.4277,
+      "draw": 0.2599,
+      "away": 0.3124,
+      "over25": 0.5991,
+      "btts": 0.6288,
+      "xg_home": 1.685,
+      "xg_away": 1.417,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1192
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0905
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0761
+        }
+      ]
+    },
+    "oldb_ucl_87491": {
+      "home": 0.3039,
+      "draw": 0.299,
+      "away": 0.3971,
+      "over25": 0.4471,
+      "btts": 0.5132,
+      "xg_home": 1.135,
+      "xg_away": 1.33,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1425
+        },
+        {
+          "score": "0:0",
+          "prob": 0.0992
+        },
+        {
+          "score": "0:1",
+          "prob": 0.099
+        }
+      ]
+    },
+    "oldb_ucl_87492": {
+      "home": 0.5332,
+      "draw": 0.212,
+      "away": 0.2549,
+      "over25": 0.7585,
+      "btts": 0.7344,
+      "xg_home": 2.36,
+      "xg_away": 1.622,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.0845
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0795
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0685
+        }
+      ]
+    },
+    "oldb_ucl_87493": {
+      "home": 0.4526,
+      "draw": 0.2334,
+      "away": 0.3139,
+      "over25": 0.7073,
+      "btts": 0.7092,
+      "xg_home": 2.004,
+      "xg_away": 1.656,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.0949
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0857
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0709
+        }
+      ]
+    },
+    "oldb_ucl_87495": {
+      "home": 0.4776,
+      "draw": 0.2697,
+      "away": 0.2527,
+      "over25": 0.5292,
+      "btts": 0.5637,
+      "xg_home": 1.648,
+      "xg_away": 1.147,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1283
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0952
+        },
+        {
+          "score": "1:0",
+          "prob": 0.088
+        }
+      ]
+    },
+    "oldb_bl1_83273": {
+      "home": 0.5994,
+      "draw": 0.2083,
+      "away": 0.1924,
+      "over25": 0.7008,
+      "btts": 0.6618,
+      "xg_home": 2.338,
+      "xg_away": 1.287,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.094
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0885
+        },
+        {
+          "score": "3:1",
+          "prob": 0.0733
+        }
+      ]
+    },
+    "oldb_bl1_83275": {
+      "home": 0.6293,
+      "draw": 0.1867,
+      "away": 0.184,
+      "over25": 0.777,
+      "btts": 0.7165,
+      "xg_home": 2.676,
+      "xg_away": 1.44,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.0846
+        },
+        {
+          "score": "3:1",
+          "prob": 0.0755
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0696
+        }
+      ]
+    },
+    "oldb_bl1_83277": {
+      "home": 0.5584,
+      "draw": 0.2095,
+      "away": 0.232,
+      "over25": 0.7417,
+      "btts": 0.7124,
+      "xg_home": 2.365,
+      "xg_away": 1.507,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.088
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0819
+        },
+        {
+          "score": "3:1",
+          "prob": 0.0694
+        }
+      ]
+    },
+    "oldb_bl1_83278": {
+      "home": 0.4285,
+      "draw": 0.235,
+      "away": 0.3365,
+      "over25": 0.7008,
+      "btts": 0.7062,
+      "xg_home": 1.926,
+      "xg_away": 1.697,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.0961
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0842
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0741
+        }
+      ]
+    },
+    "oldb_bl1_83281": {
+      "home": 0.5726,
+      "draw": 0.2142,
+      "away": 0.2132,
+      "over25": 0.7027,
+      "btts": 0.6745,
+      "xg_home": 2.278,
+      "xg_away": 1.357,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.0931
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0899
+        },
+        {
+          "score": "3:1",
+          "prob": 0.0707
+        }
+      ]
+    },
+    "oldb_bl1_83274": {
+      "home": 0.4752,
+      "draw": 0.2387,
+      "away": 0.2861,
+      "over25": 0.6649,
+      "btts": 0.6714,
+      "xg_home": 1.944,
+      "xg_away": 1.482,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1032
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0911
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0695
+        }
+      ]
+    },
+    "oldb_bl1_83276": {
+      "home": 0.594,
+      "draw": 0.2146,
+      "away": 0.1914,
+      "over25": 0.6734,
+      "btts": 0.6406,
+      "xg_home": 2.245,
+      "xg_away": 1.228,
+      "top_scores": [
+        {
+          "score": "2:1",
+          "prob": 0.0962
+        },
+        {
+          "score": "1:1",
+          "prob": 0.0943
+        },
+        {
+          "score": "2:0",
+          "prob": 0.0784
+        }
+      ]
+    },
+    "oldb_bl1_83279": {
+      "home": 0.279,
+      "draw": 0.2332,
+      "away": 0.4878,
+      "over25": 0.6831,
+      "btts": 0.6833,
+      "xg_home": 1.503,
+      "xg_away": 2.02,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.0987
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0906
+        },
+        {
+          "score": "2:2",
+          "prob": 0.0681
+        }
+      ]
+    },
+    "oldb_bl1_83280": {
+      "home": 0.4561,
+      "draw": 0.2537,
+      "away": 0.2902,
+      "over25": 0.6054,
+      "btts": 0.6284,
+      "xg_home": 1.759,
+      "xg_away": 1.372,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.116
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0928
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0723
+        }
+      ]
+    },
+    "oldb_bl2_83760": {
+      "home": 0.5345,
+      "draw": 0.2402,
+      "away": 0.2253,
+      "over25": 0.6107,
+      "btts": 0.6117,
+      "xg_home": 1.946,
+      "xg_away": 1.211,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1104
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0977
+        },
+        {
+          "score": "2:0",
+          "prob": 0.0807
+        }
+      ]
+    },
+    "oldb_bl2_83766": {
+      "home": 0.3776,
+      "draw": 0.2725,
+      "away": 0.3498,
+      "over25": 0.5468,
+      "btts": 0.5918,
+      "xg_home": 1.466,
+      "xg_away": 1.404,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1284
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0856
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0819
+        }
+      ]
+    },
+    "oldb_bl2_83752": {
+      "home": 0.5107,
+      "draw": 0.2436,
+      "away": 0.2457,
+      "over25": 0.6162,
+      "btts": 0.6239,
+      "xg_home": 1.906,
+      "xg_away": 1.277,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1111
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0963
+        },
+        {
+          "score": "2:0",
+          "prob": 0.0754
+        }
+      ]
+    },
+    "oldb_bl2_83753": {
+      "home": 0.2519,
+      "draw": 0.2487,
+      "away": 0.4994,
+      "over25": 0.6005,
+      "btts": 0.6145,
+      "xg_home": 1.264,
+      "xg_away": 1.845,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1146
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0961
+        },
+        {
+          "score": "0:2",
+          "prob": 0.076
+        }
+      ]
+    },
+    "oldb_bl2_83765": {
+      "home": 0.3431,
+      "draw": 0.2435,
+      "away": 0.4134,
+      "over25": 0.6667,
+      "btts": 0.6813,
+      "xg_home": 1.632,
+      "xg_away": 1.803,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1044
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0855
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0774
+        }
+      ]
+    },
+    "oldb_bl2_83762": {
+      "home": 0.3391,
+      "draw": 0.2575,
+      "away": 0.4034,
+      "over25": 0.6074,
+      "btts": 0.6367,
+      "xg_home": 1.496,
+      "xg_away": 1.645,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1171
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0876
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0796
+        }
+      ]
+    },
+    "oldb_bl2_83755": {
+      "home": 0.4444,
+      "draw": 0.2353,
+      "away": 0.3203,
+      "over25": 0.6946,
+      "btts": 0.6997,
+      "xg_home": 1.948,
+      "xg_away": 1.64,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.0973
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0862
+        },
+        {
+          "score": "1:2",
+          "prob": 0.0725
+        }
+      ]
+    },
+    "oldb_bl2_83756": {
+      "home": 0.3973,
+      "draw": 0.2775,
+      "away": 0.3252,
+      "over25": 0.5234,
+      "btts": 0.5725,
+      "xg_home": 1.465,
+      "xg_away": 1.306,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.1318
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0877
+        },
+        {
+          "score": "1:0",
+          "prob": 0.0798
+        }
+      ]
+    },
+    "oldb_bl2_83757": {
+      "home": 0.4396,
+      "draw": 0.2752,
+      "away": 0.2852,
+      "over25": 0.518,
+      "btts": 0.5625,
+      "xg_home": 1.544,
+      "xg_away": 1.204,
+      "top_scores": [
+        {
+          "score": "1:1",
+          "prob": 0.131
+        },
+        {
+          "score": "2:1",
+          "prob": 0.0919
+        },
+        {
+          "score": "1:0",
+          "prob": 0.087
+        }
+      ]
+    }
+  },
+  "snapshots": [],
+  "audit_log": []
+}

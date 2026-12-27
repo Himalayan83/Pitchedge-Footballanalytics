@@ -1,0 +1,6441 @@
+{
+  "schema_version": "3.1",
+  "generated_at": "2026-12-27T10:58:27Z",
+  "season": "2026/27",
+  "learning_summary": {
+    "total_audited": 0,
+    "newly_audited": 0,
+    "basis_brier": null,
+    "adaptive_brier": null,
+    "note": "0 neue Spiele ausgewertet (gesamt: 0)."
+  },
+  "audit_log": [],
+  "audited_matches": [],
+  "leagues": {
+    "ucl": {
+      "id": "ucl",
+      "name": "UEFA Champions League",
+      "source": "OpenLigaDB",
+      "current_round_label": "6.Spieltag",
+      "params_adaptive": {
+        "home_adv": 1.12,
+        "rho": -0.11,
+        "ht_share": 0.44
+      },
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Real Madrid",
+          "played": 6,
+          "won": 6,
+          "draw": 0,
+          "lost": 0,
+          "gf": 22,
+          "ga": 10,
+          "pts": 18,
+          "gf_per_game": 3.667,
+          "ga_per_game": 1.667,
+          "form": ""
+        },
+        {
+          "rank": 2,
+          "team": "FC Barcelona",
+          "played": 6,
+          "won": 5,
+          "draw": 0,
+          "lost": 1,
+          "gf": 20,
+          "ga": 8,
+          "pts": 15,
+          "gf_per_game": 3.333,
+          "ga_per_game": 1.333,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": "Paris St. Germain",
+          "played": 6,
+          "won": 4,
+          "draw": 2,
+          "lost": 0,
+          "gf": 23,
+          "ga": 8,
+          "pts": 14,
+          "gf_per_game": 3.833,
+          "ga_per_game": 1.333,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": "Como 1907",
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 20,
+          "ga": 6,
+          "pts": 13,
+          "gf_per_game": 3.333,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": "Real Betis",
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 10,
+          "ga": 6,
+          "pts": 13,
+          "gf_per_game": 1.667,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 6,
+          "team": "Borussia Dortmund",
+          "played": 6,
+          "won": 4,
+          "draw": 1,
+          "lost": 1,
+          "gf": 10,
+          "ga": 7,
+          "pts": 13,
+          "gf_per_game": 1.667,
+          "ga_per_game": 1.167,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": "FC Liverpool",
+          "played": 6,
+          "won": 4,
+          "draw": 0,
+          "lost": 2,
+          "gf": 18,
+          "ga": 12,
+          "pts": 12,
+          "gf_per_game": 3.0,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 8,
+          "team": "Sporting CP",
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "gf": 10,
+          "ga": 6,
+          "pts": 11,
+          "gf_per_game": 1.667,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": "FC Arsenal",
+          "played": 6,
+          "won": 3,
+          "draw": 2,
+          "lost": 1,
+          "gf": 11,
+          "ga": 8,
+          "pts": 11,
+          "gf_per_game": 1.833,
+          "ga_per_game": 1.333,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": "Aston Villa",
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 13,
+          "ga": 8,
+          "pts": 10,
+          "gf_per_game": 2.167,
+          "ga_per_game": 1.333,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": "Manchester City",
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 15,
+          "ga": 11,
+          "pts": 10,
+          "gf_per_game": 2.5,
+          "ga_per_game": 1.833,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": "Galatasaray Istanbul",
+          "played": 6,
+          "won": 3,
+          "draw": 1,
+          "lost": 2,
+          "gf": 12,
+          "ga": 12,
+          "pts": 10,
+          "gf_per_game": 2.0,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": "Inter Mailand",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 11,
+          "ga": 8,
+          "pts": 9,
+          "gf_per_game": 1.833,
+          "ga_per_game": 1.333,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": "FC Porto",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 9,
+          "ga": 8,
+          "pts": 9,
+          "gf_per_game": 1.5,
+          "ga_per_game": 1.333,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": "FC Brügge",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 12,
+          "ga": 12,
+          "pts": 9,
+          "gf_per_game": 2.0,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 16,
+          "team": "Villarreal CF",
+          "played": 6,
+          "won": 3,
+          "draw": 0,
+          "lost": 3,
+          "gf": 13,
+          "ga": 16,
+          "pts": 9,
+          "gf_per_game": 2.167,
+          "ga_per_game": 2.667,
+          "form": ""
+        },
+        {
+          "rank": 17,
+          "team": "Fenerbahçe SK",
+          "played": 6,
+          "won": 2,
+          "draw": 3,
+          "lost": 1,
+          "gf": 9,
+          "ga": 13,
+          "pts": 9,
+          "gf_per_game": 1.5,
+          "ga_per_game": 2.167,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": "FC Bayern München",
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 16,
+          "ga": 12,
+          "pts": 8,
+          "gf_per_game": 2.667,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 19,
+          "team": "Atletico Madrid",
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 7,
+          "ga": 6,
+          "pts": 8,
+          "gf_per_game": 1.167,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 20,
+          "team": "Manchester United FC",
+          "played": 6,
+          "won": 2,
+          "draw": 2,
+          "lost": 2,
+          "gf": 11,
+          "ga": 11,
+          "pts": 8,
+          "gf_per_game": 1.833,
+          "ga_per_game": 1.833,
+          "form": ""
+        },
+        {
+          "rank": 21,
+          "team": "Shakhtar Donetsk",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 7,
+          "ga": 5,
+          "pts": 7,
+          "gf_per_game": 1.167,
+          "ga_per_game": 0.833,
+          "form": ""
+        },
+        {
+          "rank": 22,
+          "team": "LASK",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 12,
+          "ga": 12,
+          "pts": 7,
+          "gf_per_game": 2.0,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 23,
+          "team": "VfB Stuttgart",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 7,
+          "ga": 7,
+          "pts": 7,
+          "gf_per_game": 1.167,
+          "ga_per_game": 1.167,
+          "form": ""
+        },
+        {
+          "rank": 24,
+          "team": "Viking",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 12,
+          "ga": 14,
+          "pts": 7,
+          "gf_per_game": 2.0,
+          "ga_per_game": 2.333,
+          "form": ""
+        },
+        {
+          "rank": 25,
+          "team": "SSC Napoli ",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 10,
+          "ga": 14,
+          "pts": 7,
+          "gf_per_game": 1.667,
+          "ga_per_game": 2.333,
+          "form": ""
+        },
+        {
+          "rank": 26,
+          "team": "RB Leipzig",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 9,
+          "ga": 13,
+          "pts": 7,
+          "gf_per_game": 1.5,
+          "ga_per_game": 2.167,
+          "form": ""
+        },
+        {
+          "rank": 27,
+          "team": "Lille OSC",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 7,
+          "ga": 11,
+          "pts": 7,
+          "gf_per_game": 1.167,
+          "ga_per_game": 1.833,
+          "form": ""
+        },
+        {
+          "rank": 28,
+          "team": "FK Bodö/Glimt",
+          "played": 6,
+          "won": 2,
+          "draw": 1,
+          "lost": 3,
+          "gf": 5,
+          "ga": 13,
+          "pts": 7,
+          "gf_per_game": 0.833,
+          "ga_per_game": 2.167,
+          "form": ""
+        },
+        {
+          "rank": 29,
+          "team": "AS Rom",
+          "played": 6,
+          "won": 1,
+          "draw": 3,
+          "lost": 2,
+          "gf": 12,
+          "ga": 10,
+          "pts": 6,
+          "gf_per_game": 2.0,
+          "ga_per_game": 1.667,
+          "form": ""
+        },
+        {
+          "rank": 30,
+          "team": "RC Lens",
+          "played": 6,
+          "won": 2,
+          "draw": 0,
+          "lost": 4,
+          "gf": 9,
+          "ga": 19,
+          "pts": 6,
+          "gf_per_game": 1.5,
+          "ga_per_game": 3.167,
+          "form": ""
+        },
+        {
+          "rank": 31,
+          "team": "PSV Eindhoven",
+          "played": 6,
+          "won": 1,
+          "draw": 2,
+          "lost": 3,
+          "gf": 5,
+          "ga": 10,
+          "pts": 5,
+          "gf_per_game": 0.833,
+          "ga_per_game": 1.667,
+          "form": ""
+        },
+        {
+          "rank": 32,
+          "team": "Slavia Prag",
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 10,
+          "ga": 13,
+          "pts": 4,
+          "gf_per_game": 1.667,
+          "ga_per_game": 2.167,
+          "form": ""
+        },
+        {
+          "rank": 33,
+          "team": "AEK Athen",
+          "played": 6,
+          "won": 1,
+          "draw": 1,
+          "lost": 4,
+          "gf": 8,
+          "ga": 15,
+          "pts": 4,
+          "gf_per_game": 1.333,
+          "ga_per_game": 2.5,
+          "form": ""
+        },
+        {
+          "rank": 34,
+          "team": "Feyenoord Rotterdam",
+          "played": 6,
+          "won": 1,
+          "draw": 0,
+          "lost": 5,
+          "gf": 6,
+          "ga": 15,
+          "pts": 3,
+          "gf_per_game": 1.0,
+          "ga_per_game": 2.5,
+          "form": ""
+        },
+        {
+          "rank": 35,
+          "team": "Sabah",
+          "played": 6,
+          "won": 1,
+          "draw": 0,
+          "lost": 5,
+          "gf": 7,
+          "ga": 18,
+          "pts": 3,
+          "gf_per_game": 1.167,
+          "ga_per_game": 3.0,
+          "form": ""
+        },
+        {
+          "rank": 36,
+          "team": "Slovan Bratislava",
+          "played": 6,
+          "won": 0,
+          "draw": 0,
+          "lost": 6,
+          "gf": 1,
+          "ga": 22,
+          "pts": 0,
+          "gf_per_game": 0.167,
+          "ga_per_game": 3.667,
+          "form": ""
+        }
+      ],
+      "top_scorers": [
+        {
+          "name": "Kylian Mbappé",
+          "goals": 8
+        },
+        {
+          "name": "E. Haaland",
+          "goals": 6
+        },
+        {
+          "name": "S. Guirassy",
+          "goals": 5
+        },
+        {
+          "name": "Raphinha",
+          "goals": 5
+        },
+        {
+          "name": "Tasos Douvikas",
+          "goals": 5
+        },
+        {
+          "name": "D. Malen",
+          "goals": 5
+        },
+        {
+          "name": "E. Demirovic",
+          "goals": 4
+        },
+        {
+          "name": "O. Dembélé",
+          "goals": 4
+        },
+        {
+          "name": "H. Kane",
+          "goals": 4
+        },
+        {
+          "name": "Aleksei Batrakov",
+          "goals": 4
+        },
+        {
+          "name": "Luis Suárez",
+          "goals": 4
+        },
+        {
+          "name": "N. Tresoldi",
+          "goals": 3
+        },
+        {
+          "name": "Nicolas Jackson",
+          "goals": 3
+        },
+        {
+          "name": "F. Valverde",
+          "goals": 3
+        },
+        {
+          "name": "A. Ueda",
+          "goals": 3
+        },
+        {
+          "name": "K. Adeyemi",
+          "goals": 3
+        },
+        {
+          "name": "L. Yamal",
+          "goals": 3
+        },
+        {
+          "name": "A. Mac Allister",
+          "goals": 3
+        },
+        {
+          "name": "F. Torres",
+          "goals": 3
+        },
+        {
+          "name": "Lucas Torreira",
+          "goals": 3
+        },
+        {
+          "name": "M. Olise",
+          "goals": 3
+        },
+        {
+          "name": "M. Cunha",
+          "goals": 3
+        },
+        {
+          "name": "F. Thauvin",
+          "goals": 3
+        },
+        {
+          "name": "Nicolò Tresoldi",
+          "goals": 3
+        },
+        {
+          "name": "Lautaro Martínez",
+          "goals": 3
+        }
+      ],
+      "matches": [
+        {
+          "id": "oldb_ucl_87494",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T20:00:00Z",
+          "home": "LASK",
+          "away": "Fenerbahçe SK",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 2,
+          "ht_home": 0,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "M. Guendouzi",
+              "minute": 26,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Samuel Adeniran",
+              "minute": 58,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Greenwood",
+              "minute": 76,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Christoph Lang",
+              "minute": 83,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5255,
+              "draw": 0.2144,
+              "away": 0.2601,
+              "over25": 0.7527,
+              "btts": 0.7316,
+              "xg_home": 2.321,
+              "xg_away": 1.622,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.085
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0813
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0689
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4056,
+              "draw": 0.3562,
+              "away": 0.2383,
+              "xg_home": 1.021,
+              "xg_away": 0.714,
+              "over05": 0.8236
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5255,
+              "draw": 0.2144,
+              "away": 0.2601,
+              "over25": 0.7527,
+              "btts": 0.7316,
+              "xg_home": 2.321,
+              "xg_away": 1.622,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.085
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0813
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0689
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4056,
+              "draw": 0.3562,
+              "away": 0.2383,
+              "xg_home": 1.021,
+              "xg_away": 0.714,
+              "over05": 0.8236
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87478",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T17:45:00Z",
+          "home": "Villarreal CF",
+          "away": "Sabah",
+          "finished": true,
+          "ft_home": 4,
+          "ft_away": 2,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Ayoze Pérez",
+              "minute": 10,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Ayoze Pérez",
+              "minute": 12,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Veljko Simic",
+              "minute": 27,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Steve Solvet",
+              "minute": 65,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Pape Gueye",
+              "minute": 71,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Georges Mikautadze",
+              "minute": 95,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.6192,
+              "draw": 0.1785,
+              "away": 0.2023,
+              "over25": 0.8367,
+              "btts": 0.7771,
+              "xg_home": 2.915,
+              "xg_away": 1.695,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0724
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0704
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0614
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4759,
+              "draw": 0.3179,
+              "away": 0.2062,
+              "xg_home": 1.283,
+              "xg_away": 0.746,
+              "over05": 0.8685
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.6192,
+              "draw": 0.1785,
+              "away": 0.2023,
+              "over25": 0.8367,
+              "btts": 0.7771,
+              "xg_home": 2.915,
+              "xg_away": 1.695,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0724
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0704
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0614
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4759,
+              "draw": 0.3179,
+              "away": 0.2062,
+              "xg_home": 1.283,
+              "xg_away": 0.746,
+              "over05": 0.8685
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87479",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T17:45:00Z",
+          "home": "Viking",
+          "away": "Feyenoord Rotterdam",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 2,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Kristoffer Askildsen",
+              "minute": 13,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Peter Christiansen",
+              "minute": 19,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Givairo Read",
+              "minute": 25,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Gianni Stensness",
+              "minute": 77,
+              "is_penalty": false
+            },
+            {
+              "scorer": "L. Valente",
+              "minute": 87,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5903,
+              "draw": 0.2007,
+              "away": 0.209,
+              "over25": 0.759,
+              "btts": 0.7168,
+              "xg_home": 2.508,
+              "xg_away": 1.48,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0867
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0767
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0724
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4484,
+              "draw": 0.3468,
+              "away": 0.2048,
+              "xg_home": 1.103,
+              "xg_away": 0.651,
+              "over05": 0.8269
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5903,
+              "draw": 0.2007,
+              "away": 0.209,
+              "over25": 0.759,
+              "btts": 0.7168,
+              "xg_home": 2.508,
+              "xg_away": 1.48,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0867
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0767
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0724
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4484,
+              "draw": 0.3468,
+              "away": 0.2048,
+              "xg_home": 1.103,
+              "xg_away": 0.651,
+              "over05": 0.8269
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87480",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "home": "FC Barcelona",
+          "away": "Manchester City",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "F. Lopez",
+              "minute": 34,
+              "is_penalty": false
+            },
+            {
+              "scorer": "E. Haaland",
+              "minute": 73,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Raphinha",
+              "minute": 78,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.6029,
+              "draw": 0.1804,
+              "away": 0.2167,
+              "over25": 0.8449,
+              "btts": 0.7904,
+              "xg_home": 2.911,
+              "xg_away": 1.777,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.07
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.068
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0622
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4657,
+              "draw": 0.3174,
+              "away": 0.2168,
+              "xg_home": 1.281,
+              "xg_away": 0.782,
+              "over05": 0.8729
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.6029,
+              "draw": 0.1804,
+              "away": 0.2167,
+              "over25": 0.8449,
+              "btts": 0.7904,
+              "xg_home": 2.911,
+              "xg_away": 1.777,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.07
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.068
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0622
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4657,
+              "draw": 0.3174,
+              "away": 0.2168,
+              "xg_home": 1.281,
+              "xg_away": 0.782,
+              "over05": 0.8729
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87481",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "home": "Aston Villa",
+          "away": "Paris St. Germain",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Leon Goretzka",
+              "minute": 35,
+              "is_penalty": false
+            },
+            {
+              "scorer": "W. Pacho",
+              "minute": 89,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3194,
+              "draw": 0.2106,
+              "away": 0.47,
+              "over25": 0.8,
+              "btts": 0.7807,
+              "xg_home": 1.938,
+              "xg_away": 2.347,
+              "top_scores": [
+                {
+                  "score": "1:2",
+                  "prob": 0.0738
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0715
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0698
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2802,
+              "draw": 0.345,
+              "away": 0.3748,
+              "xg_home": 0.853,
+              "xg_away": 1.033,
+              "over05": 0.8483
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3194,
+              "draw": 0.2106,
+              "away": 0.47,
+              "over25": 0.8,
+              "btts": 0.7807,
+              "xg_home": 1.938,
+              "xg_away": 2.347,
+              "top_scores": [
+                {
+                  "score": "1:2",
+                  "prob": 0.0738
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0715
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0698
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2802,
+              "draw": 0.345,
+              "away": 0.3748,
+              "xg_home": 0.853,
+              "xg_away": 1.033,
+              "over05": 0.8483
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87482",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "home": "FC Bayern München",
+          "away": "Slavia Prag",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 5,
+          "ht_home": 1,
+          "ht_away": 3,
+          "goals": [
+            {
+              "scorer": "H. Ito",
+              "minute": 5,
+              "is_penalty": false
+            },
+            {
+              "scorer": "David Jurásek",
+              "minute": 19,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Oskar Kubiak",
+              "minute": 40,
+              "is_penalty": false
+            },
+            {
+              "scorer": "David Jurásek",
+              "minute": 46,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Lennart Karl",
+              "minute": 49,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Oskar Kubiak",
+              "minute": 64,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Olise",
+              "minute": 76,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Miralem Sulejmani",
+              "minute": 78,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5877,
+              "draw": 0.1889,
+              "away": 0.2234,
+              "over25": 0.8196,
+              "btts": 0.7717,
+              "xg_home": 2.744,
+              "xg_away": 1.708,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0755
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0691
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0645
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4528,
+              "draw": 0.328,
+              "away": 0.2192,
+              "xg_home": 1.207,
+              "xg_away": 0.752,
+              "over05": 0.859
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5877,
+              "draw": 0.1889,
+              "away": 0.2234,
+              "over25": 0.8196,
+              "btts": 0.7717,
+              "xg_home": 2.744,
+              "xg_away": 1.708,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0755
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0691
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0645
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4528,
+              "draw": 0.328,
+              "away": 0.2192,
+              "xg_home": 1.207,
+              "xg_away": 0.752,
+              "over05": 0.859
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87483",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "home": "SSC Napoli ",
+          "away": "FC Brügge",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "Rasmus Højlund",
+              "minute": 10,
+              "is_penalty": false
+            },
+            {
+              "scorer": "N. Tresoldi",
+              "minute": 37,
+              "is_penalty": false
+            },
+            {
+              "scorer": "de Bruyne",
+              "minute": 81,
+              "is_penalty": true
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.387,
+              "draw": 0.2214,
+              "away": 0.3916,
+              "over25": 0.7702,
+              "btts": 0.7623,
+              "xg_home": 2.025,
+              "xg_away": 2.037,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.079
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0734
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0725
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3201,
+              "draw": 0.3569,
+              "away": 0.323,
+              "xg_home": 0.891,
+              "xg_away": 0.896,
+              "over05": 0.8325
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.387,
+              "draw": 0.2214,
+              "away": 0.3916,
+              "over25": 0.7702,
+              "btts": 0.7623,
+              "xg_home": 2.025,
+              "xg_away": 2.037,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.079
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0734
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0725
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3201,
+              "draw": 0.3569,
+              "away": 0.323,
+              "xg_home": 0.891,
+              "xg_away": 0.896,
+              "over05": 0.8325
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87484",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "home": "AS Rom",
+          "away": "Sporting CP",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 0,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3938,
+              "draw": 0.2555,
+              "away": 0.3507,
+              "over25": 0.6264,
+              "btts": 0.6528,
+              "xg_home": 1.667,
+              "xg_away": 1.565,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1144
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0859
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0807
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3119,
+              "draw": 0.4028,
+              "away": 0.2853,
+              "xg_home": 0.733,
+              "xg_away": 0.689,
+              "over05": 0.7588
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3938,
+              "draw": 0.2555,
+              "away": 0.3507,
+              "over25": 0.6264,
+              "btts": 0.6528,
+              "xg_home": 1.667,
+              "xg_away": 1.565,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1144
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0859
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0807
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3119,
+              "draw": 0.4028,
+              "away": 0.2853,
+              "xg_home": 0.733,
+              "xg_away": 0.689,
+              "over05": 0.7588
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87485",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "home": "Manchester United FC",
+          "away": "RB Leipzig",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Mason Mount",
+              "minute": 33,
+              "is_penalty": false
+            },
+            {
+              "scorer": "R. Baku",
+              "minute": 63,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5178,
+              "draw": 0.2214,
+              "away": 0.2608,
+              "over25": 0.7255,
+              "btts": 0.7111,
+              "xg_home": 2.215,
+              "xg_away": 1.554,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0884
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0882
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0685
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3981,
+              "draw": 0.3653,
+              "away": 0.2366,
+              "xg_home": 0.975,
+              "xg_away": 0.684,
+              "over05": 0.8097
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5178,
+              "draw": 0.2214,
+              "away": 0.2608,
+              "over25": 0.7255,
+              "btts": 0.7111,
+              "xg_home": 2.215,
+              "xg_away": 1.554,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0884
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0882
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0685
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3981,
+              "draw": 0.3653,
+              "away": 0.2366,
+              "xg_home": 0.975,
+              "xg_away": 0.684,
+              "over05": 0.8097
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87486",
+          "round": 6,
+          "kickoff_utc": "2026-12-08T20:00:00Z",
+          "home": "AEK Athen",
+          "away": "Galatasaray Istanbul",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 3,
+          "ht_home": 1,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "L. Jovic",
+              "minute": 25,
+              "is_penalty": true
+            },
+            {
+              "scorer": "Lucas Torreira",
+              "minute": 42,
+              "is_penalty": false
+            },
+            {
+              "scorer": "B. Yilmaz",
+              "minute": 49,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Vital Zina Kats",
+              "minute": 66,
+              "is_penalty": false
+            },
+            {
+              "scorer": "B. Yilmaz",
+              "minute": 69,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Vital Zina Kats",
+              "minute": 90,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3314,
+              "draw": 0.2239,
+              "away": 0.4448,
+              "over25": 0.752,
+              "btts": 0.7452,
+              "xg_home": 1.821,
+              "xg_away": 2.116,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0836
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0797
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0726
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2837,
+              "draw": 0.3617,
+              "away": 0.3545,
+              "xg_home": 0.801,
+              "xg_away": 0.931,
+              "over05": 0.8231
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3314,
+              "draw": 0.2239,
+              "away": 0.4448,
+              "over25": 0.752,
+              "btts": 0.7452,
+              "xg_home": 1.821,
+              "xg_away": 2.116,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0836
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0797
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0726
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2837,
+              "draw": 0.3617,
+              "away": 0.3545,
+              "xg_home": 0.801,
+              "xg_away": 0.931,
+              "over05": 0.8231
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87487",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T17:45:00Z",
+          "home": "Real Betis",
+          "away": "Como 1907",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 0,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.2964,
+              "draw": 0.2417,
+              "away": 0.4619,
+              "over25": 0.6663,
+              "btts": 0.6758,
+              "xg_home": 1.515,
+              "xg_away": 1.918,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1042
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0901
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0711
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2548,
+              "draw": 0.3878,
+              "away": 0.3575,
+              "xg_home": 0.667,
+              "xg_away": 0.844,
+              "over05": 0.7793
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.2964,
+              "draw": 0.2417,
+              "away": 0.4619,
+              "over25": 0.6663,
+              "btts": 0.6758,
+              "xg_home": 1.515,
+              "xg_away": 1.918,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1042
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0901
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0711
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2548,
+              "draw": 0.3878,
+              "away": 0.3575,
+              "xg_home": 0.667,
+              "xg_away": 0.844,
+              "over05": 0.7793
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87488",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T17:45:00Z",
+          "home": "Slovan Bratislava",
+          "away": "Shakhtar Donetsk",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 3,
+          "ht_home": 0,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "Alisson Santana",
+              "minute": 4,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Marlon Gomes",
+              "minute": 55,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Luca Meirelles",
+              "minute": 59,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.165,
+              "draw": 0.2277,
+              "away": 0.6073,
+              "over25": 0.5896,
+              "btts": 0.562,
+              "xg_home": 1.0,
+              "xg_away": 2.06,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1073
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.0997
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0996
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1626,
+              "draw": 0.3951,
+              "away": 0.4422,
+              "xg_home": 0.44,
+              "xg_away": 0.907,
+              "over05": 0.74
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.165,
+              "draw": 0.2277,
+              "away": 0.6073,
+              "over25": 0.5896,
+              "btts": 0.562,
+              "xg_home": 1.0,
+              "xg_away": 2.06,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1073
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.0997
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0996
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1626,
+              "draw": 0.3951,
+              "away": 0.4422,
+              "xg_home": 0.44,
+              "xg_away": 0.907,
+              "over05": 0.74
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87489",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T20:00:00Z",
+          "home": "FC Arsenal",
+          "away": "Real Madrid",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 4,
+          "ht_home": 2,
+          "ht_away": 4,
+          "goals": [
+            {
+              "scorer": "Kylian Mbappé",
+              "minute": 2,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Y. Diomande",
+              "minute": 4,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Ødegaard",
+              "minute": 14,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Kylian Mbappé",
+              "minute": 19,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Viktor Gyökeres",
+              "minute": 38,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Jude Bellingham",
+              "minute": 48,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3321,
+              "draw": 0.2137,
+              "away": 0.4541,
+              "over25": 0.7921,
+              "btts": 0.7761,
+              "xg_home": 1.947,
+              "xg_away": 2.276,
+              "top_scores": [
+                {
+                  "score": "1:2",
+                  "prob": 0.0741
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0723
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0722
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2876,
+              "draw": 0.3483,
+              "away": 0.3641,
+              "xg_home": 0.857,
+              "xg_away": 1.001,
+              "over05": 0.844
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3321,
+              "draw": 0.2137,
+              "away": 0.4541,
+              "over25": 0.7921,
+              "btts": 0.7761,
+              "xg_home": 1.947,
+              "xg_away": 2.276,
+              "top_scores": [
+                {
+                  "score": "1:2",
+                  "prob": 0.0741
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0723
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0722
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2876,
+              "draw": 0.3483,
+              "away": 0.3641,
+              "xg_home": 0.857,
+              "xg_away": 1.001,
+              "over05": 0.844
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87490",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T20:00:00Z",
+          "home": "Borussia Dortmund",
+          "away": "Inter Mailand",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 1,
+          "ht_home": 0,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "Federico Dimarco",
+              "minute": 44,
+              "is_penalty": false
+            },
+            {
+              "scorer": "S. Guirassy",
+              "minute": 63,
+              "is_penalty": true
+            },
+            {
+              "scorer": "M. Beier",
+              "minute": 95,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4277,
+              "draw": 0.2599,
+              "away": 0.3124,
+              "over25": 0.5991,
+              "btts": 0.6288,
+              "xg_home": 1.685,
+              "xg_away": 1.417,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1192
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0905
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0761
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3302,
+              "draw": 0.4105,
+              "away": 0.2593,
+              "xg_home": 0.741,
+              "xg_away": 0.624,
+              "over05": 0.7446
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4277,
+              "draw": 0.2599,
+              "away": 0.3124,
+              "over25": 0.5991,
+              "btts": 0.6288,
+              "xg_home": 1.685,
+              "xg_away": 1.417,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1192
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0905
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0761
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3302,
+              "draw": 0.4105,
+              "away": 0.2593,
+              "xg_home": 0.741,
+              "xg_away": 0.624,
+              "over05": 0.7446
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87491",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T20:00:00Z",
+          "home": "PSV Eindhoven",
+          "away": "Atletico Madrid",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": 0,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "A. Grimaldo",
+              "minute": 20,
+              "is_penalty": false
+            },
+            {
+              "scorer": "R. Pepi",
+              "minute": 85,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3039,
+              "draw": 0.299,
+              "away": 0.3971,
+              "over25": 0.4471,
+              "btts": 0.5132,
+              "xg_home": 1.135,
+              "xg_away": 1.33,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1425
+                },
+                {
+                  "score": "0:0",
+                  "prob": 0.0992
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.099
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2405,
+              "draw": 0.463,
+              "away": 0.2965,
+              "xg_home": 0.499,
+              "xg_away": 0.585,
+              "over05": 0.6618
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3039,
+              "draw": 0.299,
+              "away": 0.3971,
+              "over25": 0.4471,
+              "btts": 0.5132,
+              "xg_home": 1.135,
+              "xg_away": 1.33,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1425
+                },
+                {
+                  "score": "0:0",
+                  "prob": 0.0992
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.099
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2405,
+              "draw": 0.463,
+              "away": 0.2965,
+              "xg_home": 0.499,
+              "xg_away": 0.585,
+              "over05": 0.6618
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87492",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T20:00:00Z",
+          "home": "FC Liverpool",
+          "away": "FC Porto",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 2,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "F. Wirtz",
+              "minute": 60,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Pepe",
+              "minute": 80,
+              "is_penalty": false
+            },
+            {
+              "scorer": "B. Sainz",
+              "minute": 89,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5332,
+              "draw": 0.212,
+              "away": 0.2549,
+              "over25": 0.7585,
+              "btts": 0.7344,
+              "xg_home": 2.36,
+              "xg_away": 1.622,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0845
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0795
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0685
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4111,
+              "draw": 0.3536,
+              "away": 0.2353,
+              "xg_home": 1.038,
+              "xg_away": 0.714,
+              "over05": 0.8266
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5332,
+              "draw": 0.212,
+              "away": 0.2549,
+              "over25": 0.7585,
+              "btts": 0.7344,
+              "xg_home": 2.36,
+              "xg_away": 1.622,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0845
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0795
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0685
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4111,
+              "draw": 0.3536,
+              "away": 0.2353,
+              "xg_home": 1.038,
+              "xg_away": 0.714,
+              "over05": 0.8266
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87493",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T20:00:00Z",
+          "home": "RC Lens",
+          "away": "FK Bodö/Glimt",
+          "finished": true,
+          "ft_home": 4,
+          "ft_away": 0,
+          "ht_home": 2,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "F. Thauvin",
+              "minute": 20,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Franjo Ivanovic",
+              "minute": 34,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Bulatovic",
+              "minute": 61,
+              "is_penalty": false
+            },
+            {
+              "scorer": "F. Thauvin",
+              "minute": 69,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4526,
+              "draw": 0.2334,
+              "away": 0.3139,
+              "over25": 0.7073,
+              "btts": 0.7092,
+              "xg_home": 2.004,
+              "xg_away": 1.656,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0949
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0857
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0709
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3554,
+              "draw": 0.3755,
+              "away": 0.2691,
+              "xg_home": 0.882,
+              "xg_away": 0.729,
+              "over05": 0.8003
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4526,
+              "draw": 0.2334,
+              "away": 0.3139,
+              "over25": 0.7073,
+              "btts": 0.7092,
+              "xg_home": 2.004,
+              "xg_away": 1.656,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0949
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0857
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0709
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3554,
+              "draw": 0.3755,
+              "away": 0.2691,
+              "xg_home": 0.882,
+              "xg_away": 0.729,
+              "over05": 0.8003
+            }
+          }
+        },
+        {
+          "id": "oldb_ucl_87495",
+          "round": 6,
+          "kickoff_utc": "2026-12-09T20:00:00Z",
+          "home": "VfB Stuttgart",
+          "away": "Lille OSC",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 1,
+          "ht_home": 0,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "A. Ueda",
+              "minute": 3,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4776,
+              "draw": 0.2697,
+              "away": 0.2527,
+              "over25": 0.5292,
+              "btts": 0.5637,
+              "xg_home": 1.648,
+              "xg_away": 1.147,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1283
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0952
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.088
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3539,
+              "draw": 0.43,
+              "away": 0.2161,
+              "xg_home": 0.725,
+              "xg_away": 0.505,
+              "over05": 0.7077
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4776,
+              "draw": 0.2697,
+              "away": 0.2527,
+              "over25": 0.5292,
+              "btts": 0.5637,
+              "xg_home": 1.648,
+              "xg_away": 1.147,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1283
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0952
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.088
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3539,
+              "draw": 0.43,
+              "away": 0.2161,
+              "xg_home": 0.725,
+              "xg_away": 0.505,
+              "over05": 0.7077
+            }
+          }
+        }
+      ]
+    },
+    "bl1": {
+      "id": "bl1",
+      "name": "1. Bundesliga",
+      "source": "OpenLigaDB",
+      "current_round_label": "14. Spieltag",
+      "params_adaptive": {
+        "home_adv": 1.15,
+        "rho": -0.1,
+        "ht_share": 0.45
+      },
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Bayer 04 Leverkusen",
+          "played": 14,
+          "won": 10,
+          "draw": 1,
+          "lost": 3,
+          "gf": 36,
+          "ga": 20,
+          "pts": 31,
+          "gf_per_game": 2.571,
+          "ga_per_game": 1.429,
+          "form": ""
+        },
+        {
+          "rank": 2,
+          "team": "SC Freiburg",
+          "played": 14,
+          "won": 9,
+          "draw": 3,
+          "lost": 2,
+          "gf": 30,
+          "ga": 15,
+          "pts": 30,
+          "gf_per_game": 2.143,
+          "ga_per_game": 1.071,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": "Borussia Dortmund",
+          "played": 14,
+          "won": 9,
+          "draw": 3,
+          "lost": 2,
+          "gf": 23,
+          "ga": 13,
+          "pts": 30,
+          "gf_per_game": 1.643,
+          "ga_per_game": 0.929,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": "FC Bayern München",
+          "played": 14,
+          "won": 8,
+          "draw": 5,
+          "lost": 1,
+          "gf": 34,
+          "ga": 13,
+          "pts": 29,
+          "gf_per_game": 2.429,
+          "ga_per_game": 0.929,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": "RB Leipzig",
+          "played": 14,
+          "won": 8,
+          "draw": 1,
+          "lost": 5,
+          "gf": 38,
+          "ga": 23,
+          "pts": 25,
+          "gf_per_game": 2.714,
+          "ga_per_game": 1.643,
+          "form": ""
+        },
+        {
+          "rank": 6,
+          "team": "FC Augsburg",
+          "played": 14,
+          "won": 6,
+          "draw": 3,
+          "lost": 5,
+          "gf": 34,
+          "ga": 27,
+          "pts": 21,
+          "gf_per_game": 2.429,
+          "ga_per_game": 1.929,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": "SV 07 Elversberg",
+          "played": 14,
+          "won": 6,
+          "draw": 2,
+          "lost": 6,
+          "gf": 27,
+          "ga": 28,
+          "pts": 20,
+          "gf_per_game": 1.929,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 8,
+          "team": "Eintracht Frankfurt",
+          "played": 14,
+          "won": 5,
+          "draw": 5,
+          "lost": 4,
+          "gf": 23,
+          "ga": 29,
+          "pts": 20,
+          "gf_per_game": 1.643,
+          "ga_per_game": 2.071,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": "SV Werder Bremen",
+          "played": 14,
+          "won": 5,
+          "draw": 4,
+          "lost": 5,
+          "gf": 25,
+          "ga": 25,
+          "pts": 19,
+          "gf_per_game": 1.786,
+          "ga_per_game": 1.786,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": "TSG Hoffenheim",
+          "played": 14,
+          "won": 6,
+          "draw": 1,
+          "lost": 7,
+          "gf": 25,
+          "ga": 25,
+          "pts": 19,
+          "gf_per_game": 1.786,
+          "ga_per_game": 1.786,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": "1. FC Köln",
+          "played": 14,
+          "won": 4,
+          "draw": 5,
+          "lost": 5,
+          "gf": 22,
+          "ga": 20,
+          "pts": 17,
+          "gf_per_game": 1.571,
+          "ga_per_game": 1.429,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": "1. FSV Mainz 05",
+          "played": 14,
+          "won": 5,
+          "draw": 2,
+          "lost": 7,
+          "gf": 27,
+          "ga": 30,
+          "pts": 17,
+          "gf_per_game": 1.929,
+          "ga_per_game": 2.143,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": "VfB Stuttgart",
+          "played": 14,
+          "won": 5,
+          "draw": 2,
+          "lost": 7,
+          "gf": 22,
+          "ga": 25,
+          "pts": 17,
+          "gf_per_game": 1.571,
+          "ga_per_game": 1.786,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": "Hamburger SV",
+          "played": 14,
+          "won": 5,
+          "draw": 2,
+          "lost": 7,
+          "gf": 14,
+          "ga": 29,
+          "pts": 17,
+          "gf_per_game": 1.0,
+          "ga_per_game": 2.071,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": "SC Paderborn 07",
+          "played": 14,
+          "won": 3,
+          "draw": 4,
+          "lost": 7,
+          "gf": 19,
+          "ga": 24,
+          "pts": 13,
+          "gf_per_game": 1.357,
+          "ga_per_game": 1.714,
+          "form": ""
+        },
+        {
+          "rank": 16,
+          "team": "FC Schalke 04",
+          "played": 14,
+          "won": 3,
+          "draw": 4,
+          "lost": 7,
+          "gf": 11,
+          "ga": 22,
+          "pts": 13,
+          "gf_per_game": 0.786,
+          "ga_per_game": 1.571,
+          "form": ""
+        },
+        {
+          "rank": 17,
+          "team": "1. FC Union Berlin",
+          "played": 14,
+          "won": 1,
+          "draw": 4,
+          "lost": 9,
+          "gf": 12,
+          "ga": 37,
+          "pts": 7,
+          "gf_per_game": 0.857,
+          "ga_per_game": 2.643,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": "Borussia Mönchengladbach",
+          "played": 14,
+          "won": 1,
+          "draw": 3,
+          "lost": 10,
+          "gf": 19,
+          "ga": 36,
+          "pts": 6,
+          "gf_per_game": 1.357,
+          "ga_per_game": 2.571,
+          "form": ""
+        }
+      ],
+      "top_scorers": [
+        {
+          "name": "P. Schick",
+          "goals": 14
+        },
+        {
+          "name": "N. Füllkrug",
+          "goals": 11
+        },
+        {
+          "name": "P. Tietz",
+          "goals": 9
+        },
+        {
+          "name": "Younes Ebnoutalib",
+          "goals": 8
+        },
+        {
+          "name": "I. Matanovic",
+          "goals": 8
+        },
+        {
+          "name": "M. Gregoritsch",
+          "goals": 8
+        },
+        {
+          "name": "C. Nkunku",
+          "goals": 8
+        },
+        {
+          "name": "M. Olise",
+          "goals": 7
+        },
+        {
+          "name": "S. El Mala",
+          "goals": 7
+        },
+        {
+          "name": "Y. Suzuki",
+          "goals": 7
+        },
+        {
+          "name": "F. Nmecha",
+          "goals": 7
+        },
+        {
+          "name": "J. Burkardt",
+          "goals": 6
+        },
+        {
+          "name": "Romulo",
+          "goals": 6
+        },
+        {
+          "name": "Luis Díaz",
+          "goals": 5
+        },
+        {
+          "name": "A. Nusa",
+          "goals": 5
+        },
+        {
+          "name": "A. Daghim",
+          "goals": 5
+        },
+        {
+          "name": "S. Guirassy",
+          "goals": 5
+        },
+        {
+          "name": "E. Demirovic",
+          "goals": 5
+        },
+        {
+          "name": "M. Krattenmacher",
+          "goals": 5
+        },
+        {
+          "name": "S. Marino",
+          "goals": 5
+        },
+        {
+          "name": "Francis Onyeka",
+          "goals": 5
+        },
+        {
+          "name": "A. Moreira",
+          "goals": 5
+        },
+        {
+          "name": "D. Upamecano",
+          "goals": 4
+        },
+        {
+          "name": "Fabio Silva",
+          "goals": 4
+        },
+        {
+          "name": "J. Scally",
+          "goals": 4
+        }
+      ],
+      "matches": [
+        {
+          "id": "oldb_bl1_83273",
+          "round": 14,
+          "kickoff_utc": "2026-12-18T19:30:00Z",
+          "home": "FC Bayern München",
+          "away": "SV Werder Bremen",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 0,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Luis Díaz",
+              "minute": 13,
+              "is_penalty": false
+            },
+            {
+              "scorer": "D. Upamecano",
+              "minute": 66,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": true,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5994,
+              "draw": 0.2083,
+              "away": 0.1924,
+              "over25": 0.7008,
+              "btts": 0.6618,
+              "xg_home": 2.338,
+              "xg_away": 1.287,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.094
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0885
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0733
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4531,
+              "draw": 0.3564,
+              "away": 0.1905,
+              "xg_home": 1.052,
+              "xg_away": 0.579,
+              "over05": 0.8043
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": true,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5994,
+              "draw": 0.2083,
+              "away": 0.1924,
+              "over25": 0.7008,
+              "btts": 0.6618,
+              "xg_home": 2.338,
+              "xg_away": 1.287,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.094
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0885
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0733
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4531,
+              "draw": 0.3564,
+              "away": 0.1905,
+              "xg_home": 1.052,
+              "xg_away": 0.579,
+              "over05": 0.8043
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83275",
+          "round": 14,
+          "kickoff_utc": "2026-12-19T14:30:00Z",
+          "home": "Bayer 04 Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "finished": true,
+          "ft_home": 4,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "A. Moreira",
+              "minute": 11,
+              "is_penalty": false
+            },
+            {
+              "scorer": "P. Schick",
+              "minute": 82,
+              "is_penalty": true
+            },
+            {
+              "scorer": "A. Moreira",
+              "minute": 88,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Pimpong",
+              "minute": 90,
+              "is_penalty": false
+            },
+            {
+              "scorer": "N. Tella",
+              "minute": 93,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.6293,
+              "draw": 0.1867,
+              "away": 0.184,
+              "over25": 0.777,
+              "btts": 0.7165,
+              "xg_home": 2.676,
+              "xg_away": 1.44,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0846
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0755
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0696
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.481,
+              "draw": 0.3289,
+              "away": 0.19,
+              "xg_home": 1.204,
+              "xg_away": 0.648,
+              "over05": 0.8431
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.6293,
+              "draw": 0.1867,
+              "away": 0.184,
+              "over25": 0.777,
+              "btts": 0.7165,
+              "xg_home": 2.676,
+              "xg_away": 1.44,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0846
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0755
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0696
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.481,
+              "draw": 0.3289,
+              "away": 0.19,
+              "xg_home": 1.204,
+              "xg_away": 0.648,
+              "over05": 0.8431
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83277",
+          "round": 14,
+          "kickoff_utc": "2026-12-19T14:30:00Z",
+          "home": "FC Augsburg",
+          "away": "SC Paderborn 07",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 2,
+          "ht_home": 0,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "S. Tigges",
+              "minute": 20,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Gregoritsch",
+              "minute": 62,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Jano ter Horst",
+              "minute": 71,
+              "is_penalty": false
+            },
+            {
+              "scorer": "A. Claude-Maurice",
+              "minute": 75,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Pieringer",
+              "minute": 82,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5584,
+              "draw": 0.2095,
+              "away": 0.232,
+              "over25": 0.7417,
+              "btts": 0.7124,
+              "xg_home": 2.365,
+              "xg_away": 1.507,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.088
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0819
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0694
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4299,
+              "draw": 0.3495,
+              "away": 0.2206,
+              "xg_home": 1.064,
+              "xg_away": 0.678,
+              "over05": 0.8248
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5584,
+              "draw": 0.2095,
+              "away": 0.232,
+              "over25": 0.7417,
+              "btts": 0.7124,
+              "xg_home": 2.365,
+              "xg_away": 1.507,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.088
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0819
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0694
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4299,
+              "draw": 0.3495,
+              "away": 0.2206,
+              "xg_home": 1.064,
+              "xg_away": 0.678,
+              "over05": 0.8248
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83278",
+          "round": 14,
+          "kickoff_utc": "2026-12-19T14:30:00Z",
+          "home": "1. FSV Mainz 05",
+          "away": "1. FC Köln",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 2,
+          "ht_home": 2,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "P. Tietz",
+              "minute": 4,
+              "is_penalty": false
+            },
+            {
+              "scorer": "S. Posch",
+              "minute": 11,
+              "is_penalty": false
+            },
+            {
+              "scorer": "S. El Mala",
+              "minute": 21,
+              "is_penalty": false
+            },
+            {
+              "scorer": "S. Sebulonsen",
+              "minute": 65,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4285,
+              "draw": 0.235,
+              "away": 0.3365,
+              "over25": 0.7008,
+              "btts": 0.7062,
+              "xg_home": 1.926,
+              "xg_away": 1.697,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0961
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0842
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0741
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3431,
+              "draw": 0.3718,
+              "away": 0.2851,
+              "xg_home": 0.867,
+              "xg_away": 0.763,
+              "over05": 0.8041
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4285,
+              "draw": 0.235,
+              "away": 0.3365,
+              "over25": 0.7008,
+              "btts": 0.7062,
+              "xg_home": 1.926,
+              "xg_away": 1.697,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0961
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0842
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0741
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3431,
+              "draw": 0.3718,
+              "away": 0.2851,
+              "xg_home": 0.867,
+              "xg_away": 0.763,
+              "over05": 0.8041
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83281",
+          "round": 14,
+          "kickoff_utc": "2026-12-19T14:30:00Z",
+          "home": "SV 07 Elversberg",
+          "away": "Hamburger SV",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "A. Grønbæk",
+              "minute": 49,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Francis Onyeka",
+              "minute": 52,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5726,
+              "draw": 0.2142,
+              "away": 0.2132,
+              "over25": 0.7027,
+              "btts": 0.6745,
+              "xg_home": 2.278,
+              "xg_away": 1.357,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0931
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0899
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0707
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4355,
+              "draw": 0.3595,
+              "away": 0.205,
+              "xg_home": 1.025,
+              "xg_away": 0.611,
+              "over05": 0.8052
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5726,
+              "draw": 0.2142,
+              "away": 0.2132,
+              "over25": 0.7027,
+              "btts": 0.6745,
+              "xg_home": 2.278,
+              "xg_away": 1.357,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0931
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0899
+                },
+                {
+                  "score": "3:1",
+                  "prob": 0.0707
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4355,
+              "draw": 0.3595,
+              "away": 0.205,
+              "xg_home": 1.025,
+              "xg_away": 0.611,
+              "over05": 0.8052
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83274",
+          "round": 14,
+          "kickoff_utc": "2026-12-19T17:30:00Z",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 0,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "C. Nkunku",
+              "minute": 10,
+              "is_penalty": false
+            },
+            {
+              "scorer": "C. Nkunku",
+              "minute": 81,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": true,
+            "fatigue_away": true,
+            "ft": {
+              "home": 0.4752,
+              "draw": 0.2387,
+              "away": 0.2861,
+              "over25": 0.6649,
+              "btts": 0.6714,
+              "xg_home": 1.944,
+              "xg_away": 1.482,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1032
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0911
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0695
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3693,
+              "draw": 0.3806,
+              "away": 0.2501,
+              "xg_home": 0.875,
+              "xg_away": 0.667,
+              "over05": 0.786
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": true,
+            "fatigue_away": true,
+            "ft": {
+              "home": 0.4752,
+              "draw": 0.2387,
+              "away": 0.2861,
+              "over25": 0.6649,
+              "btts": 0.6714,
+              "xg_home": 1.944,
+              "xg_away": 1.482,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1032
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0911
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0695
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3693,
+              "draw": 0.3806,
+              "away": 0.2501,
+              "xg_home": 0.875,
+              "xg_away": 0.667,
+              "over05": 0.786
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83276",
+          "round": 14,
+          "kickoff_utc": "2026-12-20T14:30:00Z",
+          "home": "SC Freiburg",
+          "away": "VfB Stuttgart",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Y. Suzuki",
+              "minute": 16,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Mittelstädt",
+              "minute": 48,
+              "is_penalty": false
+            },
+            {
+              "scorer": "K. Goto",
+              "minute": 94,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": true,
+            "ft": {
+              "home": 0.594,
+              "draw": 0.2146,
+              "away": 0.1914,
+              "over25": 0.6734,
+              "btts": 0.6406,
+              "xg_home": 2.245,
+              "xg_away": 1.228,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0962
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0943
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.0784
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4468,
+              "draw": 0.3653,
+              "away": 0.1879,
+              "xg_home": 1.01,
+              "xg_away": 0.552,
+              "over05": 0.7903
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": true,
+            "ft": {
+              "home": 0.594,
+              "draw": 0.2146,
+              "away": 0.1914,
+              "over25": 0.6734,
+              "btts": 0.6406,
+              "xg_home": 2.245,
+              "xg_away": 1.228,
+              "top_scores": [
+                {
+                  "score": "2:1",
+                  "prob": 0.0962
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.0943
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.0784
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4468,
+              "draw": 0.3653,
+              "away": 0.1879,
+              "xg_home": 1.01,
+              "xg_away": 0.552,
+              "over05": 0.7903
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83279",
+          "round": 14,
+          "kickoff_utc": "2026-12-20T16:30:00Z",
+          "home": "1. FC Union Berlin",
+          "away": "TSG Hoffenheim",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 5,
+          "ht_home": 0,
+          "ht_away": 3,
+          "goals": [
+            {
+              "scorer": "A. Daghim",
+              "minute": 6,
+              "is_penalty": false
+            },
+            {
+              "scorer": "A. Hložek",
+              "minute": 14,
+              "is_penalty": false
+            },
+            {
+              "scorer": "A. Daghim",
+              "minute": 43,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Vladimir Coufal",
+              "minute": 64,
+              "is_penalty": false
+            },
+            {
+              "scorer": "T. Skarke",
+              "minute": 79,
+              "is_penalty": false
+            },
+            {
+              "scorer": "V. Lässig",
+              "minute": 90,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.279,
+              "draw": 0.2332,
+              "away": 0.4878,
+              "over25": 0.6831,
+              "btts": 0.6833,
+              "xg_home": 1.503,
+              "xg_away": 2.02,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0987
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0906
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0681
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.247,
+              "draw": 0.3741,
+              "away": 0.3789,
+              "xg_home": 0.677,
+              "xg_away": 0.909,
+              "over05": 0.7953
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.279,
+              "draw": 0.2332,
+              "away": 0.4878,
+              "over25": 0.6831,
+              "btts": 0.6833,
+              "xg_home": 1.503,
+              "xg_away": 2.02,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0987
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0906
+                },
+                {
+                  "score": "2:2",
+                  "prob": 0.0681
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.247,
+              "draw": 0.3741,
+              "away": 0.3789,
+              "xg_home": 0.677,
+              "xg_away": 0.909,
+              "over05": 0.7953
+            }
+          }
+        },
+        {
+          "id": "oldb_bl1_83280",
+          "round": 14,
+          "kickoff_utc": "2026-12-20T18:30:00Z",
+          "home": "FC Schalke 04",
+          "away": "Borussia Mönchengladbach",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Hee-Chan Hwang",
+              "minute": 30,
+              "is_penalty": false
+            },
+            {
+              "scorer": "T. Kleindienst",
+              "minute": 50,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Mertcan Ayhan",
+              "minute": 94,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4561,
+              "draw": 0.2537,
+              "away": 0.2902,
+              "over25": 0.6054,
+              "btts": 0.6284,
+              "xg_home": 1.759,
+              "xg_away": 1.372,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.116
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0928
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0723
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3517,
+              "draw": 0.4002,
+              "away": 0.248,
+              "xg_home": 0.792,
+              "xg_away": 0.617,
+              "over05": 0.7556
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4561,
+              "draw": 0.2537,
+              "away": 0.2902,
+              "over25": 0.6054,
+              "btts": 0.6284,
+              "xg_home": 1.759,
+              "xg_away": 1.372,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.116
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0928
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0723
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3517,
+              "draw": 0.4002,
+              "away": 0.248,
+              "xg_home": 0.792,
+              "xg_away": 0.617,
+              "over05": 0.7556
+            }
+          }
+        }
+      ]
+    },
+    "bl2": {
+      "id": "bl2",
+      "name": "2. Bundesliga",
+      "source": "OpenLigaDB",
+      "current_round_label": "16. Spieltag",
+      "params_adaptive": {
+        "home_adv": 1.14,
+        "rho": -0.1,
+        "ht_share": 0.44
+      },
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Hertha BSC",
+          "played": 16,
+          "won": 13,
+          "draw": 3,
+          "lost": 0,
+          "gf": 41,
+          "ga": 14,
+          "pts": 42,
+          "gf_per_game": 2.562,
+          "ga_per_game": 0.875,
+          "form": ""
+        },
+        {
+          "rank": 2,
+          "team": "1. FC Magdeburg",
+          "played": 16,
+          "won": 10,
+          "draw": 3,
+          "lost": 3,
+          "gf": 36,
+          "ga": 19,
+          "pts": 33,
+          "gf_per_game": 2.25,
+          "ga_per_game": 1.188,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": "VfL Wolfsburg",
+          "played": 16,
+          "won": 7,
+          "draw": 6,
+          "lost": 3,
+          "gf": 33,
+          "ga": 21,
+          "pts": 27,
+          "gf_per_game": 2.062,
+          "ga_per_game": 1.312,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": "1. FC Nürnberg",
+          "played": 16,
+          "won": 7,
+          "draw": 5,
+          "lost": 4,
+          "gf": 32,
+          "ga": 24,
+          "pts": 26,
+          "gf_per_game": 2.0,
+          "ga_per_game": 1.5,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": "1. FC Kaiserslautern",
+          "played": 16,
+          "won": 7,
+          "draw": 5,
+          "lost": 4,
+          "gf": 18,
+          "ga": 19,
+          "pts": 26,
+          "gf_per_game": 1.125,
+          "ga_per_game": 1.188,
+          "form": ""
+        },
+        {
+          "rank": 6,
+          "team": "VfL Bochum",
+          "played": 16,
+          "won": 7,
+          "draw": 2,
+          "lost": 7,
+          "gf": 22,
+          "ga": 21,
+          "pts": 23,
+          "gf_per_game": 1.375,
+          "ga_per_game": 1.312,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": "Dynamo Dresden",
+          "played": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "gf": 26,
+          "ga": 26,
+          "pts": 22,
+          "gf_per_game": 1.625,
+          "ga_per_game": 1.625,
+          "form": ""
+        },
+        {
+          "rank": 8,
+          "team": "1. FC Heidenheim 1846",
+          "played": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "gf": 29,
+          "ga": 32,
+          "pts": 22,
+          "gf_per_game": 1.812,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": "Hannover 96",
+          "played": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "gf": 21,
+          "ga": 27,
+          "pts": 22,
+          "gf_per_game": 1.312,
+          "ga_per_game": 1.688,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": "DSC Arminia Bielefeld",
+          "played": 16,
+          "won": 5,
+          "draw": 6,
+          "lost": 5,
+          "gf": 22,
+          "ga": 21,
+          "pts": 21,
+          "gf_per_game": 1.375,
+          "ga_per_game": 1.312,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": "FC St. Pauli",
+          "played": 16,
+          "won": 4,
+          "draw": 7,
+          "lost": 5,
+          "gf": 19,
+          "ga": 23,
+          "pts": 19,
+          "gf_per_game": 1.188,
+          "ga_per_game": 1.438,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": "SV Darmstadt 98",
+          "played": 16,
+          "won": 5,
+          "draw": 4,
+          "lost": 7,
+          "gf": 16,
+          "ga": 25,
+          "pts": 19,
+          "gf_per_game": 1.0,
+          "ga_per_game": 1.562,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": "Eintracht Braunschweig",
+          "played": 16,
+          "won": 5,
+          "draw": 3,
+          "lost": 8,
+          "gf": 25,
+          "ga": 26,
+          "pts": 18,
+          "gf_per_game": 1.562,
+          "ga_per_game": 1.625,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": "Holstein Kiel",
+          "played": 16,
+          "won": 4,
+          "draw": 5,
+          "lost": 7,
+          "gf": 19,
+          "ga": 18,
+          "pts": 17,
+          "gf_per_game": 1.188,
+          "ga_per_game": 1.125,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": "Energie Cottbus",
+          "played": 16,
+          "won": 4,
+          "draw": 5,
+          "lost": 7,
+          "gf": 22,
+          "ga": 30,
+          "pts": 17,
+          "gf_per_game": 1.375,
+          "ga_per_game": 1.875,
+          "form": ""
+        },
+        {
+          "rank": 16,
+          "team": "VfL Osnabrück",
+          "played": 16,
+          "won": 3,
+          "draw": 5,
+          "lost": 8,
+          "gf": 17,
+          "ga": 23,
+          "pts": 14,
+          "gf_per_game": 1.062,
+          "ga_per_game": 1.438,
+          "form": ""
+        },
+        {
+          "rank": 17,
+          "team": "SpVgg Greuther Fürth",
+          "played": 16,
+          "won": 3,
+          "draw": 4,
+          "lost": 9,
+          "gf": 16,
+          "ga": 28,
+          "pts": 13,
+          "gf_per_game": 1.0,
+          "ga_per_game": 1.75,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": "Karlsruher SC",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "gf": 20,
+          "ga": 37,
+          "pts": 12,
+          "gf_per_game": 1.25,
+          "ga_per_game": 2.312,
+          "form": ""
+        }
+      ],
+      "top_scorers": [
+        {
+          "name": "B. Zivzivadze",
+          "goals": 8
+        },
+        {
+          "name": "Phil Harres",
+          "goals": 8
+        },
+        {
+          "name": "M. Zukowski",
+          "goals": 8
+        },
+        {
+          "name": "E. Iyoha",
+          "goals": 8
+        },
+        {
+          "name": "F. Reese",
+          "goals": 8
+        },
+        {
+          "name": "Joel Grodowski",
+          "goals": 8
+        },
+        {
+          "name": "J. Brekalo",
+          "goals": 8
+        },
+        {
+          "name": "F. Klaus",
+          "goals": 7
+        },
+        {
+          "name": "Mohamed Alì Zoma",
+          "goals": 7
+        },
+        {
+          "name": "J. Butler",
+          "goals": 7
+        },
+        {
+          "name": "P. Hofmann",
+          "goals": 7
+        },
+        {
+          "name": "S. Grønning",
+          "goals": 6
+        },
+        {
+          "name": "Oluwaseun Victor Adewumi",
+          "goals": 6
+        },
+        {
+          "name": "P. Scobel",
+          "goals": 6
+        },
+        {
+          "name": "Y. Sturm",
+          "goals": 6
+        },
+        {
+          "name": "Jón Dagur Thorsteinsson",
+          "goals": 6
+        },
+        {
+          "name": "R. Glatzel",
+          "goals": 6
+        },
+        {
+          "name": "J. Schöppner",
+          "goals": 5
+        },
+        {
+          "name": "Tolcay Cigerci",
+          "goals": 5
+        },
+        {
+          "name": "A. Bernhardsson",
+          "goals": 5
+        },
+        {
+          "name": "A. Ceesay",
+          "goals": 5
+        },
+        {
+          "name": "C. Rasmussen",
+          "goals": 5
+        },
+        {
+          "name": "R. Meißner",
+          "goals": 4
+        },
+        {
+          "name": "J. Urbich",
+          "goals": 4
+        },
+        {
+          "name": "J. Therkelsen",
+          "goals": 4
+        }
+      ],
+      "matches": [
+        {
+          "id": "oldb_bl2_83760",
+          "round": 16,
+          "kickoff_utc": "2026-12-18T17:30:00Z",
+          "home": "1. FC Nürnberg",
+          "away": "VfL Osnabrück",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 2,
+          "ht_home": 1,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Adam Markhiyev",
+              "minute": 31,
+              "is_penalty": true
+            },
+            {
+              "scorer": "Leon Opitz",
+              "minute": 62,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Leon Opitz",
+              "minute": 69,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Javier Fernández",
+              "minute": 86,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5345,
+              "draw": 0.2402,
+              "away": 0.2253,
+              "over25": 0.6107,
+              "btts": 0.6117,
+              "xg_home": 1.946,
+              "xg_away": 1.211,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1104
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0977
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.0807
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.398,
+              "draw": 0.3969,
+              "away": 0.2052,
+              "xg_home": 0.856,
+              "xg_away": 0.533,
+              "over05": 0.7507
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5345,
+              "draw": 0.2402,
+              "away": 0.2253,
+              "over25": 0.6107,
+              "btts": 0.6117,
+              "xg_home": 1.946,
+              "xg_away": 1.211,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1104
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0977
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.0807
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.398,
+              "draw": 0.3969,
+              "away": 0.2052,
+              "xg_home": 0.856,
+              "xg_away": 0.533,
+              "over05": 0.7507
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83766",
+          "round": 16,
+          "kickoff_utc": "2026-12-18T17:30:00Z",
+          "home": "Energie Cottbus",
+          "away": "Holstein Kiel",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 0,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "J. Butler",
+              "minute": 86,
+              "is_penalty": true
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3776,
+              "draw": 0.2725,
+              "away": 0.3498,
+              "over25": 0.5468,
+              "btts": 0.5918,
+              "xg_home": 1.466,
+              "xg_away": 1.404,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1284
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0856
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0819
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.295,
+              "draw": 0.4269,
+              "away": 0.278,
+              "xg_home": 0.645,
+              "xg_away": 0.618,
+              "over05": 0.7172
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3776,
+              "draw": 0.2725,
+              "away": 0.3498,
+              "over25": 0.5468,
+              "btts": 0.5918,
+              "xg_home": 1.466,
+              "xg_away": 1.404,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1284
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0856
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0819
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.295,
+              "draw": 0.4269,
+              "away": 0.278,
+              "xg_home": 0.645,
+              "xg_away": 0.618,
+              "over05": 0.7172
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83752",
+          "round": 16,
+          "kickoff_utc": "2026-12-19T12:00:00Z",
+          "home": "VfL Wolfsburg",
+          "away": "DSC Arminia Bielefeld",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": 1,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "Joel Grodowski",
+              "minute": 19,
+              "is_penalty": false
+            },
+            {
+              "scorer": "F. Reese",
+              "minute": 24,
+              "is_penalty": true
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5107,
+              "draw": 0.2436,
+              "away": 0.2457,
+              "over25": 0.6162,
+              "btts": 0.6239,
+              "xg_home": 1.906,
+              "xg_away": 1.277,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1111
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0963
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.0754
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3836,
+              "draw": 0.3976,
+              "away": 0.2189,
+              "xg_home": 0.839,
+              "xg_away": 0.562,
+              "over05": 0.7536
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5107,
+              "draw": 0.2436,
+              "away": 0.2457,
+              "over25": 0.6162,
+              "btts": 0.6239,
+              "xg_home": 1.906,
+              "xg_away": 1.277,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1111
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0963
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.0754
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3836,
+              "draw": 0.3976,
+              "away": 0.2189,
+              "xg_home": 0.839,
+              "xg_away": 0.562,
+              "over05": 0.7536
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83753",
+          "round": 16,
+          "kickoff_utc": "2026-12-19T12:00:00Z",
+          "home": "FC St. Pauli",
+          "away": "Hertha BSC",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 4,
+          "ht_home": 0,
+          "ht_away": 2,
+          "goals": [
+            {
+              "scorer": "Erik Ahlstrand",
+              "minute": 7,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Jón Dagur Thorsteinsson",
+              "minute": 46,
+              "is_penalty": false
+            },
+            {
+              "scorer": "R.-J. Jones",
+              "minute": 69,
+              "is_penalty": false
+            },
+            {
+              "scorer": "S. Grønning",
+              "minute": 81,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Oluwaseun Victor Adewumi",
+              "minute": 88,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.2519,
+              "draw": 0.2487,
+              "away": 0.4994,
+              "over25": 0.6005,
+              "btts": 0.6145,
+              "xg_home": 1.264,
+              "xg_away": 1.845,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1146
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0961
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.076
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2216,
+              "draw": 0.4035,
+              "away": 0.3749,
+              "xg_home": 0.556,
+              "xg_away": 0.812,
+              "over05": 0.7454
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.2519,
+              "draw": 0.2487,
+              "away": 0.4994,
+              "over25": 0.6005,
+              "btts": 0.6145,
+              "xg_home": 1.264,
+              "xg_away": 1.845,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1146
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0961
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.076
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2216,
+              "draw": 0.4035,
+              "away": 0.3749,
+              "xg_home": 0.556,
+              "xg_away": 0.812,
+              "over05": 0.7454
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83765",
+          "round": 16,
+          "kickoff_utc": "2026-12-19T12:00:00Z",
+          "home": "Karlsruher SC",
+          "away": "Dynamo Dresden",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 4,
+          "ht_home": 1,
+          "ht_away": 2,
+          "goals": [
+            {
+              "scorer": "V. Vermeij",
+              "minute": 9,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Ben Bobzien",
+              "minute": 18,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Franke",
+              "minute": 26,
+              "is_penalty": false
+            },
+            {
+              "scorer": "R. Wagner",
+              "minute": 48,
+              "is_penalty": false
+            },
+            {
+              "scorer": "N. Eichinger",
+              "minute": 64,
+              "is_penalty": false
+            },
+            {
+              "scorer": "N. Eichinger",
+              "minute": 75,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Aaron Riedel",
+              "minute": 87,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3431,
+              "draw": 0.2435,
+              "away": 0.4134,
+              "over25": 0.6667,
+              "btts": 0.6813,
+              "xg_home": 1.632,
+              "xg_away": 1.803,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1044
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0855
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0774
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2845,
+              "draw": 0.3876,
+              "away": 0.328,
+              "xg_home": 0.718,
+              "xg_away": 0.793,
+              "over05": 0.7793
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3431,
+              "draw": 0.2435,
+              "away": 0.4134,
+              "over25": 0.6667,
+              "btts": 0.6813,
+              "xg_home": 1.632,
+              "xg_away": 1.803,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1044
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0855
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0774
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2845,
+              "draw": 0.3876,
+              "away": 0.328,
+              "xg_home": 0.718,
+              "xg_away": 0.793,
+              "over05": 0.7793
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83762",
+          "round": 16,
+          "kickoff_utc": "2026-12-19T19:30:00Z",
+          "home": "VfL Bochum",
+          "away": "1. FC Magdeburg",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 3,
+          "ht_home": 0,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "M. Zukowski",
+              "minute": 46,
+              "is_penalty": false
+            },
+            {
+              "scorer": "P. Hofmann",
+              "minute": 58,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Felipe Chávez",
+              "minute": 65,
+              "is_penalty": false
+            },
+            {
+              "scorer": "C. Rasmussen",
+              "minute": 68,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Felipe Chávez",
+              "minute": 86,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3391,
+              "draw": 0.2575,
+              "away": 0.4034,
+              "over25": 0.6074,
+              "btts": 0.6367,
+              "xg_home": 1.496,
+              "xg_away": 1.645,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1171
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0876
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0796
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2769,
+              "draw": 0.4067,
+              "away": 0.3164,
+              "xg_home": 0.658,
+              "xg_away": 0.724,
+              "over05": 0.7489
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3391,
+              "draw": 0.2575,
+              "away": 0.4034,
+              "over25": 0.6074,
+              "btts": 0.6367,
+              "xg_home": 1.496,
+              "xg_away": 1.645,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1171
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0876
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0796
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2769,
+              "draw": 0.4067,
+              "away": 0.3164,
+              "xg_home": 0.658,
+              "xg_away": 0.724,
+              "over05": 0.7489
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83755",
+          "round": 16,
+          "kickoff_utc": "2026-12-20T12:30:00Z",
+          "home": "1. FC Heidenheim 1846",
+          "away": "Eintracht Braunschweig",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 2,
+          "ht_home": 1,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "K. Ehlers",
+              "minute": 21,
+              "is_penalty": false
+            },
+            {
+              "scorer": "P. Hennrich",
+              "minute": 43,
+              "is_penalty": false
+            },
+            {
+              "scorer": "J. Schöppner",
+              "minute": 59,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Marcel Costly",
+              "minute": 63,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Marvin Awuah",
+              "minute": 92,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4444,
+              "draw": 0.2353,
+              "away": 0.3203,
+              "over25": 0.6946,
+              "btts": 0.6997,
+              "xg_home": 1.948,
+              "xg_away": 1.64,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0973
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0862
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0725
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3497,
+              "draw": 0.3777,
+              "away": 0.2726,
+              "xg_home": 0.857,
+              "xg_away": 0.721,
+              "over05": 0.7936
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4444,
+              "draw": 0.2353,
+              "away": 0.3203,
+              "over25": 0.6946,
+              "btts": 0.6997,
+              "xg_home": 1.948,
+              "xg_away": 1.64,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.0973
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0862
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0725
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3497,
+              "draw": 0.3777,
+              "away": 0.2726,
+              "xg_home": 0.857,
+              "xg_away": 0.721,
+              "over05": 0.7936
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83756",
+          "round": 16,
+          "kickoff_utc": "2026-12-20T12:30:00Z",
+          "home": "Hannover 96",
+          "away": "1. FC Kaiserslautern",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 1,
+          "ht_home": 2,
+          "ht_away": 1,
+          "goals": [
+            {
+              "scorer": "M. Neubauer",
+              "minute": 11,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Mário Sauer",
+              "minute": 31,
+              "is_penalty": false
+            },
+            {
+              "scorer": "M. Hartel",
+              "minute": 58,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Husseyn Chakroun",
+              "minute": 81,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3973,
+              "draw": 0.2775,
+              "away": 0.3252,
+              "over25": 0.5234,
+              "btts": 0.5725,
+              "xg_home": 1.465,
+              "xg_away": 1.306,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1318
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0877
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.0798
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3047,
+              "draw": 0.4345,
+              "away": 0.2608,
+              "xg_home": 0.644,
+              "xg_away": 0.575,
+              "over05": 0.7045
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3973,
+              "draw": 0.2775,
+              "away": 0.3252,
+              "over25": 0.5234,
+              "btts": 0.5725,
+              "xg_home": 1.465,
+              "xg_away": 1.306,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1318
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0877
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.0798
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3047,
+              "draw": 0.4345,
+              "away": 0.2608,
+              "xg_home": 0.644,
+              "xg_away": 0.575,
+              "over05": 0.7045
+            }
+          }
+        },
+        {
+          "id": "oldb_bl2_83757",
+          "round": 16,
+          "kickoff_utc": "2026-12-20T12:30:00Z",
+          "home": "SV Darmstadt 98",
+          "away": "SpVgg Greuther Fürth",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 0,
+          "ht_home": 2,
+          "ht_away": 0,
+          "goals": [
+            {
+              "scorer": "Marco Richter",
+              "minute": 8,
+              "is_penalty": false
+            },
+            {
+              "scorer": "Milan Smit",
+              "minute": 14,
+              "is_penalty": false
+            }
+          ],
+          "source": "OpenLigaDB",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4396,
+              "draw": 0.2752,
+              "away": 0.2852,
+              "over25": 0.518,
+              "btts": 0.5625,
+              "xg_home": 1.544,
+              "xg_away": 1.204,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.131
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0919
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.087
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3298,
+              "draw": 0.4346,
+              "away": 0.2356,
+              "xg_home": 0.679,
+              "xg_away": 0.53,
+              "over05": 0.7015
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1620.0,
+            "elo_away": 1620.0,
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4396,
+              "draw": 0.2752,
+              "away": 0.2852,
+              "over25": 0.518,
+              "btts": 0.5625,
+              "xg_home": 1.544,
+              "xg_away": 1.204,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.131
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0919
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.087
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3298,
+              "draw": 0.4346,
+              "away": 0.2356,
+              "xg_home": 0.679,
+              "xg_away": 0.53,
+              "over05": 0.7015
+            }
+          }
+        }
+      ]
+    },
+    "pl": {
+      "id": "pl",
+      "name": "Premier League",
+      "source": "ESPN",
+      "current_round_label": "Aktueller Spieltag",
+      "params_adaptive": {
+        "home_adv": 1.14,
+        "rho": -0.11,
+        "ht_share": 0.44
+      },
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Arsenal",
+          "played": 16,
+          "won": 11,
+          "draw": 4,
+          "lost": 1,
+          "gf": 28,
+          "ga": 14,
+          "pts": 37,
+          "gf_per_game": 1.75,
+          "ga_per_game": 0.875,
+          "form": ""
+        },
+        {
+          "rank": 2,
+          "team": "Manchester City",
+          "played": 17,
+          "won": 10,
+          "draw": 4,
+          "lost": 3,
+          "gf": 34,
+          "ga": 22,
+          "pts": 34,
+          "gf_per_game": 2.0,
+          "ga_per_game": 1.294,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": "Brighton & Hove Albion",
+          "played": 17,
+          "won": 10,
+          "draw": 3,
+          "lost": 4,
+          "gf": 36,
+          "ga": 11,
+          "pts": 33,
+          "gf_per_game": 2.118,
+          "ga_per_game": 0.647,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": "Liverpool",
+          "played": 17,
+          "won": 8,
+          "draw": 6,
+          "lost": 3,
+          "gf": 24,
+          "ga": 17,
+          "pts": 30,
+          "gf_per_game": 1.412,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": "Aston Villa",
+          "played": 17,
+          "won": 7,
+          "draw": 7,
+          "lost": 3,
+          "gf": 31,
+          "ga": 23,
+          "pts": 28,
+          "gf_per_game": 1.824,
+          "ga_per_game": 1.353,
+          "form": ""
+        },
+        {
+          "rank": 6,
+          "team": "Leeds United",
+          "played": 17,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "gf": 22,
+          "ga": 14,
+          "pts": 27,
+          "gf_per_game": 1.294,
+          "ga_per_game": 0.824,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": "Brentford",
+          "played": 17,
+          "won": 6,
+          "draw": 8,
+          "lost": 3,
+          "gf": 29,
+          "ga": 17,
+          "pts": 26,
+          "gf_per_game": 1.706,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 8,
+          "team": "Hull City",
+          "played": 17,
+          "won": 6,
+          "draw": 7,
+          "lost": 4,
+          "gf": 23,
+          "ga": 17,
+          "pts": 25,
+          "gf_per_game": 1.353,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": "Newcastle United",
+          "played": 17,
+          "won": 7,
+          "draw": 4,
+          "lost": 6,
+          "gf": 26,
+          "ga": 23,
+          "pts": 25,
+          "gf_per_game": 1.529,
+          "ga_per_game": 1.353,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": "Chelsea",
+          "played": 16,
+          "won": 7,
+          "draw": 2,
+          "lost": 7,
+          "gf": 30,
+          "ga": 29,
+          "pts": 23,
+          "gf_per_game": 1.875,
+          "ga_per_game": 1.812,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": "Tottenham Hotspur",
+          "played": 17,
+          "won": 6,
+          "draw": 5,
+          "lost": 6,
+          "gf": 18,
+          "ga": 17,
+          "pts": 23,
+          "gf_per_game": 1.059,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": "AFC Bournemouth",
+          "played": 17,
+          "won": 6,
+          "draw": 5,
+          "lost": 6,
+          "gf": 22,
+          "ga": 23,
+          "pts": 23,
+          "gf_per_game": 1.294,
+          "ga_per_game": 1.353,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": "Nottingham Forest",
+          "played": 16,
+          "won": 4,
+          "draw": 6,
+          "lost": 6,
+          "gf": 17,
+          "ga": 21,
+          "pts": 18,
+          "gf_per_game": 1.062,
+          "ga_per_game": 1.312,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": "Everton",
+          "played": 17,
+          "won": 4,
+          "draw": 6,
+          "lost": 7,
+          "gf": 18,
+          "ga": 25,
+          "pts": 18,
+          "gf_per_game": 1.059,
+          "ga_per_game": 1.471,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": "Sunderland",
+          "played": 17,
+          "won": 4,
+          "draw": 5,
+          "lost": 8,
+          "gf": 16,
+          "ga": 25,
+          "pts": 17,
+          "gf_per_game": 0.941,
+          "ga_per_game": 1.471,
+          "form": ""
+        },
+        {
+          "rank": 16,
+          "team": "Coventry City",
+          "played": 16,
+          "won": 5,
+          "draw": 1,
+          "lost": 10,
+          "gf": 17,
+          "ga": 34,
+          "pts": 16,
+          "gf_per_game": 1.062,
+          "ga_per_game": 2.125,
+          "form": ""
+        },
+        {
+          "rank": 17,
+          "team": "Fulham",
+          "played": 17,
+          "won": 2,
+          "draw": 7,
+          "lost": 8,
+          "gf": 15,
+          "ga": 27,
+          "pts": 13,
+          "gf_per_game": 0.882,
+          "ga_per_game": 1.588,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": "Ipswich Town",
+          "played": 17,
+          "won": 3,
+          "draw": 4,
+          "lost": 10,
+          "gf": 18,
+          "ga": 35,
+          "pts": 13,
+          "gf_per_game": 1.059,
+          "ga_per_game": 2.059,
+          "form": ""
+        },
+        {
+          "rank": 19,
+          "team": "Crystal Palace",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "gf": 22,
+          "ga": 38,
+          "pts": 12,
+          "gf_per_game": 1.375,
+          "ga_per_game": 2.375,
+          "form": ""
+        },
+        {
+          "rank": 20,
+          "team": "Manchester United",
+          "played": 16,
+          "won": 2,
+          "draw": 5,
+          "lost": 9,
+          "gf": 21,
+          "ga": 35,
+          "pts": 11,
+          "gf_per_game": 1.312,
+          "ga_per_game": 2.188,
+          "form": ""
+        }
+      ],
+      "top_scorers": [],
+      "matches": []
+    },
+    "laliga": {
+      "id": "laliga",
+      "name": "LaLiga",
+      "source": "ESPN",
+      "current_round_label": "Aktueller Spieltag",
+      "params_adaptive": {
+        "home_adv": 1.16,
+        "rho": -0.12,
+        "ht_share": 0.43
+      },
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Barcelona",
+          "played": 18,
+          "won": 17,
+          "draw": 0,
+          "lost": 1,
+          "gf": 71,
+          "ga": 18,
+          "pts": 51,
+          "gf_per_game": 3.944,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 2,
+          "team": "Real Madrid",
+          "played": 18,
+          "won": 14,
+          "draw": 1,
+          "lost": 3,
+          "gf": 47,
+          "ga": 14,
+          "pts": 43,
+          "gf_per_game": 2.611,
+          "ga_per_game": 0.778,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": "Atlético Madrid",
+          "played": 18,
+          "won": 12,
+          "draw": 2,
+          "lost": 4,
+          "gf": 39,
+          "ga": 22,
+          "pts": 38,
+          "gf_per_game": 2.167,
+          "ga_per_game": 1.222,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": "Real Betis",
+          "played": 17,
+          "won": 9,
+          "draw": 4,
+          "lost": 4,
+          "gf": 29,
+          "ga": 25,
+          "pts": 31,
+          "gf_per_game": 1.706,
+          "ga_per_game": 1.471,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": "Sevilla",
+          "played": 17,
+          "won": 8,
+          "draw": 5,
+          "lost": 4,
+          "gf": 32,
+          "ga": 23,
+          "pts": 29,
+          "gf_per_game": 1.882,
+          "ga_per_game": 1.353,
+          "form": ""
+        },
+        {
+          "rank": 6,
+          "team": "Athletic Club",
+          "played": 17,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "gf": 28,
+          "ga": 18,
+          "pts": 27,
+          "gf_per_game": 1.647,
+          "ga_per_game": 1.059,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": "Villarreal",
+          "played": 17,
+          "won": 8,
+          "draw": 3,
+          "lost": 6,
+          "gf": 29,
+          "ga": 21,
+          "pts": 27,
+          "gf_per_game": 1.706,
+          "ga_per_game": 1.235,
+          "form": ""
+        },
+        {
+          "rank": 8,
+          "team": "Real Sociedad",
+          "played": 18,
+          "won": 8,
+          "draw": 1,
+          "lost": 9,
+          "gf": 28,
+          "ga": 37,
+          "pts": 25,
+          "gf_per_game": 1.556,
+          "ga_per_game": 2.056,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": "Alavés",
+          "played": 17,
+          "won": 6,
+          "draw": 6,
+          "lost": 5,
+          "gf": 27,
+          "ga": 24,
+          "pts": 24,
+          "gf_per_game": 1.588,
+          "ga_per_game": 1.412,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": "Espanyol",
+          "played": 17,
+          "won": 5,
+          "draw": 6,
+          "lost": 6,
+          "gf": 19,
+          "ga": 17,
+          "pts": 21,
+          "gf_per_game": 1.118,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": "Rayo Vallecano",
+          "played": 17,
+          "won": 6,
+          "draw": 3,
+          "lost": 8,
+          "gf": 21,
+          "ga": 32,
+          "pts": 21,
+          "gf_per_game": 1.235,
+          "ga_per_game": 1.882,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": "Racing Santander",
+          "played": 17,
+          "won": 6,
+          "draw": 3,
+          "lost": 8,
+          "gf": 25,
+          "ga": 40,
+          "pts": 21,
+          "gf_per_game": 1.471,
+          "ga_per_game": 2.353,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": "Deportivo",
+          "played": 17,
+          "won": 4,
+          "draw": 7,
+          "lost": 6,
+          "gf": 20,
+          "ga": 27,
+          "pts": 19,
+          "gf_per_game": 1.176,
+          "ga_per_game": 1.588,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": "Osasuna",
+          "played": 17,
+          "won": 5,
+          "draw": 4,
+          "lost": 8,
+          "gf": 17,
+          "ga": 32,
+          "pts": 19,
+          "gf_per_game": 1.0,
+          "ga_per_game": 1.882,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": "Valencia",
+          "played": 17,
+          "won": 4,
+          "draw": 5,
+          "lost": 8,
+          "gf": 15,
+          "ga": 25,
+          "pts": 17,
+          "gf_per_game": 0.882,
+          "ga_per_game": 1.471,
+          "form": ""
+        },
+        {
+          "rank": 16,
+          "team": "Getafe",
+          "played": 17,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "gf": 9,
+          "ga": 26,
+          "pts": 16,
+          "gf_per_game": 0.529,
+          "ga_per_game": 1.529,
+          "form": ""
+        },
+        {
+          "rank": 17,
+          "team": "Celta Vigo",
+          "played": 17,
+          "won": 2,
+          "draw": 8,
+          "lost": 7,
+          "gf": 14,
+          "ga": 21,
+          "pts": 14,
+          "gf_per_game": 0.824,
+          "ga_per_game": 1.235,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": "Levante",
+          "played": 17,
+          "won": 2,
+          "draw": 7,
+          "lost": 8,
+          "gf": 22,
+          "ga": 31,
+          "pts": 13,
+          "gf_per_game": 1.294,
+          "ga_per_game": 1.824,
+          "form": ""
+        },
+        {
+          "rank": 19,
+          "team": "Elche",
+          "played": 17,
+          "won": 2,
+          "draw": 6,
+          "lost": 9,
+          "gf": 17,
+          "ga": 28,
+          "pts": 12,
+          "gf_per_game": 1.0,
+          "ga_per_game": 1.647,
+          "form": ""
+        },
+        {
+          "rank": 20,
+          "team": "Málaga",
+          "played": 17,
+          "won": 0,
+          "draw": 5,
+          "lost": 12,
+          "gf": 15,
+          "ga": 43,
+          "pts": 5,
+          "gf_per_game": 0.882,
+          "ga_per_game": 2.529,
+          "form": ""
+        }
+      ],
+      "top_scorers": [],
+      "matches": []
+    },
+    "seriea": {
+      "id": "seriea",
+      "name": "Serie A",
+      "source": "ESPN",
+      "current_round_label": "Aktueller Spieltag",
+      "params_adaptive": {
+        "home_adv": 1.13,
+        "rho": -0.12,
+        "ht_share": 0.43
+      },
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Lazio",
+          "played": 16,
+          "won": 13,
+          "draw": 3,
+          "lost": 0,
+          "gf": 40,
+          "ga": 15,
+          "pts": 42,
+          "gf_per_game": 2.5,
+          "ga_per_game": 0.938,
+          "form": ""
+        },
+        {
+          "rank": 2,
+          "team": "Internazionale",
+          "played": 16,
+          "won": 11,
+          "draw": 4,
+          "lost": 1,
+          "gf": 48,
+          "ga": 25,
+          "pts": 37,
+          "gf_per_game": 3.0,
+          "ga_per_game": 1.562,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": "AC Milan",
+          "played": 16,
+          "won": 10,
+          "draw": 5,
+          "lost": 1,
+          "gf": 32,
+          "ga": 16,
+          "pts": 35,
+          "gf_per_game": 2.0,
+          "ga_per_game": 1.0,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": "AS Roma",
+          "played": 16,
+          "won": 10,
+          "draw": 3,
+          "lost": 3,
+          "gf": 41,
+          "ga": 17,
+          "pts": 33,
+          "gf_per_game": 2.562,
+          "ga_per_game": 1.062,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": "Como",
+          "played": 16,
+          "won": 10,
+          "draw": 3,
+          "lost": 3,
+          "gf": 26,
+          "ga": 14,
+          "pts": 33,
+          "gf_per_game": 1.625,
+          "ga_per_game": 0.875,
+          "form": ""
+        },
+        {
+          "rank": 6,
+          "team": "Juventus",
+          "played": 16,
+          "won": 8,
+          "draw": 3,
+          "lost": 5,
+          "gf": 27,
+          "ga": 17,
+          "pts": 27,
+          "gf_per_game": 1.688,
+          "ga_per_game": 1.062,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": "Frosinone",
+          "played": 16,
+          "won": 8,
+          "draw": 3,
+          "lost": 5,
+          "gf": 37,
+          "ga": 32,
+          "pts": 27,
+          "gf_per_game": 2.312,
+          "ga_per_game": 2.0,
+          "form": ""
+        },
+        {
+          "rank": 8,
+          "team": "Bologna",
+          "played": 16,
+          "won": 7,
+          "draw": 4,
+          "lost": 5,
+          "gf": 22,
+          "ga": 18,
+          "pts": 25,
+          "gf_per_game": 1.375,
+          "ga_per_game": 1.125,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": "Atalanta",
+          "played": 16,
+          "won": 6,
+          "draw": 5,
+          "lost": 5,
+          "gf": 30,
+          "ga": 29,
+          "pts": 23,
+          "gf_per_game": 1.875,
+          "ga_per_game": 1.812,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": "Napoli",
+          "played": 16,
+          "won": 5,
+          "draw": 6,
+          "lost": 5,
+          "gf": 22,
+          "ga": 18,
+          "pts": 21,
+          "gf_per_game": 1.375,
+          "ga_per_game": 1.125,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": "Torino",
+          "played": 16,
+          "won": 5,
+          "draw": 4,
+          "lost": 7,
+          "gf": 22,
+          "ga": 25,
+          "pts": 19,
+          "gf_per_game": 1.375,
+          "ga_per_game": 1.562,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": "Monza",
+          "played": 16,
+          "won": 6,
+          "draw": 1,
+          "lost": 9,
+          "gf": 26,
+          "ga": 31,
+          "pts": 19,
+          "gf_per_game": 1.625,
+          "ga_per_game": 1.938,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": "Cagliari",
+          "played": 16,
+          "won": 5,
+          "draw": 2,
+          "lost": 9,
+          "gf": 11,
+          "ga": 22,
+          "pts": 17,
+          "gf_per_game": 0.688,
+          "ga_per_game": 1.375,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": "Genoa",
+          "played": 16,
+          "won": 5,
+          "draw": 2,
+          "lost": 9,
+          "gf": 15,
+          "ga": 27,
+          "pts": 17,
+          "gf_per_game": 0.938,
+          "ga_per_game": 1.688,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": "Sassuolo",
+          "played": 16,
+          "won": 4,
+          "draw": 3,
+          "lost": 9,
+          "gf": 22,
+          "ga": 34,
+          "pts": 15,
+          "gf_per_game": 1.375,
+          "ga_per_game": 2.125,
+          "form": ""
+        },
+        {
+          "rank": 16,
+          "team": "Lecce",
+          "played": 16,
+          "won": 4,
+          "draw": 1,
+          "lost": 11,
+          "gf": 15,
+          "ga": 33,
+          "pts": 13,
+          "gf_per_game": 0.938,
+          "ga_per_game": 2.062,
+          "form": ""
+        },
+        {
+          "rank": 17,
+          "team": "Fiorentina",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "gf": 21,
+          "ga": 34,
+          "pts": 12,
+          "gf_per_game": 1.312,
+          "ga_per_game": 2.125,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": "Udinese",
+          "played": 16,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "gf": 18,
+          "ga": 33,
+          "pts": 12,
+          "gf_per_game": 1.125,
+          "ga_per_game": 2.062,
+          "form": ""
+        },
+        {
+          "rank": 19,
+          "team": "Venezia",
+          "played": 16,
+          "won": 3,
+          "draw": 2,
+          "lost": 11,
+          "gf": 11,
+          "ga": 28,
+          "pts": 11,
+          "gf_per_game": 0.688,
+          "ga_per_game": 1.75,
+          "form": ""
+        },
+        {
+          "rank": 20,
+          "team": "Parma",
+          "played": 16,
+          "won": 3,
+          "draw": 2,
+          "lost": 11,
+          "gf": 12,
+          "ga": 30,
+          "pts": 11,
+          "gf_per_game": 0.75,
+          "ga_per_game": 1.875,
+          "form": ""
+        }
+      ],
+      "top_scorers": [],
+      "matches": []
+    },
+    "ligue1": {
+      "id": "ligue1",
+      "name": "Ligue 1",
+      "source": "ESPN",
+      "current_round_label": "Aktueller Spieltag",
+      "params_adaptive": {
+        "home_adv": 1.15,
+        "rho": -0.11,
+        "ht_share": 0.44
+      },
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Paris Saint-Germain",
+          "played": 14,
+          "won": 11,
+          "draw": 2,
+          "lost": 1,
+          "gf": 31,
+          "ga": 12,
+          "pts": 35,
+          "gf_per_game": 2.214,
+          "ga_per_game": 0.857,
+          "form": ""
+        },
+        {
+          "rank": 2,
+          "team": "Marseille",
+          "played": 14,
+          "won": 9,
+          "draw": 0,
+          "lost": 5,
+          "gf": 29,
+          "ga": 18,
+          "pts": 27,
+          "gf_per_game": 2.071,
+          "ga_per_game": 1.286,
+          "form": ""
+        },
+        {
+          "rank": 3,
+          "team": "Paris FC",
+          "played": 14,
+          "won": 7,
+          "draw": 3,
+          "lost": 4,
+          "gf": 21,
+          "ga": 13,
+          "pts": 24,
+          "gf_per_game": 1.5,
+          "ga_per_game": 0.929,
+          "form": ""
+        },
+        {
+          "rank": 4,
+          "team": "Lyon",
+          "played": 14,
+          "won": 7,
+          "draw": 2,
+          "lost": 5,
+          "gf": 20,
+          "ga": 15,
+          "pts": 23,
+          "gf_per_game": 1.429,
+          "ga_per_game": 1.071,
+          "form": ""
+        },
+        {
+          "rank": 5,
+          "team": "AS Monaco",
+          "played": 14,
+          "won": 6,
+          "draw": 5,
+          "lost": 3,
+          "gf": 21,
+          "ga": 18,
+          "pts": 23,
+          "gf_per_game": 1.5,
+          "ga_per_game": 1.286,
+          "form": ""
+        },
+        {
+          "rank": 6,
+          "team": "Stade Rennais",
+          "played": 14,
+          "won": 7,
+          "draw": 2,
+          "lost": 5,
+          "gf": 32,
+          "ga": 30,
+          "pts": 23,
+          "gf_per_game": 2.286,
+          "ga_per_game": 2.143,
+          "form": ""
+        },
+        {
+          "rank": 7,
+          "team": "Lille",
+          "played": 14,
+          "won": 6,
+          "draw": 4,
+          "lost": 4,
+          "gf": 16,
+          "ga": 13,
+          "pts": 22,
+          "gf_per_game": 1.143,
+          "ga_per_game": 0.929,
+          "form": ""
+        },
+        {
+          "rank": 8,
+          "team": "Lorient",
+          "played": 14,
+          "won": 6,
+          "draw": 4,
+          "lost": 4,
+          "gf": 14,
+          "ga": 11,
+          "pts": 22,
+          "gf_per_game": 1.0,
+          "ga_per_game": 0.786,
+          "form": ""
+        },
+        {
+          "rank": 9,
+          "team": "Brest",
+          "played": 14,
+          "won": 6,
+          "draw": 3,
+          "lost": 5,
+          "gf": 23,
+          "ga": 17,
+          "pts": 21,
+          "gf_per_game": 1.643,
+          "ga_per_game": 1.214,
+          "form": ""
+        },
+        {
+          "rank": 10,
+          "team": "Lens",
+          "played": 14,
+          "won": 6,
+          "draw": 2,
+          "lost": 6,
+          "gf": 25,
+          "ga": 20,
+          "pts": 20,
+          "gf_per_game": 1.786,
+          "ga_per_game": 1.429,
+          "form": ""
+        },
+        {
+          "rank": 11,
+          "team": "Nice",
+          "played": 14,
+          "won": 6,
+          "draw": 2,
+          "lost": 6,
+          "gf": 22,
+          "ga": 19,
+          "pts": 20,
+          "gf_per_game": 1.571,
+          "ga_per_game": 1.357,
+          "form": ""
+        },
+        {
+          "rank": 12,
+          "team": "Toulouse",
+          "played": 14,
+          "won": 4,
+          "draw": 6,
+          "lost": 4,
+          "gf": 20,
+          "ga": 20,
+          "pts": 18,
+          "gf_per_game": 1.429,
+          "ga_per_game": 1.429,
+          "form": ""
+        },
+        {
+          "rank": 13,
+          "team": "Le Mans",
+          "played": 14,
+          "won": 3,
+          "draw": 6,
+          "lost": 5,
+          "gf": 17,
+          "ga": 24,
+          "pts": 15,
+          "gf_per_game": 1.214,
+          "ga_per_game": 1.714,
+          "form": ""
+        },
+        {
+          "rank": 14,
+          "team": "Troyes",
+          "played": 14,
+          "won": 4,
+          "draw": 2,
+          "lost": 8,
+          "gf": 13,
+          "ga": 24,
+          "pts": 14,
+          "gf_per_game": 0.929,
+          "ga_per_game": 1.714,
+          "form": ""
+        },
+        {
+          "rank": 15,
+          "team": "Strasbourg",
+          "played": 14,
+          "won": 4,
+          "draw": 1,
+          "lost": 9,
+          "gf": 21,
+          "ga": 27,
+          "pts": 13,
+          "gf_per_game": 1.5,
+          "ga_per_game": 1.929,
+          "form": ""
+        },
+        {
+          "rank": 16,
+          "team": "AJ Auxerre",
+          "played": 14,
+          "won": 3,
+          "draw": 4,
+          "lost": 7,
+          "gf": 16,
+          "ga": 29,
+          "pts": 13,
+          "gf_per_game": 1.143,
+          "ga_per_game": 2.071,
+          "form": ""
+        },
+        {
+          "rank": 17,
+          "team": "Angers",
+          "played": 14,
+          "won": 3,
+          "draw": 2,
+          "lost": 9,
+          "gf": 13,
+          "ga": 30,
+          "pts": 11,
+          "gf_per_game": 0.929,
+          "ga_per_game": 2.143,
+          "form": ""
+        },
+        {
+          "rank": 18,
+          "team": "Le Havre AC",
+          "played": 14,
+          "won": 2,
+          "draw": 2,
+          "lost": 10,
+          "gf": 14,
+          "ga": 28,
+          "pts": 8,
+          "gf_per_game": 1.0,
+          "ga_per_game": 2.0,
+          "form": ""
+        }
+      ],
+      "top_scorers": [],
+      "matches": []
+    }
+  }
+}
