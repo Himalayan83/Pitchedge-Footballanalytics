@@ -1,1 +1,1393 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>PitchEdge Analytics v3.1 – Selbstlernende Fußball-Prognose</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-card: #111827;
+      --bg-card-2: #182235;
+      --border: #26334d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --blue: #38bdf8;
+      --blue-soft: rgba(56, 189, 248, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.14);
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding-bottom: 84px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
 
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #10b981, #0ea5e9);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      color: #06131f;
+      flex-shrink: 0;
+    }
+    .brand h1 { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; }
+    .brand .sub { font-size: 11px; color: var(--muted); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .segmented {
+      display: inline-flex;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+    }
+    .segmented button {
+      padding: 5px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      transition: all 0.15s;
+    }
+    .segmented button.active {
+      background: var(--accent);
+      color: #04130e;
+    }
+    .btn {
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--bg-card-2);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn:hover { background: #22304a; border-color: #3b4f74; }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #04130e;
+    }
+    .btn-primary:hover { background: #34d399; }
+
+    /* Sync banner */
+    .sync-bar {
+      max-width: 1120px;
+      margin: 12px auto 0;
+      padding: 0 16px;
+    }
+    .sync-pill {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      margin-right: 6px;
+      background: var(--accent);
+    }
+    .dot.warn { background: var(--amber); }
+    .dot.err { background: var(--red); }
+
+    /* Container & Navigation */
+    .container {
+      max-width: 1120px;
+      margin: 14px auto;
+      padding: 0 16px;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      white-space: nowrap;
+      transition: all 0.15s;
+    }
+    .tab-btn.active {
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+
+    /* League chips */
+    .league-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+    .league-strip::-webkit-scrollbar { display: none; }
+    .league-chip {
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .league-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #6ee7b7;
+    }
+
+    /* Cards & Grids */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .badge-green { background: var(--accent-soft); color: #6ee7b7; }
+    .badge-blue { background: var(--blue-soft); color: #7dd3fc; }
+    .badge-amber { background: var(--amber-soft); color: #fcd34d; }
+    .badge-red { background: var(--red-soft); color: #fca5a5; }
+    .badge-muted { background: var(--bg-card-2); color: var(--muted); }
+
+    .match-teams {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 10px;
+    }
+    .team-box { display: flex; flex-direction: column; gap: 2px; }
+    .team-box.away { text-align: right; }
+    .team-name { font-size: 15px; font-weight: 800; color: var(--text); }
+    .team-meta { font-size: 11px; color: var(--muted); }
+    .score-center {
+      text-align: center;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      min-width: 68px;
+    }
+    .score-main { font-size: 16px; font-weight: 800; letter-spacing: 0.03em; }
+    .score-sub { font-size: 10px; color: var(--muted); }
+
+    /* Probability Bar */
+    .prob-bar {
+      display: flex;
+      height: 10px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--bg-card-2);
+      gap: 2px;
+    }
+    .prob-h { background: var(--accent); }
+    .prob-d { background: #64748b; }
+    .prob-a { background: var(--blue); }
+
+    .prob-labels {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      text-align: center;
+    }
+    .prob-cell {
+      background: var(--bg-card-2);
+      border-radius: 9px;
+      padding: 6px 4px;
+      border: 1px solid rgba(38, 51, 77, 0.7);
+    }
+    .prob-cell .lbl { font-size: 10px; color: var(--muted); text-transform: uppercase; }
+    .prob-cell .val { font-size: 14px; font-weight: 800; }
+    .prob-cell .odds { font-size: 10px; color: var(--muted); }
+
+    .metrics-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11px;
+    }
+    .metric-chip {
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 8px;
+      color: var(--muted);
+    }
+    .metric-chip strong { color: var(--text); }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(38, 51, 77, 0.65);
+    }
+
+    /* Tables */
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .panel h2 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td {
+      padding: 8px 8px;
+      border-bottom: 1px solid rgba(38, 51, 77, 0.7);
+      text-align: left;
+      white-space: nowrap;
+    }
+    th { color: var(--muted); font-weight: 700; font-size: 11px; text-transform: uppercase; }
+    td.num, th.num { text-align: right; }
+
+    /* KPI cards */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .kpi {
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .kpi .k-label { font-size: 11px; color: var(--muted); }
+    .kpi .k-val { font-size: 20px; font-weight: 800; margin-top: 4px; }
+    .kpi .k-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.78);
+      backdrop-filter: blur(4px);
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      width: 100%;
+      max-width: 680px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 18px;
+    }
+    .heatmap {
+      display: grid;
+      grid-template-columns: 42px repeat(6, 1fr);
+      gap: 4px;
+      margin-top: 10px;
+      font-size: 11px;
+      text-align: center;
+    }
+    .hm-head { color: var(--muted); font-weight: 700; padding: 6px 2px; }
+    .hm-cell {
+      border-radius: 6px;
+      padding: 7px 2px;
+      font-weight: 700;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    .slider-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      align-items: center;
+      margin: 8px 0;
+      font-size: 12px;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      background: var(--bg-card);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+    .chart-box { position: relative; height: 240px; width: 100%; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    .switch-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-logo">PE</div>
+        <div>
+          <h1>PitchEdge Analytics <span style="color:var(--accent);font-size:12px;">v3.1</span></h1>
+          <div class="sub">Dixon-Coles Engine &amp; Selbstlern-System · 7 Wettbewerbe</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="segmented" title="Zwischen lernendem Modell und festem Basis-Modell wechseln">
+          <button id="btn-mode-adaptive" class="active" onclick="setModelMode('adaptive')">Adaptiv</button>
+          <button id="btn-mode-basis" onclick="setModelMode('basis')">Basis</button>
+        </div>
+        <button class="btn btn-primary" id="btn-sync" onclick="syncAllData(true)">↻ Sync</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="sync-bar">
+    <div class="sync-pill">
+      <div id="sync-status"><span class="dot"></span>Lade Datenbank...</div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span id="sync-meta" style="color:var(--muted);">—</span>
+        <span id="badge-source" class="badge badge-blue">Init</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="matches" onclick="switchTab('matches')">⚽ Aktueller Spieltag</button>
+      <button class="tab-btn" data-tab="standings" onclick="switchTab('standings')">📊 Tabelle &amp; Torjäger</button>
+      <button class="tab-btn" data-tab="learning" onclick="switchTab('learning')">🧠 Lern-Engine</button>
+      <button class="tab-btn" data-tab="lab" onclick="switchTab('lab')">🧪 Test-Labor</button>
+    </nav>
+
+    <!-- League Filter (Matches & Standings) -->
+    <div id="league-strip" class="league-strip"></div>
+
+    <!-- TAB 1: MATCHES -->
+    <section id="tab-matches">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <div>
+          <h2 id="current-league-title" style="font-size:18px;font-weight:800;">Wettbewerb</h2>
+          <div id="current-round-sub" style="font-size:12px;color:var(--muted);">Strikt nur der anstehende Spieltag</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn" onclick="lockAllVisible()">🔒 Alle sichtbaren einfrieren</button>
+        </div>
+      </div>
+      <div id="matches-grid" class="grid"></div>
+    </section>
+
+    <!-- TAB 2: STANDINGS & SCORERS -->
+    <section id="tab-standings" class="hidden">
+      <div class="two-col">
+        <div class="panel">
+          <h2><span>Aktuelle Tabelle</span><span id="standings-source" class="badge badge-muted">—</span></h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th><th>Team</th><th class="num">Sp</th><th class="num">S-U-N</th><th class="num">Tore</th><th class="num">ØT/Sp</th><th class="num">Pkt</th>
+                </tr>
+              </thead>
+              <tbody id="standings-body"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="panel">
+          <h2><span>Top-Torjäger</span><span class="badge badge-blue">Saison</span></h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>#</th><th>Spieler</th><th class="num">Tore</th></tr>
+              </thead>
+              <tbody id="scorers-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: LEARNING ENGINE -->
+    <section id="tab-learning" class="hidden">
+      <div class="kpi-grid" id="learning-kpis"></div>
+
+      <div class="panel">
+        <h2>
+          <span>Gelernte Liga-Parameter (Ebene 2 &amp; 3)</span>
+          <button class="btn" onclick="exportMarkdownReport()">⬇ Bericht (.md)</button>
+        </h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Wettbewerb</th>
+                <th class="num">Heimvorteil</th>
+                <th class="num">Dixon-Coles ρ</th>
+                <th class="num">1.-HZ-Anteil</th>
+                <th class="num">Datenquelle</th>
+              </tr>
+            </thead>
+            <tbody id="params-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span>Audit-Protokoll &amp; Spieltags-Lernen</span><span class="badge badge-green">Guardrails aktiv</span></h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Zeitpunkt</th><th class="num">Neu</th><th class="num">Gesamt</th><th class="num">Brier Basis</th><th class="num">Brier Adaptiv</th><th>Aktion / Status</th>
+              </tr>
+            </thead>
+            <tbody id="audit-log-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: TEST LAB -->
+    <section id="tab-lab" class="hidden">
+      <div class="panel">
+        <h2>
+          <span>Paper-Trading &amp; Modell-Kalibrierung</span>
+          <label class="switch-label">
+            <input type="checkbox" id="chk-tax" checked onchange="renderLab()" />
+            5,3 % dt. Wettsteuer berücksichtigen
+          </label>
+        </h2>
+        <div class="kpi-grid" id="lab-kpis"></div>
+        <div class="two-col">
+          <div class="panel" style="margin:0;background:var(--bg-card-2);">
+            <h2 style="font-size:14px;">Brier-Score-Verlauf (Basis vs. Adaptiv)</h2>
+            <div class="chart-box"><canvas id="chart-brier"></canvas></div>
+          </div>
+          <div class="panel" style="margin:0;background:var(--bg-card-2);">
+            <h2 style="font-size:14px;">Kalibrierung (Prognose vs. Realität)</h2>
+            <div class="chart-box"><canvas id="chart-calib"></canvas></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2><span>Ausgewertete Lock-In-Spiele</span><span id="audited-count-badge" class="badge badge-muted">0 Spiele</span></h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Liga</th><th>Partie</th><th class="num">Endstand</th><th class="num">Tipp (1X2)</th><th class="num">Brier Basis</th><th class="num">Brier Adaptiv</th>
+              </tr>
+            </thead>
+            <tbody id="audited-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detail Modal (Dixon-Coles Heatmap + 1. HZ + Kader/Ausfall-Simulator) -->
+  <div id="detail-modal" class="modal-backdrop" onclick="if(event.target===this) closeModal()">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+        <div>
+          <h2 id="modal-title" style="font-size:17px;font-weight:800;">Detailanalyse</h2>
+          <div id="modal-sub" style="font-size:12px;color:var(--muted);">Dixon-Coles Ergebnis-Matrix (0:0 – 5:5)</div>
+        </div>
+        <button class="btn" onclick="closeModal()">✕ Schließen</button>
+      </div>
+
+      <div class="panel" style="background:var(--bg-card-2);margin-bottom:12px;">
+        <div style="font-size:12px;font-weight:700;margin-bottom:6px;">⚡ Kurzfristiger Kader- &amp; Ausfall-Simulator (vor Anstoß)</div>
+        <div class="slider-row">
+          <label>Heim-Offensiv/Ausfall-Anpassung: <strong id="sim-h-val">0 %</strong></label>
+          <input type="range" id="sim-h" min="-25" max="15" value="0" oninput="updateModalSimulation()" />
+        </div>
+        <div class="slider-row">
+          <label>Auswärts-Offensiv/Ausfall-Anpassung: <strong id="sim-a-val">0 %</strong></label>
+          <input type="range" id="sim-a" min="-25" max="15" value="0" oninput="updateModalSimulation()" />
+        </div>
+      </div>
+
+      <div id="modal-summary" class="kpi-grid"></div>
+      <div style="font-size:12px;font-weight:700;margin-top:6px;">Ergebnis-Heatmap (Zeilen = Heim, Spalten = Auswärts)</div>
+      <div id="modal-heatmap" class="heatmap"></div>
+
+      <div style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <div id="modal-ht-info" style="font-size:12px;color:var(--muted);"></div>
+        <button class="btn btn-primary" id="modal-lock-btn">🔒 Prognose jetzt einfrieren</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+const LEAGUE_META = [
+  { id: "ucl",    label: "🏆 Champions League", openliga: "ucl", espn: "uefa.champions", ha: 1.12, rho: -0.11, ht: 0.44, avgG: 1.48 },
+  { id: "bl1",    label: "🇩🇪 1. Bundesliga",    openliga: "bl1", espn: "ger.1",          ha: 1.15, rho: -0.10, ht: 0.45, avgG: 1.56 },
+  { id: "bl2",    label: "🇩🇪 2. Bundesliga",    openliga: "bl2", espn: "ger.2",          ha: 1.14, rho: -0.10, ht: 0.44, avgG: 1.48 },
+  { id: "pl",     label: "🏴 Premier League",   openliga: null,  espn: "eng.1",          ha: 1.14, rho: -0.11, ht: 0.44, avgG: 1.49 },
+  { id: "laliga", label: "🇪🇸 LaLiga",           openliga: null,  espn: "esp.1",          ha: 1.16, rho: -0.12, ht: 0.43, avgG: 1.32 },
+  { id: "seriea", label: "🇮🇹 Serie A",          openliga: null,  espn: "ita.1",          ha: 1.13, rho: -0.12, ht: 0.43, avgG: 1.35 },
+  { id: "ligue1", label: "🇫🇷 Ligue 1",          openliga: null,  espn: "fra.1",          ha: 1.15, rho: -0.11, ht: 0.44, avgG: 1.40 }
+];
+
+const LS_LOCKS = "pitchedge_local_locks_v31";
+let APP_DB = null;
+let ACTIVE_LEAGUE = "bl1";
+let ACTIVE_TAB = "matches";
+let MODEL_MODE = "adaptive";
+let ACTIVE_MODAL_MATCH = null;
+let CHART_BRIER = null;
+let CHART_CALIB = null;
+
+function getLocalLocks() {
+  try { return JSON.parse(localStorage.getItem(LS_LOCKS) || "{}"); }
+  catch { return {}; }
+}
+function saveLocalLocks(obj) {
+  try { localStorage.setItem(LS_LOCKS, JSON.stringify(obj)); } catch {}
+}
+
+// ---------- Dixon-Coles Mathematik (Client-Fallback & Simulator) ----------
+function factorial(n) { let r = 1; for (let i = 2; i <= n; i++) r *= i; return r; }
+function poisson(k, lam) { lam = Math.max(0.05, lam); return Math.exp(-lam) * Math.pow(lam, k) / factorial(k); }
+function dcTau(x, y, lam, mu, rho) {
+  if (x === 0 && y === 0) return Math.max(0.01, 1 - lam * mu * rho);
+  if (x === 0 && y === 1) return Math.max(0.01, 1 + lam * rho);
+  if (x === 1 && y === 0) return Math.max(0.01, 1 + mu * rho);
+  if (x === 1 && y === 1) return Math.max(0.01, 1 - rho);
+  return 1;
+}
+function computeDixonColes(lam, mu, rho = -0.11, maxG = 6) {
+  const mat = [];
+  let total = 0;
+  for (let h = 0; h <= maxG; h++) {
+    const row = [];
+    const ph = poisson(h, lam);
+    for (let a = 0; a <= maxG; a++) {
+      const p = ph * poisson(a, mu) * dcTau(h, a, lam, mu, rho);
+      row.push(p);
+      total += p;
+    }
+    mat.push(row);
+  }
+  let home = 0, draw = 0, away = 0, over25 = 0, btts = 0;
+  const scores = [];
+  for (let h = 0; h <= maxG; h++) {
+    for (let a = 0; a <= maxG; a++) {
+      const p = mat[h][a] / total;
+      mat[h][a] = p;
+      if (h > a) home += p;
+      else if (h === a) draw += p;
+      else away += p;
+      if (h + a >= 3) over25 += p;
+      if (h >= 1 && a >= 1) btts += p;
+      scores.push({ score: `${h}:${a}`, prob: p });
+    }
+  }
+  scores.sort((x, y) => y.prob - x.prob);
+  return { home, draw, away, over25, btts, xg_home: lam, xg_away: mu, top_scores: scores.slice(0, 3), matrix: mat };
+}
+
+function fmtPct(v) { return (v * 100).toFixed(1).replace(".", ",") + " %"; }
+function fmtOdds(v) { return v > 0.01 ? (1 / v).toFixed(2).replace(".", ",") : "—"; }
+function fmtDate(iso) {
+  if (!iso) return "Termin offen";
+  const d = new Date(iso);
+  if (isNaN(d)) return iso;
+  return d.toLocaleString("de-DE", { weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+}
+function seasonYearNow() {
+  const now = new Date();
+  return now.getMonth() >= 6 ? now.getFullYear() : now.getFullYear() - 1;
+}
+
+// ---------- Daten laden: 1. GitHub Pages database.json -> 2. Browser Live-API ----------
+async function syncAllData(force = false) {
+  const statusEl = document.getElementById("sync-status");
+  const metaEl = document.getElementById("sync-meta");
+  const badgeEl = document.getElementById("badge-source");
+  statusEl.innerHTML = `<span class="dot warn"></span>Synchronisiere aktuelle Spieltags-Datenbank...`;
+
+  // 1) Zuerst die täglich von GitHub Actions erzeugte database.json laden
+  try {
+    const res = await fetch(`./database.json?t=${Date.now()}`, { cache: "no-store" });
+    if (res.ok) {
+      const json = await res.json();
+      if (json && json.leagues && Object.keys(json.leagues).length > 0) {
+        APP_DB = json;
+        statusEl.innerHTML = `<span class="dot"></span>Tages-Datenbank aktiv (GitHub Actions Auto-Sync)`;
+        metaEl.textContent = `Stand: ${fmtDate(json.generated_at)} · Saison ${json.season || ""}`;
+        badgeEl.className = "badge badge-green";
+        badgeEl.textContent = "database.json";
+        pickDefaultLeague();
+        renderAll();
+        return;
+      }
+    }
+  } catch (e) {
+    console.info("database.json noch nicht vorhanden – starte direkten Browser-Live-Sync.");
+  }
+
+  // 2) Fallback: Direkter Live-Sync über OpenLigaDB & ESPN Public API
+  try {
+    const liveDb = await fetchDirectLiveFallback();
+    APP_DB = liveDb;
+    statusEl.innerHTML = `<span class="dot warn"></span>Direkter Live-Sync aktiv (database.json noch nicht erzeugt)`;
+    metaEl.textContent = `Stand: ${fmtDate(liveDb.generated_at)} · Browser-Live-Modus`;
+    badgeEl.className = "badge badge-amber";
+    badgeEl.textContent = "Live-API";
+    pickDefaultLeague();
+    renderAll();
+  } catch (err) {
+    statusEl.innerHTML = `<span class="dot err"></span>Sync fehlgeschlagen – bitte GitHub Actions einmal ausführen.`;
+    badgeEl.className = "badge badge-red";
+    badgeEl.textContent = "Offline";
+  }
+}
+
+async function fetchDirectLiveFallback() {
+  const season = seasonYearNow();
+  const leaguesOut = {};
+  const today = new Date();
+  const ymd = (d) => d.toISOString().slice(0, 10).replace(/-/g, "");
+  const dStart = ymd(new Date(today.getTime() - 3 * 86400000));
+  const dEnd = ymd(new Date(today.getTime() + 7 * 86400000));
+
+  await Promise.all(LEAGUE_META.map(async (cfg) => {
+    let matches = [], standings = [], scorers = [], roundLabel = "Aktueller Spieltag", source = "Live";
+    try {
+      if (cfg.openliga) {
+        const gRes = await fetch(`https://api.openligadb.de/getcurrentgroup/${cfg.openliga}`);
+        const grp = await gRes.json();
+        roundLabel = grp.groupName || `${grp.groupOrderID}. Spieltag`;
+        const [mRes, tRes, sRes] = await Promise.all([
+          fetch(`https://api.openligadb.de/getmatchdata/${cfg.openliga}/${season}/${grp.groupOrderID}`),
+          fetch(`https://api.openligadb.de/getbltable/${cfg.openliga}/${season}`),
+          fetch(`https://api.openligadb.de/getgoalgetters/${cfg.openliga}/${season}`)
+        ]);
+        const mJson = await mRes.json();
+        const tJson = await tRes.json();
+        const sJson = await sRes.json();
+        source = "OpenLigaDB";
+        standings = (tJson || []).map((r, i) => {
+          const mp = Math.max(1, r.matches || 0);
+          return {
+            rank: i + 1, team: r.teamName, played: r.matches || 0,
+            won: r.won || 0, draw: r.draw || 0, lost: r.lost || 0,
+            gf: r.goals || 0, ga: r.opponentGoals || 0, pts: r.points || 0,
+            gf_per_game: +((r.goals || 0) / mp).toFixed(2),
+            ga_per_game: +((r.opponentGoals || 0) / mp).toFixed(2)
+          };
+        });
+        scorers = (sJson || []).slice(0, 20).map(s => ({ name: s.goalGetterName, goals: s.goalCount || 0 }));
+        matches = (mJson || []).map(m => {
+          const resFT = (m.matchResults || []).find(x => x.resultTypeID === 2);
+          const resHT = (m.matchResults || []).find(x => x.resultTypeID === 1);
+          const home = m.team1?.teamName || "Heim";
+          const away = m.team2?.teamName || "Auswärts";
+          const pred = buildSimplePrediction(cfg, home, away, standings);
+          return {
+            id: `oldb_${cfg.openliga}_${m.matchID}`,
+            kickoff_utc: m.matchDateTimeUTC || m.matchDateTime,
+            home, away,
+            finished: !!m.matchIsFinished,
+            ft_home: resFT ? resFT.pointsTeam1 : null,
+            ft_away: resFT ? resFT.pointsTeam2 : null,
+            ht_home: resHT ? resHT.pointsTeam1 : null,
+            ht_away: resHT ? resHT.pointsTeam2 : null,
+            delta_home_pct: 0,
+            locked: false,
+            prediction_basis: pred,
+            prediction_adaptive: pred
+          };
+        });
+      } else {
+        const [sbRes, stRes] = await Promise.all([
+          fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${cfg.espn}/scoreboard?dates=${dStart}-${dEnd}`),
+          fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${cfg.espn}/standings`)
+        ]);
+        const sb = await sbRes.json();
+        const st = await stRes.json();
+        source = "ESPN";
+        const entries = st?.children?.[0]?.standings?.entries || [];
+        standings = entries.map((e, i) => {
+          const map = Object.fromEntries((e.stats || []).map(s => [s.name, s.value]));
+          const played = map.gamesPlayed || 0;
+          const mp = Math.max(1, played);
+          return {
+            rank: map.rank || i + 1, team: e.team?.displayName || "",
+            played, won: map.wins || 0, draw: map.ties || 0, lost: map.losses || 0,
+            gf: map.pointsFor || 0, ga: map.pointsAgainst || 0, pts: map.points || 0,
+            gf_per_game: +((map.pointsFor || 0) / mp).toFixed(2),
+            ga_per_game: +((map.pointsAgainst || 0) / mp).toFixed(2)
+          };
+        });
+        const allEv = (sb.events || []).map(ev => {
+          const comp = ev.competitions?.[0] || {};
+          const hC = (comp.competitors || []).find(c => c.homeAway === "home");
+          const aC = (comp.competitors || []).find(c => c.homeAway === "away");
+          const finished = !!comp.status?.type?.completed;
+          const home = hC?.team?.displayName || "Heim";
+          const away = aC?.team?.displayName || "Auswärts";
+          const pred = buildSimplePrediction(cfg, home, away, standings);
+          return {
+            id: `espn_${cfg.espn}_${ev.id}`,
+            kickoff_utc: ev.date,
+            home, away, finished,
+            ft_home: finished ? parseInt(hC?.score, 10) : null,
+            ft_away: finished ? parseInt(aC?.score, 10) : null,
+            ht_home: null, ht_away: null,
+            delta_home_pct: 0, locked: false,
+            prediction_basis: pred,
+            prediction_adaptive: pred
+          };
+        });
+        const upcoming = allEv.filter(x => !x.finished);
+        matches = upcoming.length ? upcoming : allEv;
+      }
+    } catch (e) {
+      source = "Nicht erreichbar";
+    }
+    leaguesOut[cfg.id] = {
+      id: cfg.id,
+      name: cfg.label.replace(/^[^ ]+ /, ""),
+      source,
+      current_round_label: roundLabel,
+      params_adaptive: { home_adv: cfg.ha, rho: cfg.rho, ht_share: cfg.ht },
+      standings, top_scorers: scorers, matches
+    };
+  }));
+
+  return {
+    schema_version: "3.1",
+    generated_at: new Date().toISOString(),
+    season: `${season}/${String(season + 1).slice(-2)}`,
+    learning_summary: {
+      total_audited: 0, newly_audited: 0, basis_brier: null, adaptive_brier: null,
+      note: "Starte einmal den GitHub-Actions-Workflow, um das tägliche Hintergrund-Lernen zu aktivieren."
+    },
+    audit_log: [],
+    audited_matches: [],
+    leagues: leaguesOut
+  };
+}
+
+function buildSimplePrediction(cfg, home, away, standings) {
+  const hRow = standings.find(r => r.team.toLowerCase() === home.toLowerCase());
+  const aRow = standings.find(r => r.team.toLowerCase() === away.toLowerCase());
+  const attH = hRow && hRow.played >= 3 ? Math.max(0.55, hRow.gf_per_game / cfg.avgG) : 1.0;
+  const defH = hRow && hRow.played >= 3 ? Math.max(0.55, hRow.ga_per_game / cfg.avgG) : 1.0;
+  const attA = aRow && aRow.played >= 3 ? Math.max(0.55, aRow.gf_per_game / cfg.avgG) : 1.0;
+  const defA = aRow && aRow.played >= 3 ? Math.max(0.55, aRow.ga_per_game / cfg.avgG) : 1.0;
+  const lamH = Math.min(3.5, Math.max(0.35, cfg.avgG * attH * defA * cfg.ha));
+  const lamA = Math.min(3.1, Math.max(0.30, cfg.avgG * attA * defH / Math.sqrt(cfg.ha)));
+  const ft = computeDixonColes(lamH, lamA, cfg.rho);
+  const ht = computeDixonColes(lamH * cfg.ht, lamA * cfg.ht, cfg.rho * 0.85, 4);
+  return {
+    elo_home: 1650, elo_away: 1650, fatigue_home: false, fatigue_away: false,
+    ft: {
+      home: +ft.home.toFixed(4), draw: +ft.draw.toFixed(4), away: +ft.away.toFixed(4),
+      over25: +ft.over25.toFixed(4), btts: +ft.btts.toFixed(4),
+      xg_home: +lamH.toFixed(2), xg_away: +lamA.toFixed(2),
+      top_scores: ft.top_scores
+    },
+    ht: {
+      home: +ht.home.toFixed(4), draw: +ht.draw.toFixed(4), away: +ht.away.toFixed(4),
+      xg_home: +(lamH * cfg.ht).toFixed(2), xg_away: +(lamA * cfg.ht).toFixed(2),
+      over05: +(1 - Math.exp(-(lamH + lamA) * cfg.ht)).toFixed(4)
+    }
+  };
+}
+
+function pickDefaultLeague() {
+  if (!APP_DB?.leagues) return;
+  if (APP_DB.leagues[ACTIVE_LEAGUE]?.matches?.length) return;
+  const firstWithGames = LEAGUE_META.find(l => APP_DB.leagues[l.id]?.matches?.length > 0);
+  if (firstWithGames) ACTIVE_LEAGUE = firstWithGames.id;
+}
+
+// ---------- UI Steuerung ----------
+function setModelMode(mode) {
+  MODEL_MODE = mode;
+  document.getElementById("btn-mode-adaptive").classList.toggle("active", mode === "adaptive");
+  document.getElementById("btn-mode-basis").classList.toggle("active", mode === "basis");
+  renderMatches();
+}
+
+function switchTab(tab) {
+  ACTIVE_TAB = tab;
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+  ["matches", "standings", "learning", "lab"].forEach(t => {
+    document.getElementById(`tab-${t}`).classList.toggle("hidden", t !== tab);
+  });
+  document.getElementById("league-strip").classList.toggle("hidden", tab === "learning" || tab === "lab");
+  if (tab === "lab") renderLab();
+}
+
+function selectLeague(lid) {
+  ACTIVE_LEAGUE = lid;
+  renderLeagueStrip();
+  renderMatches();
+  renderStandings();
+}
+
+function renderAll() {
+  renderLeagueStrip();
+  renderMatches();
+  renderStandings();
+  renderLearning();
+  renderLab();
+}
+
+function renderLeagueStrip() {
+  const wrap = document.getElementById("league-strip");
+  wrap.innerHTML = LEAGUE_META.map(l => {
+    const cnt = APP_DB?.leagues?.[l.id]?.matches?.length || 0;
+    return `<button class="league-chip ${l.id === ACTIVE_LEAGUE ? "active" : ""}" onclick="selectLeague('${l.id}')">
+      ${l.label} <span style="opacity:0.7;">(${cnt})</span>
+    </button>`;
+  }).join("");
+}
+
+function renderMatches() {
+  const lg = APP_DB?.leagues?.[ACTIVE_LEAGUE];
+  const grid = document.getElementById("matches-grid");
+  document.getElementById("current-league-title").textContent = lg?.name || "Wettbewerb";
+  document.getElementById("current-round-sub").textContent =
+    `${lg?.current_round_label || "Aktueller Spieltag"} · Quelle: ${lg?.source || "—"} · Modell: ${MODEL_MODE === "adaptive" ? "Adaptiv (Lern-Engine)" : "Basis (Fix)"}`;
+
+  if (!lg || !lg.matches || lg.matches.length === 0) {
+    grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;">
+      Für diesen Wettbewerb stehen in den nächsten 7 Tagen aktuell keine Partien an (z. B. Winter- oder Länderspielpause).
+    </div>`;
+    return;
+  }
+
+  const localLocks = getLocalLocks();
+  grid.innerHTML = lg.matches.map((m, idx) => {
+    const pred = MODEL_MODE === "adaptive" ? (m.prediction_adaptive || m.prediction_basis) : (m.prediction_basis || m.prediction_adaptive);
+    const ft = pred.ft;
+    const ht = pred.ht;
+    const isLocked = !!(m.locked || localLocks[m.id]);
+    const delta = Number(m.delta_home_pct || 0);
+    const deltaBadge = delta > 0.3
+      ? `<span class="badge badge-green">▲ +${delta.toFixed(1)} %</span>`
+      : delta < -0.3
+        ? `<span class="badge badge-red">▼ ${delta.toFixed(1)} %</span>`
+        : "";
+    const fatBadge = (pred.fatigue_home || pred.fatigue_away)
+      ? `<span class="badge badge-amber">⚡ Engl. Woche</span>`
+      : "";
+    const topScore = ft.top_scores?.[0]?.score || "—";
+
+    return `
+      <article class="card">
+        <div class="card-header">
+          <span>${fmtDate(m.kickoff_utc)}</span>
+          <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
+            ${deltaBadge}
+            ${fatBadge}
+            <span class="badge ${m.finished ? "badge-muted" : isLocked ? "badge-green" : "badge-blue"}">
+              ${m.finished ? "Beendet" : isLocked ? "🔒 Lock-In" : "Offen"}
+            </span>
+          </div>
+        </div>
+
+        <div class="match-teams">
+          <div class="team-box">
+            <div class="team-name">${m.home}</div>
+            <div class="team-meta">Elo ${Math.round(pred.elo_home || 1650)} · xG ${Number(ft.xg_home).toFixed(2)}</div>
+          </div>
+          <div class="score-center">
+            <div class="score-main">${m.finished && m.ft_home !== null ? `${m.ft_home}:${m.ft_away}` : topScore}</div>
+            <div class="score-sub">${m.finished ? (m.ht_home !== null ? `HZ ${m.ht_home}:${m.ht_away}` : "Endstand") : "Top-Tipp"}</div>
+          </div>
+          <div class="team-box away">
+            <div class="team-name">${m.away}</div>
+            <div class="team-meta">Elo ${Math.round(pred.elo_away || 1650)} · xG ${Number(ft.xg_away).toFixed(2)}</div>
+          </div>
+        </div>
+
+        <div class="prob-bar">
+          <div class="prob-h" style="width:${(ft.home * 100).toFixed(1)}%"></div>
+          <div class="prob-d" style="width:${(ft.draw * 100).toFixed(1)}%"></div>
+          <div class="prob-a" style="width:${(ft.away * 100).toFixed(1)}%"></div>
+        </div>
+
+        <div class="prob-labels">
+          <div class="prob-cell">
+            <div class="lbl">1 · Heim</div>
+            <div class="val" style="color:#6ee7b7">${fmtPct(ft.home)}</div>
+            <div class="odds">Fair ${fmtOdds(ft.home)}</div>
+          </div>
+          <div class="prob-cell">
+            <div class="lbl">X · Remis</div>
+            <div class="val">${fmtPct(ft.draw)}</div>
+            <div class="odds">Fair ${fmtOdds(ft.draw)}</div>
+          </div>
+          <div class="prob-cell">
+            <div class="lbl">2 · Ausw.</div>
+            <div class="val" style="color:#7dd3fc">${fmtPct(ft.away)}</div>
+            <div class="odds">Fair ${fmtOdds(ft.away)}</div>
+          </div>
+        </div>
+
+        <div class="metrics-row">
+          <span class="metric-chip">Ü 2,5: <strong>${fmtPct(ft.over25)}</strong></span>
+          <span class="metric-chip">BTTS: <strong>${fmtPct(ft.btts)}</strong></span>
+          <span class="metric-chip">1. HZ Ü0,5: <strong>${fmtPct(ht.over05)}</strong></span>
+          <span class="metric-chip">1. HZ: <strong>${Math.round(ht.home*100)}/${Math.round(ht.draw*100)}/${Math.round(ht.away*100)}</strong></span>
+        </div>
+
+        <div class="card-footer">
+          <button class="btn" onclick="openMatchModal(${idx})">🔥 Heatmap &amp; Simulator</button>
+          <button class="btn ${isLocked ? "" : "btn-primary"}" onclick="toggleLockMatch('${m.id}')">
+            ${isLocked ? "✓ Gesichert" : "🔒 Einfrieren"}
+          </button>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function toggleLockMatch(matchId) {
+  const locks = getLocalLocks();
+  if (locks[matchId]) delete locks[matchId];
+  else locks[matchId] = { locked_at: new Date().toISOString() };
+  saveLocalLocks(locks);
+  renderMatches();
+}
+
+function lockAllVisible() {
+  const lg = APP_DB?.leagues?.[ACTIVE_LEAGUE];
+  if (!lg?.matches) return;
+  const locks = getLocalLocks();
+  lg.matches.forEach(m => { if (!m.finished) locks[m.id] = { locked_at: new Date().toISOString() }; });
+  saveLocalLocks(locks);
+  renderMatches();
+}
+
+// ---------- Detail-Modal ----------
+function openMatchModal(idx) {
+  const lg = APP_DB?.leagues?.[ACTIVE_LEAGUE];
+  if (!lg?.matches?.[idx]) return;
+  ACTIVE_MODAL_MATCH = { league: lg, match: lg.matches[idx] };
+  document.getElementById("sim-h").value = 0;
+  document.getElementById("sim-a").value = 0;
+  document.getElementById("modal-title").textContent = `${lg.matches[idx].home} – ${lg.matches[idx].away}`;
+  document.getElementById("modal-sub").textContent = `${lg.name} · ${fmtDate(lg.matches[idx].kickoff_utc)}`;
+  document.getElementById("modal-lock-btn").onclick = () => {
+    toggleLockMatch(lg.matches[idx].id);
+    closeModal();
+  };
+  updateModalSimulation();
+  document.getElementById("detail-modal").classList.add("open");
+}
+
+function closeModal() {
+  document.getElementById("detail-modal").classList.remove("open");
+}
+
+function updateModalSimulation() {
+  if (!ACTIVE_MODAL_MATCH) return;
+  const { league, match } = ACTIVE_MODAL_MATCH;
+  const pred = MODEL_MODE === "adaptive" ? (match.prediction_adaptive || match.prediction_basis) : match.prediction_basis;
+  const adjH = Number(document.getElementById("sim-h").value);
+  const adjA = Number(document.getElementById("sim-a").value);
+  document.getElementById("sim-h-val").textContent = `${adjH > 0 ? "+" : ""}${adjH} %`;
+  document.getElementById("sim-a-val").textContent = `${adjA > 0 ? "+" : ""}${adjA} %`;
+
+  const lam = Math.max(0.2, pred.ft.xg_home * (1 + adjH / 100));
+  const mu = Math.max(0.2, pred.ft.xg_away * (1 + adjA / 100));
+  const rho = league.params_adaptive?.rho ?? -0.11;
+  const htShare = league.params_adaptive?.ht_share ?? 0.44;
+  const dc = computeDixonColes(lam, mu, rho, 5);
+  const ht = computeDixonColes(lam * htShare, mu * htShare, rho * 0.85, 4);
+
+  document.getElementById("modal-summary").innerHTML = `
+    <div class="kpi"><div class="k-label">Heimsieg (1)</div><div class="k-val" style="color:#6ee7b7">${fmtPct(dc.home)}</div><div class="k-sub">Fair ${fmtOdds(dc.home)}</div></div>
+    <div class="kpi"><div class="k-label">Remis (X)</div><div class="k-val">${fmtPct(dc.draw)}</div><div class="k-sub">Fair ${fmtOdds(dc.draw)}</div></div>
+    <div class="kpi"><div class="k-label">Auswärtssieg (2)</div><div class="k-val" style="color:#7dd3fc">${fmtPct(dc.away)}</div><div class="k-sub">Fair ${fmtOdds(dc.away)}</div></div>
+    <div class="kpi"><div class="k-label">xG · Über 2,5</div><div class="k-val">${lam.toFixed(2)} : ${mu.toFixed(2)}</div><div class="k-sub">Ü2,5: ${fmtPct(dc.over25)} · BTTS: ${fmtPct(dc.btts)}</div></div>
+  `;
+
+  let maxP = 0.01;
+  for (let h = 0; h <= 5; h++) for (let a = 0; a <= 5; a++) maxP = Math.max(maxP, dc.matrix[h][a]);
+  let hmHtml = `<div class="hm-head">H \\ A</div>` + [0,1,2,3,4,5].map(a => `<div class="hm-head">${a}</div>`).join("");
+  for (let h = 0; h <= 5; h++) {
+    hmHtml += `<div class="hm-head">${h}</div>`;
+    for (let a = 0; a <= 5; a++) {
+      const p = dc.matrix[h][a];
+      const alpha = Math.min(0.88, 0.08 + (p / maxP) * 0.78).toFixed(2);
+      hmHtml += `<div class="hm-cell" style="background:rgba(16,185,129,${alpha});color:${p/maxP > 0.5 ? "#04130e" : "#e2e8f0"}">${(p*100).toFixed(1)}%</div>`;
+    }
+  }
+  document.getElementById("modal-heatmap").innerHTML = hmHtml;
+  document.getElementById("modal-ht-info").textContent =
+    `1. Halbzeit: Heim ${fmtPct(ht.home)} · Remis ${fmtPct(ht.draw)} · Auswärts ${fmtPct(ht.away)}`;
+}
+
+// ---------- Tabelle & Torjäger ----------
+function renderStandings() {
+  const lg = APP_DB?.leagues?.[ACTIVE_LEAGUE];
+  document.getElementById("standings-source").textContent = lg?.source || "—";
+  const tbody = document.getElementById("standings-body");
+  const sbody = document.getElementById("scorers-body");
+
+  if (!lg?.standings?.length) {
+    tbody.innerHTML = `<tr><td colspan="7" style="color:var(--muted);text-align:center;padding:18px;">Keine Tabellendaten geladen.</td></tr>`;
+  } else {
+    tbody.innerHTML = lg.standings.map(r => `
+      <tr>
+        <td>${r.rank}</td>
+        <td style="font-weight:700;">${r.team}</td>
+        <td class="num">${r.played}</td>
+        <td class="num">${r.won}-${r.draw}-${r.lost}</td>
+        <td class="num">${r.gf}:${r.ga}</td>
+        <td class="num">${Number(r.gf_per_game || 0).toFixed(2)}</td>
+        <td class="num" style="font-weight:800;color:#6ee7b7;">${r.pts}</td>
+      </tr>
+    `).join("");
+  }
+
+  if (!lg?.top_scorers?.length) {
+    sbody.innerHTML = `<tr><td colspan="3" style="color:var(--muted);text-align:center;padding:18px;">Torjägerliste für diese Liga über OpenLigaDB verfügbar (BL1, BL2, UCL).</td></tr>`;
+  } else {
+    sbody.innerHTML = lg.top_scorers.slice(0, 20).map((s, i) => `
+      <tr>
+        <td>${i + 1}</td>
+        <td style="font-weight:700;">${s.name}</td>
+        <td class="num" style="font-weight:800;color:#7dd3fc;">${s.goals}</td>
+      </tr>
+    `).join("");
+  }
+}
+
+// ---------- Lern-Engine ----------
+function renderLearning() {
+  const sum = APP_DB?.learning_summary || {};
+  const bB = sum.basis_brier != null ? Number(sum.basis_brier).toFixed(4) : "—";
+  const aB = sum.adaptive_brier != null ? Number(sum.adaptive_brier).toFixed(4) : "—";
+  const diff = (sum.basis_brier != null && sum.adaptive_brier != null)
+    ? ((sum.basis_brier - sum.adaptive_brier) * 1000).toFixed(1)
+    : null;
+
+  document.getElementById("learning-kpis").innerHTML = `
+    <div class="kpi"><div class="k-label">Ausgewertete Lock-In-Spiele</div><div class="k-val">${sum.total_audited ?? 0}</div><div class="k-sub">Neu im letzten Lauf: ${sum.newly_audited ?? 0}</div></div>
+    <div class="kpi"><div class="k-label">Brier Score · Basis</div><div class="k-val">${bB}</div><div class="k-sub">Niedriger = präziser</div></div>
+    <div class="kpi"><div class="k-label">Brier Score · Adaptiv</div><div class="k-val" style="color:#6ee7b7">${aB}</div><div class="k-sub">${diff !== null ? (Number(diff) >= 0 ? `▲ ${diff} mBrier besser` : `▼ ${Math.abs(diff)} mBrier (Rollback-Check aktiv)`) : "Sammelt noch Referenzspiele"}</div></div>
+    <div class="kpi"><div class="k-label">Lern-Status</div><div class="k-val" style="font-size:14px;margin-top:6px;">${sum.total_audited >= 25 ? "Aktiv (3 Ebenen)" : "Ebene 1 aktiv"}</div><div class="k-sub">${sum.note || "Automatisch nach jedem Spieltag"}</div></div>
+  `;
+
+  document.getElementById("params-body").innerHTML = LEAGUE_META.map(cfg => {
+    const lg = APP_DB?.leagues?.[cfg.id];
+    const p = lg?.params_adaptive || { home_adv: cfg.ha, rho: cfg.rho, ht_share: cfg.ht };
+    return `
+      <tr>
+        <td style="font-weight:700;">${cfg.label}</td>
+        <td class="num">${Number(p.home_adv).toFixed(3)}</td>
+        <td class="num">${Number(p.rho).toFixed(3)}</td>
+        <td class="num">${(Number(p.ht_share) * 100).toFixed(0)} %</td>
+        <td class="num">${lg?.source || "—"}</td>
+      </tr>
+    `;
+  }).join("");
+
+  const log = APP_DB?.audit_log || [];
+  const logBody = document.getElementById("audit-log-body");
+  if (!log.length) {
+    logBody.innerHTML = `<tr><td colspan="6" style="color:var(--muted);text-align:center;padding:18px;">Noch keine abgeschlossenen Spieltags-Audits protokolliert. Sobald der erste Spieltag durchgelaufen ist, erscheinen hier alle Anpassungen.</td></tr>`;
+  } else {
+    logBody.innerHTML = [...log].reverse().map(e => `
+      <tr>
+        <td>${fmtDate(e.timestamp)}</td>
+        <td class="num">${e.new_games}</td>
+        <td class="num">${e.total_games}</td>
+        <td class="num">${e.basis_brier != null ? Number(e.basis_brier).toFixed(4) : "—"}</td>
+        <td class="num" style="color:#6ee7b7;font-weight:700;">${e.adaptive_brier != null ? Number(e.adaptive_brier).toFixed(4) : "—"}</td>
+        <td style="white-space:normal;min-width:220px;">${e.note || ""}</td>
+      </tr>
+    `).join("");
+  }
+}
+
+function exportMarkdownReport() {
+  const sum = APP_DB?.learning_summary || {};
+  const lines = [
+    "# PitchEdge Analytics – Lernbericht",
+    `- Stand: ${APP_DB?.generated_at || new Date().toISOString()}`,
+    `- Ausgewertete Spiele: ${sum.total_audited ?? 0}`,
+    `- Brier Basis: ${sum.basis_brier ?? "—"} | Brier Adaptiv: ${sum.adaptive_brier ?? "—"}`,
+    `- Status: ${sum.note || "—"}`,
+    "",
+    "## Liga-Parameter",
+    ...LEAGUE_META.map(c => {
+      const p = APP_DB?.leagues?.[c.id]?.params_adaptive || {};
+      return `- ${c.label}: Heimvorteil ${p.home_adv ?? c.ha}, rho ${p.rho ?? c.rho}, 1.HZ ${p.ht_share ?? c.ht}`;
+    })
+  ];
+  const blob = new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `pitchedge_report_${new Date().toISOString().slice(0,10)}.md`;
+  a.click();
+}
+
+// ---------- Test-Labor & Charts ----------
+function renderLab() {
+  const audited = APP_DB?.audited_matches || [];
+  const withTax = document.getElementById("chk-tax")?.checked;
+  const taxMult = withTax ? 0.947 : 1.0;
+
+  document.getElementById("audited-count-badge").textContent = `${audited.length} Spiele`;
+
+  let hits = 0, bankroll = 1000, staked = 0;
+  const cumBasis = [], cumAdapt = [], labels = [];
+  let sumB = 0, sumA = 0;
+
+  // Kalibrierungs-Buckets (0-20, 20-40, 40-60, 60-80, 80-100)
+  const buckets = Array.from({ length: 5 }, () => ({ predSum: 0, realSum: 0, n: 0 }));
+
+  audited.forEach((m, i) => {
+    const p = m.pred_adaptive || m.pred_basis;
+    const realRes = m.ft_home > m.ft_away ? "home" : (m.ft_home === m.ft_away ? "draw" : "away");
+    const pick = p.home >= p.draw && p.home >= p.away ? "home" : (p.away >= p.draw ? "away" : "draw");
+    const pickProb = p[pick];
+    // Konservative Fair-Quote (inkl. 4 % Buchmacher-Marge simuliert)
+    const simOdds = Math.max(1.05, (1 / Math.max(0.05, pickProb)) * 0.96);
+    const stake = 10;
+    staked += stake;
+    if (pick === realRes) {
+      hits++;
+      bankroll += stake * (simOdds * taxMult - 1);
+    } else {
+      bankroll -= stake;
+    }
+
+    sumB += Number(m.basis_brier || 0);
+    sumA += Number(m.adaptive_brier || 0);
+    labels.push(`#${i + 1}`);
+    cumBasis.push(+(sumB / (i + 1)).toFixed(4));
+    cumAdapt.push(+(sumA / (i + 1)).toFixed(4));
+
+    [["home", m.ft_home > m.ft_away ? 1 : 0], ["draw", m.ft_home === m.ft_away ? 1 : 0], ["away", m.ft_home < m.ft_away ? 1 : 0]].forEach(([k, y]) => {
+      const pr = p[k];
+      const bi = Math.min(4, Math.floor(pr * 5));
+      buckets[bi].predSum += pr;
+      buckets[bi].realSum += y;
+      buckets[bi].n++;
+    });
+  });
+
+  const hitRate = audited.length ? ((hits / audited.length) * 100).toFixed(1) + " %" : "—";
+  const roi = staked ? (((bankroll - 1000) / staked) * 100).toFixed(1) + " %" : "—";
+
+  document.getElementById("lab-kpis").innerHTML = `
+    <div class="kpi"><div class="k-label">Trefferquote (Top-Tendenz)</div><div class="k-val">${hitRate}</div><div class="k-sub">${hits} / ${audited.length} richtig</div></div>
+    <div class="kpi"><div class="k-label">Paper-Bankroll (Start 1.000 €)</div><div class="k-val" style="color:${bankroll >= 1000 ? "#6ee7b7" : "#fca5a5"}">${bankroll.toFixed(0)} €</div><div class="k-sub">10 € Flat-Stake · ${withTax ? "inkl. 5,3 % Steuer" : "steuerfrei"}</div></div>
+    <div class="kpi"><div class="k-label">Simulierter ROI</div><div class="k-val">${roi}</div><div class="k-sub">Gegen simulierte 4-%-Marge</div></div>
+  `;
+
+  const tbody = document.getElementById("audited-body");
+  if (!audited.length) {
+    tbody.innerHTML = `<tr><td colspan="6" style="color:var(--muted);text-align:center;padding:18px;">Noch keine abgeschlossenen Lock-In-Spiele vorhanden. Nach dem nächsten abgeschlossenen Spieltag füllt GitHub Actions diese Tabelle automatisch.</td></tr>`;
+  } else {
+    tbody.innerHTML = [...audited].reverse().slice(0, 40).map(m => {
+      const p = m.pred_adaptive || m.pred_basis;
+      const tip = `${Math.round(p.home*100)}/${Math.round(p.draw*100)}/${Math.round(p.away*100)}`;
+      return `
+        <tr>
+          <td><span class="badge badge-muted">${(m.league_id || "").toUpperCase()}</span></td>
+          <td style="font-weight:700;">${m.home} – ${m.away}</td>
+          <td class="num" style="font-weight:800;">${m.ft_home}:${m.ft_away}</td>
+          <td class="num">${tip}</td>
+          <td class="num">${Number(m.basis_brier).toFixed(4)}</td>
+          <td class="num" style="color:#6ee7b7;font-weight:700;">${Number(m.adaptive_brier).toFixed(4)}</td>
+        </tr>
+      `;
+    }).join("");
+  }
+
+  // Charts nur zeichnen, wenn sichtbar & Chart.js geladen
+  if (typeof Chart === "undefined") return;
+  const ctxB = document.getElementById("chart-brier")?.getContext("2d");
+  if (ctxB) {
+    if (CHART_BRIER) CHART_BRIER.destroy();
+    CHART_BRIER = new Chart(ctxB, {
+      type: "line",
+      data: {
+        labels: labels.length ? labels : ["Start"],
+        datasets: [
+          { label: "Basis-Modell", data: cumBasis.length ? cumBasis : [0.22], borderColor: "#94a3b8", tension: 0.25 },
+          { label: "Adaptives Modell", data: cumAdapt.length ? cumAdapt : [0.22], borderColor: "#10b981", tension: 0.25 }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { labels: { color: "#cbd5e1", font: { size: 11 } } } },
+        scales: {
+          x: { ticks: { color: "#94a3b8" }, grid: { color: "rgba(148,163,184,0.1)" } },
+          y: { ticks: { color: "#94a3b8" }, grid: { color: "rgba(148,163,184,0.1)" } }
+        }
+      }
+    });
+  }
+
+  const ctxC = document.getElementById("chart-calib")?.getContext("2d");
+  if (ctxC) {
+    if (CHART_CALIB) CHART_CALIB.destroy();
+    const calibLabels = ["0-20%", "20-40%", "40-60%", "60-80%", "80-100%"];
+    const ideal = [10, 30, 50, 70, 90];
+    const real = buckets.map(b => b.n ? +(b.realSum / b.n * 100).toFixed(1) : null);
+    CHART_CALIB = new Chart(ctxC, {
+      type: "line",
+      data: {
+        labels: calibLabels,
+        datasets: [
+          { label: "Perfekt kalibriert", data: ideal, borderColor: "#64748b", borderDash: [5, 5], tension: 0 },
+          { label: "Reale Trefferquote (%)", data: real, borderColor: "#38bdf8", backgroundColor: "rgba(56,189,248,0.2)", spanGaps: true, tension: 0.2 }
+        ]
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { labels: { color: "#cbd5e1", font: { size: 11 } } } },
+        scales: {
+          x: { ticks: { color: "#94a3b8" }, grid: { color: "rgba(148,163,184,0.1)" } },
+          y: { min: 0, max: 100, ticks: { color: "#94a3b8" }, grid: { color: "rgba(148,163,184,0.1)" } }
+        }
+      }
+    });
+  }
+}
+
+window.addEventListener("DOMContentLoaded", () => syncAllData(false));
+</script>
+</body>
+</html>
