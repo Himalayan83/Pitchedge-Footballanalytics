@@ -664,6 +664,30 @@ def group_matches_into_rounds(events: list[dict]) -> list[dict]:
     return rounds
 
 
+
+def fetch_espn_scoreboard_events(
+    espn_slug: str,
+    d1: str | None = None,
+    d2: str | None = None,
+    timeout: int = 12,
+) -> list[dict]:
+    """Ruft ESPN-Scoreboard robust ab (ohne limit-Parameter, da ESPN sonst oft HTTP 400 liefert)."""
+    base = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard"
+    urls = []
+    if d1 and d2:
+        urls.append(f"{base}?dates={d1}-{d2}")
+    elif d1:
+        urls.append(f"{base}?dates={d1}")
+    else:
+        urls.append(base)
+
+    for url in urls:
+        sb = http_get_json(url, timeout=timeout)
+        if sb and isinstance(sb.get("events"), list):
+            return sb["events"]
+    return []
+
+
 def fetch_espn_league(espn_slug: str, now: datetime, season: int, history: dict) -> dict | None:
     cache_bucket = history["espn_season_matches"].setdefault(espn_slug, {"season": season, "matches": {}})
     if cache_bucket.get("season") != season:
@@ -678,11 +702,8 @@ def fetch_espn_league(espn_slug: str, now: datetime, season: int, history: dict)
         while cursor < now - timedelta(days=4):
             w_end = min(cursor + timedelta(days=28), now - timedelta(days=4))
             d1, d2 = cursor.strftime("%Y%m%d"), w_end.strftime("%Y%m%d")
-            sb = http_get_json(
-                f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={d1}-{d2}&limit=150",
-                timeout=14,
-            )
-            for ev in (sb or {}).get("events") or []:
+            events_raw = fetch_espn_scoreboard_events(espn_slug, d1, d2, timeout=14)
+            for ev in events_raw:
                 parsed = parse_espn_event(ev, espn_slug)
                 if parsed and parsed["finished"]:
                     cached_map[parsed["id"]] = parsed
@@ -693,11 +714,18 @@ def fetch_espn_league(espn_slug: str, now: datetime, season: int, history: dict)
     for d_from, d_to in windows:
         d1 = (now + timedelta(days=d_from)).strftime("%Y%m%d")
         d2 = (now + timedelta(days=d_to)).strftime("%Y%m%d")
-        sb = http_get_json(
-            f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={d1}-{d2}&limit=100",
-            timeout=14,
-        )
-        for ev in (sb or {}).get("events") or []:
+        events_raw = fetch_espn_scoreboard_events(espn_slug, d1, d2, timeout=14)
+        for ev in events_raw:
+            parsed = parse_espn_event(ev, espn_slug)
+            if not parsed:
+                continue
+            seen_recent[parsed["id"]] = parsed
+            if parsed["finished"]:
+                cached_map[parsed["id"]] = parsed
+
+    # Fallback: Falls Datumsbereiche blockiert wurden, Standard-Scoreboard (aktueller/nächster Spieltag) laden
+    if not seen_recent:
+        for ev in fetch_espn_scoreboard_events(espn_slug, None, None, timeout=14):
             parsed = parse_espn_event(ev, espn_slug)
             if not parsed:
                 continue
@@ -764,12 +792,9 @@ def fetch_espn_recent_for_enrichment(espn_slug: str, now: datetime) -> list[dict
     """Holt ESPN-Scoreboard der letzten 8 Tage für Torschüsse & Rote Karten in BL1/BL2/UCL."""
     d1 = (now - timedelta(days=8)).strftime("%Y%m%d")
     d2 = now.strftime("%Y%m%d")
-    sb = http_get_json(
-        f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={d1}-{d2}&limit=80",
-        timeout=10,
-    )
+    events_raw = fetch_espn_scoreboard_events(espn_slug, d1, d2, timeout=10)
     out = []
-    for ev in (sb or {}).get("events") or []:
+    for ev in events_raw:
         parsed = parse_espn_event(ev, espn_slug)
         if parsed and parsed["finished"]:
             out.append(parsed)
