@@ -1,5 +1,5 @@
 {
-  "schema_version": "3.1",
+  "schema_version": "3.3",
   "params": {
     "ucl": {
       "home_adv": 1.12,
@@ -871,5 +871,26 @@
     }
   },
   "snapshots": [],
-  "audit_log": []
+  "audit_log": [],
+  "scorer_calib": 1.0,
+  "audited_scorers": [],
+  "espn_summary_cache": {},
+  "espn_season_matches": {
+    "eng.1": {
+      "season": 2026,
+      "matches": {}
+    },
+    "esp.1": {
+      "season": 2026,
+      "matches": {}
+    },
+    "ita.1": {
+      "season": 2026,
+      "matches": {}
+    },
+    "fra.1": {
+      "season": 2026,
+      "matches": {}
+    }
+  }
 }
