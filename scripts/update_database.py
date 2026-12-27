@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-PitchEdge Analytics v3.1 - Täglicher Auto-Sync & Selbstlern-Engine
+PitchEdge Analytics v3.2 - Auto-Sync (aktueller + kommende Spieltage) & Selbstlern-Engine
 Quellen (100 % kostenlos, ohne API-Key):
   - OpenLigaDB (1. Bundesliga, 2. Bundesliga, UEFA Champions League)
   - ESPN Public Soccer API (Premier League, LaLiga, Serie A, Ligue 1 + Fallback)
-  - Club Elo CSV API (tägliche europäische Team-Elo-Werte)
+  - Club Elo CSV API (tägliche europäische Team-Elo-Werte + Tabellen-Fallback)
 """
 
 import csv
@@ -24,7 +24,10 @@ DATA_DIR = ROOT / "data"
 HISTORY_PATH = DATA_DIR / "history.json"
 REPORT_PATH = ROOT / "LEARNING_REPORT.md"
 
-USER_AGENT = "PitchEdgeAnalytics/3.1 (GitHubActions)"
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; PitchEdgeAnalytics/3.2; +https://github.com/)",
+    "Accept": "application/json, text/csv, text/plain, */*",
+}
 
 LEAGUES = {
     "ucl": {
@@ -101,7 +104,18 @@ ELO_ALIASES = {
     "vfb stuttgart": "Stuttgart",
     "eintracht frankfurt": "Frankfurt",
     "sc freiburg": "Freiburg",
-    "paris saint-germain": "Paris SG",
+    "1 fsv mainz 05": "Mainz",
+    "1 fc köln": "Koeln",
+    "1 fc union berlin": "Union Berlin",
+    "tsg hoffenheim": "Hoffenheim",
+    "sv werder bremen": "Werder",
+    "fc augsburg": "Augsburg",
+    "borussia mönchengladbach": "Gladbach",
+    "fc schalke 04": "Schalke",
+    "hamburger sv": "Hamburg",
+    "sc paderborn 07": "Paderborn",
+    "sv 07 elversberg": "Elversberg",
+    "paris saint germain": "Paris SG",
     "manchester city": "Man City",
     "manchester united": "Man United",
     "fc arsenal": "Arsenal",
@@ -128,8 +142,11 @@ ELO_ALIASES = {
 }
 
 
-def http_get_text(url: str, timeout: int = 20) -> str | None:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+# ---------------------------------------------------------------------------
+# Hilfsfunktionen: HTTP, Datum, Namen & Persistenz
+# ---------------------------------------------------------------------------
+def http_get_text(url: str, timeout: int = 25) -> str | None:
+    req = urllib.request.Request(url, headers=HEADERS)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return resp.read().decode("utf-8", errors="replace")
@@ -138,7 +155,7 @@ def http_get_text(url: str, timeout: int = 20) -> str | None:
         return None
 
 
-def http_get_json(url: str, timeout: int = 20):
+def http_get_json(url: str, timeout: int = 25):
     raw = http_get_text(url, timeout=timeout)
     if not raw:
         return None
@@ -158,6 +175,19 @@ def clamp(val: float, low: float, high: float) -> float:
     return max(low, min(high, val))
 
 
+def parse_iso_dt(iso_str: str | None) -> datetime | None:
+    if not iso_str:
+        return None
+    try:
+        s = iso_str.strip().replace("Z", "+00:00")
+        dt = datetime.fromisoformat(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
 def current_season_year(now: datetime) -> int:
     return now.year if now.month >= 7 else now.year - 1
 
@@ -173,7 +203,7 @@ def load_json(path: Path, default):
 
 def init_history() -> dict:
     return {
-        "schema_version": "3.1",
+        "schema_version": "3.2",
         "params": {
             lid: {
                 "home_adv": cfg["default_ha"],
@@ -191,29 +221,55 @@ def init_history() -> dict:
     }
 
 
+# ---------------------------------------------------------------------------
+# Datenquellen: Club Elo, OpenLigaDB & ESPN Public Soccer API
+# ---------------------------------------------------------------------------
 def fetch_club_elo(now: datetime) -> dict[str, float]:
-    for offset in (0, 1, 2):
+    """Lädt tagesaktuelle Elo-Werte aller europäischen Klubs."""
+    for offset in (0, 1, 2, 3):
         date_str = (now - timedelta(days=offset)).strftime("%Y-%m-%d")
-        text = http_get_text(f"http://api.clubelo.com/{date_str}")
-        if text and "Club,Country" in text:
-            ratings = {}
-            reader = csv.DictReader(io.StringIO(text))
-            for row in reader:
-                club = (row.get("Club") or "").strip()
-                elo_raw = row.get("Elo")
-                if club and elo_raw:
-                    try:
-                        ratings[club] = float(elo_raw)
-                    except ValueError:
-                        continue
-            if ratings:
-                print(f"[OK] Club Elo geladen ({date_str}): {len(ratings)} Klubs")
-                return ratings
-    print("[WARN] Club Elo nicht erreichbar – nutze Basis-Elo 1600.")
+        for scheme in ("http", "https"):
+            text = http_get_text(f"{scheme}://api.clubelo.com/{date_str}", timeout=18)
+            if text and "Club,Country" in text:
+                ratings = {}
+                reader = csv.DictReader(io.StringIO(text))
+                for row in reader:
+                    club = (row.get("Club") or "").strip()
+                    elo_raw = row.get("Elo")
+                    if club and elo_raw:
+                        try:
+                            ratings[club] = float(elo_raw)
+                        except ValueError:
+                            continue
+                if ratings:
+                    print(f"[OK] Club Elo geladen ({date_str}, {scheme}): {len(ratings)} Klubs")
+                    return ratings
+    print("[WARN] Club Elo nicht erreichbar – nutze dynamisches Tabellen-Elo.")
     return {}
 
 
-def lookup_elo(team_name: str, elo_map: dict[str, float], fallback: float = 1620.0) -> float:
+def estimate_table_elo(row: dict | None, league_id: str) -> float:
+    """Realistische Elo-Schätzung aus Tabellenpunkten & Tordifferenz als Fallback."""
+    base_by_league = {
+        "ucl": 1760.0, "pl": 1720.0, "bl1": 1685.0, "laliga": 1690.0,
+        "seriea": 1685.0, "ligue1": 1645.0, "bl2": 1525.0,
+    }
+    base = base_by_league.get(league_id, 1620.0)
+    if not row or row.get("played", 0) < 2:
+        return base
+    mp = max(1, row["played"])
+    ppg = row.get("pts", 0) / mp
+    gd_pg = (row.get("gf", 0) - row.get("ga", 0)) / mp
+    return round(clamp(base + (ppg - 1.38) * 145.0 + gd_pg * 42.0, 1380.0, 2040.0), 1)
+
+
+def lookup_elo(
+    team_name: str,
+    elo_map: dict[str, float],
+    row: dict | None,
+    league_id: str,
+) -> float:
+    fallback = estimate_table_elo(row, league_id)
     if not elo_map:
         return fallback
     n = norm_name(team_name)
@@ -221,7 +277,7 @@ def lookup_elo(team_name: str, elo_map: dict[str, float], fallback: float = 1620
         return elo_map[ELO_ALIASES[n]]
     if team_name in elo_map:
         return elo_map[team_name]
-    lower_index = {k.lower(): v for k, v in elo_map.items()}
+    lower_index = {norm_name(k): v for k, v in elo_map.items()}
     if n in lower_index:
         return lower_index[n]
     matches = difflib.get_close_matches(team_name, list(elo_map.keys()), n=1, cutoff=0.72)
@@ -231,20 +287,11 @@ def lookup_elo(team_name: str, elo_map: dict[str, float], fallback: float = 1620
 
 
 def fetch_openligadb_league(shortcut: str, season: int) -> dict | None:
+    """Holt aktuellen + kommende 2 Spieltage, Tabelle & Torjäger über OpenLigaDB."""
     group = http_get_json(f"https://api.openligadb.de/getcurrentgroup/{shortcut}")
     if not group or "groupOrderID" not in group:
         return None
     current_round = int(group["groupOrderID"])
-    matches_cur = http_get_json(
-        f"https://api.openligadb.de/getmatchdata/{shortcut}/{season}/{current_round}"
-    ) or []
-    matches_prev = []
-    if current_round > 1:
-        matches_prev = http_get_json(
-            f"https://api.openligadb.de/getmatchdata/{shortcut}/{season}/{current_round - 1}"
-        ) or []
-    table_raw = http_get_json(f"https://api.openligadb.de/getbltable/{shortcut}/{season}") or []
-    scorers_raw = http_get_json(f"https://api.openligadb.de/getgoalgetters/{shortcut}/{season}") or []
 
     def parse_match(m: dict, round_no: int) -> dict:
         ht_h, ht_a, ft_h, ft_a = None, None, None, None
@@ -277,6 +324,37 @@ def fetch_openligadb_league(shortcut: str, season: int) -> dict | None:
             "source": "OpenLigaDB",
         }
 
+    # Aktuellen + kommende 2 Spieltage laden
+    rounds_raw = []
+    for r_no in (current_round, current_round + 1, current_round + 2):
+        raw_m = http_get_json(f"https://api.openligadb.de/getmatchdata/{shortcut}/{season}/{r_no}") or []
+        if not raw_m:
+            continue
+        parsed = [parse_match(m, r_no) for m in raw_m]
+        parsed.sort(key=lambda x: x.get("kickoff_utc") or "")
+        all_done = all(m["finished"] for m in parsed)
+        any_done = any(m["finished"] for m in parsed)
+        g_name = (raw_m[0].get("group") or {}).get("groupName") or f"{r_no}. Spieltag"
+        status = "finished" if all_done else ("live" if any_done else "upcoming")
+        rounds_raw.append({
+            "id": f"r_{r_no}",
+            "round_no": r_no,
+            "label": g_name,
+            "status": status,
+            "matches": parsed,
+        })
+
+    # Vorherigen Spieltag nur für das Post-Matchday-Audit mitladen
+    recent_matches = []
+    if current_round > 1:
+        prev_raw = http_get_json(
+            f"https://api.openligadb.de/getmatchdata/{shortcut}/{season}/{current_round - 1}"
+        ) or []
+        recent_matches = [parse_match(m, current_round - 1) for m in prev_raw]
+
+    table_raw = http_get_json(f"https://api.openligadb.de/getbltable/{shortcut}/{season}") or []
+    scorers_raw = http_get_json(f"https://api.openligadb.de/getgoalgetters/{shortcut}/{season}") or []
+
     standings = []
     for idx, row in enumerate(table_raw, start=1):
         mp = max(1, int(row.get("matches") or 0))
@@ -301,74 +379,123 @@ def fetch_openligadb_league(shortcut: str, season: int) -> dict | None:
         if s.get("goalGetterName")
     ]
 
+    # Standard-Spieltag: Erster noch nicht komplett abgeschlossener Spieltag!
+    default_round = next((r for r in rounds_raw if r["status"] != "finished"), None)
+    if not default_round and rounds_raw:
+        default_round = rounds_raw[0]
+
     return {
         "source": "OpenLigaDB",
-        "current_round_label": group.get("groupName") or f"{current_round}. Spieltag",
-        "current_matches": [parse_match(m, current_round) for m in matches_cur],
-        "recent_matches": [parse_match(m, current_round - 1) for m in matches_prev],
+        "rounds": rounds_raw,
+        "default_round_id": default_round["id"] if default_round else None,
+        "recent_matches": recent_matches,
         "standings": standings,
         "top_scorers": top_scorers,
     }
 
 
-def fetch_espn_league(espn_slug: str, now: datetime) -> dict | None:
-    start_d = (now - timedelta(days=4)).strftime("%Y%m%d")
-    end_d = (now + timedelta(days=7)).strftime("%Y%m%d")
-    sb = http_get_json(
-        f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={start_d}-{end_d}"
-    )
-    st = http_get_json(
-        f"https://site.api.espn.com/apis/v2/sports/soccer/{espn_slug}/standings"
-    )
-    if not sb and not st:
-        return None
-
-    all_events = []
-    for ev in (sb or {}).get("events") or []:
-        comp = (ev.get("competitions") or [{}])[0]
-        competitors = comp.get("competitors") or []
-        home_c = next((c for c in competitors if c.get("homeAway") == "home"), None)
-        away_c = next((c for c in competitors if c.get("homeAway") == "away"), None)
-        if not home_c or not away_c:
+def group_matches_into_rounds(events: list[dict]) -> list[dict]:
+    """Gruppiert ESPN-Spiele chronologisch in Spieltage (Trennung bei > 3 Tagen Pause)."""
+    if not events:
+        return []
+    events_sorted = sorted(events, key=lambda m: m.get("kickoff_utc") or "")
+    clusters: list[list[dict]] = []
+    for m in events_sorted:
+        dt = parse_iso_dt(m.get("kickoff_utc"))
+        if not clusters:
+            clusters.append([m])
             continue
-        status_type = ((comp.get("status") or {}).get("type") or {})
-        finished = bool(status_type.get("completed"))
-        ft_h = int(home_c["score"]) if finished and str(home_c.get("score", "")).isdigit() else None
-        ft_a = int(away_c["score"]) if finished and str(away_c.get("score", "")).isdigit() else None
-        goals = []
-        for det in comp.get("details") or []:
-            if det.get("scoringPlay"):
-                athletes = det.get("athletesInvolved") or []
-                scorer_name = athletes[0].get("displayName") if athletes else "Unbekannt"
-                goals.append({
-                    "scorer": scorer_name,
-                    "minute": (det.get("clock") or {}).get("displayValue"),
-                    "is_penalty": bool(det.get("penaltyKick")),
-                })
-        all_events.append({
-            "id": f"espn_{espn_slug}_{ev.get('id')}",
-            "round": None,
-            "kickoff_utc": ev.get("date"),
-            "home": (home_c.get("team") or {}).get("displayName", "Heim"),
-            "away": (away_c.get("team") or {}).get("displayName", "Auswärts"),
-            "finished": finished,
-            "ft_home": ft_h,
-            "ft_away": ft_a,
-            "ht_home": None,
-            "ht_away": None,
-            "goals": goals,
-            "source": "ESPN",
-        })
+        prev_dt = parse_iso_dt(clusters[-1][-1].get("kickoff_utc"))
+        if dt and prev_dt and (dt - prev_dt).total_seconds() > 3.2 * 86400:
+            clusters.append([m])
+        else:
+            clusters[-1].append(m)
 
-    upcoming = [m for m in all_events if not m["finished"]]
-    finished_recent = [m for m in all_events if m["finished"]]
-    current_matches = upcoming if upcoming else finished_recent
+    rounds = []
+    upcoming_idx = 0
+    for idx, cl in enumerate(clusters):
+        all_done = all(m["finished"] for m in cl)
+        any_done = any(m["finished"] for m in cl)
+        status = "finished" if all_done else ("live" if any_done else "upcoming")
+        first_dt = parse_iso_dt(cl[0].get("kickoff_utc"))
+        date_tag = first_dt.strftime("%d.%m.") if first_dt else f"#{idx + 1}"
+        if status == "finished":
+            label = f"Letzte Runde ({date_tag})"
+        elif status == "live":
+            label = f"Aktuelle Runde ({date_tag})"
+        else:
+            upcoming_idx += 1
+            label = f"Kommende Runde ({date_tag})" if upcoming_idx == 1 else f"Vorschau +{upcoming_idx - 1} ({date_tag})"
+        rounds.append({
+            "id": f"espn_r_{idx + 1}",
+            "round_no": idx + 1,
+            "label": label,
+            "status": status,
+            "matches": cl,
+        })
+    return rounds
+
+
+def fetch_espn_league(espn_slug: str, now: datetime) -> dict | None:
+    """Holt Spiele (-4 Tage bis +28 Tage in Wochenblöcken) & Tabelle über ESPN Public API."""
+    seen_ids = set()
+    all_events = []
+
+    # In 7-Tage-Blöcken abrufen, damit ESPN keine Spiele abschneidet
+    windows = [(-4, 3), (4, 11), (12, 20), (21, 29)]
+    for d_from, d_to in windows:
+        start_d = (now + timedelta(days=d_from)).strftime("%Y%m%d")
+        end_d = (now + timedelta(days=d_to)).strftime("%Y%m%d")
+        sb = http_get_json(
+            f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={start_d}-{end_d}&limit=100"
+        )
+        for ev in (sb or {}).get("events") or []:
+            ev_id = str(ev.get("id") or "")
+            if not ev_id or ev_id in seen_ids:
+                continue
+            seen_ids.add(ev_id)
+            comp = (ev.get("competitions") or [{}])[0]
+            competitors = comp.get("competitors") or []
+            home_c = next((c for c in competitors if c.get("homeAway") == "home"), None)
+            away_c = next((c for c in competitors if c.get("homeAway") == "away"), None)
+            if not home_c or not away_c:
+                continue
+            status_type = ((comp.get("status") or {}).get("type") or {})
+            finished = bool(status_type.get("completed"))
+            ft_h = int(home_c["score"]) if finished and str(home_c.get("score", "")).isdigit() else None
+            ft_a = int(away_c["score"]) if finished and str(away_c.get("score", "")).isdigit() else None
+            goals = []
+            for det in comp.get("details") or []:
+                if det.get("scoringPlay"):
+                    athletes = det.get("athletesInvolved") or []
+                    scorer_name = athletes[0].get("displayName") if athletes else "Unbekannt"
+                    goals.append({
+                        "scorer": scorer_name,
+                        "minute": (det.get("clock") or {}).get("displayValue"),
+                        "is_penalty": bool(det.get("penaltyKick")),
+                    })
+            all_events.append({
+                "id": f"espn_{espn_slug}_{ev_id}",
+                "round": None,
+                "kickoff_utc": ev.get("date"),
+                "home": (home_c.get("team") or {}).get("displayName", "Heim"),
+                "away": (away_c.get("team") or {}).get("displayName", "Auswärts"),
+                "finished": finished,
+                "ft_home": ft_h,
+                "ft_away": ft_a,
+                "ht_home": None,
+                "ht_away": None,
+                "goals": goals,
+                "source": "ESPN",
+            })
+
+    st = http_get_json(f"https://site.api.espn.com/apis/v2/sports/soccer/{espn_slug}/standings")
+    if not all_events and not st:
+        return None
 
     standings = []
     children = (st or {}).get("children") or []
-    entries = []
-    if children:
-        entries = ((children[0].get("standings") or {}).get("entries")) or []
+    entries = ((children[0].get("standings") or {}).get("entries")) or [] if children else []
     for idx, entry in enumerate(entries, start=1):
         team_name = (entry.get("team") or {}).get("displayName", "")
         stats_map = {s.get("name"): s.get("value") for s in (entry.get("stats") or [])}
@@ -391,16 +518,28 @@ def fetch_espn_league(espn_slug: str, now: datetime) -> dict | None:
             "form": "",
         })
 
+    rounds = group_matches_into_rounds(all_events)
+    # Maximal 1 abgeschlossene + bis zu 3 kommende Runden behalten
+    finished_rounds = [r for r in rounds if r["status"] == "finished"][-1:]
+    open_rounds = [r for r in rounds if r["status"] != "finished"][:3]
+    selected_rounds = finished_rounds + open_rounds
+
+    default_round = open_rounds[0] if open_rounds else (selected_rounds[0] if selected_rounds else None)
+    recent_finished = [m for m in all_events if m["finished"]]
+
     return {
         "source": "ESPN",
-        "current_round_label": "Aktueller Spieltag",
-        "current_matches": current_matches,
-        "recent_matches": finished_recent,
+        "rounds": selected_rounds,
+        "default_round_id": default_round["id"] if default_round else None,
+        "recent_matches": recent_finished,
         "standings": standings,
         "top_scorers": [],
     }
 
 
+# ---------------------------------------------------------------------------
+# Dixon-Coles-Prognose-Engine (90 Min. & 1. Halbzeit)
+# ---------------------------------------------------------------------------
 def poisson_pmf(k: int, lam: float) -> float:
     lam = max(0.05, lam)
     return math.exp(-lam) * (lam ** k) / math.factorial(k)
@@ -468,10 +607,10 @@ def estimate_team_strengths(
     residuals: dict,
 ) -> tuple[float, float, float]:
     avg_g = LEAGUES[league_id]["avg_goals"]
-    elo = lookup_elo(team_name, elo_map, fallback=1620.0)
+    row = next((r for r in standings if norm_name(r["team"]) == norm_name(team_name)), None)
+    elo = lookup_elo(team_name, elo_map, row, league_id)
     elo_factor = 10 ** ((elo - 1650.0) / 800.0)
 
-    row = next((r for r in standings if norm_name(r["team"]) == norm_name(team_name)), None)
     if row and row["played"] >= 3:
         att_goals = max(0.45, row["gf_per_game"] / avg_g)
         def_goals = max(0.45, row["ga_per_game"] / avg_g)
@@ -530,6 +669,9 @@ def predict_match(
     }
 
 
+# ---------------------------------------------------------------------------
+# Post-Matchday Kontroll- & Selbstlern-Engine (3 Ebenen + Guardrails)
+# ---------------------------------------------------------------------------
 def brier_and_logloss(probs: dict, ft_h: int, ft_a: int) -> tuple[float, float]:
     y_h = 1.0 if ft_h > ft_a else 0.0
     y_d = 1.0 if ft_h == ft_a else 0.0
@@ -618,7 +760,7 @@ def audit_and_learn(history: dict, finished_lookup: dict[str, dict], now_iso: st
             })
             history["snapshots"] = history["snapshots"][-15:]
 
-            for lid, cfg in LEAGUES.items():
+            for lid in LEAGUES:
                 lg_games = [x for x in audited_all if x["league_id"] == lid][-30:]
                 if len(lg_games) < 10:
                     continue
@@ -684,6 +826,9 @@ def write_markdown_report(now_iso: str, summary: dict, history: dict):
     REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+# ---------------------------------------------------------------------------
+# Hauptablauf
+# ---------------------------------------------------------------------------
 def main():
     now = datetime.now(timezone.utc)
     now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -707,20 +852,25 @@ def main():
             print(f"[WARN] Keine Live-Daten für {cfg['name']} – behalte leeren Platzhalter.")
             data = {
                 "source": "Fallback",
-                "current_round_label": "Aktueller Spieltag",
-                "current_matches": [],
+                "rounds": [],
+                "default_round_id": None,
                 "recent_matches": [],
                 "standings": [],
                 "top_scorers": [],
             }
 
         raw_leagues[lid] = data
-        for m in data["current_matches"] + data["recent_matches"]:
+        all_m = list(data["recent_matches"])
+        for rd in data["rounds"]:
+            all_m.extend(rd["matches"])
+        for m in all_m:
             if m.get("finished"):
                 finished_lookup[m["id"]] = m
             if lid == "ucl":
-                ucl_teams_this_week.add(norm_name(m["home"]))
-                ucl_teams_this_week.add(norm_name(m["away"]))
+                dt = parse_iso_dt(m.get("kickoff_utc"))
+                if dt and abs((dt - now).total_seconds()) <= 5 * 86400:
+                    ucl_teams_this_week.add(norm_name(m["home"]))
+                    ucl_teams_this_week.add(norm_name(m["away"]))
 
     learning_summary = audit_and_learn(history, finished_lookup, now_iso)
 
@@ -736,47 +886,66 @@ def main():
         }
         adapt_params = history["params"][lid]
 
-        enriched_matches = []
-        for m in data["current_matches"]:
-            pred_basis = predict_match(
-                lid, m, data["standings"], elo_map, basis_params, {}, ucl_teams_this_week
-            )
-            pred_adapt = predict_match(
-                lid, m, data["standings"], elo_map, adapt_params, history["team_residuals"], ucl_teams_this_week
-            )
+        enriched_rounds = []
+        for rd in data["rounds"]:
+            enriched_matches = []
+            for m in rd["matches"]:
+                pred_basis = predict_match(
+                    lid, m, data["standings"], elo_map, basis_params, {}, ucl_teams_this_week
+                )
+                pred_adapt = predict_match(
+                    lid, m, data["standings"], elo_map, adapt_params, history["team_residuals"], ucl_teams_this_week
+                )
 
-            prev = history["previous_day_probs"].get(m["id"])
-            delta_home = round((pred_adapt["ft"]["home"] - prev["home"]) * 100, 1) if prev else 0.0
-            today_probs[m["id"]] = pred_adapt["ft"]
+                prev = history["previous_day_probs"].get(m["id"])
+                delta_home = round((pred_adapt["ft"]["home"] - prev["home"]) * 100, 1) if prev else 0.0
+                today_probs[m["id"]] = pred_adapt["ft"]
 
-            if not m["finished"] and m["id"] not in history["locked_predictions"]:
-                history["locked_predictions"][m["id"]] = {
-                    "league_id": lid,
-                    "home": m["home"],
-                    "away": m["away"],
-                    "locked_at": now_iso,
-                    "basis": pred_basis,
-                    "adaptive": pred_adapt,
-                    "audited": False,
-                }
+                # Automatisches Vor-Anstoß-Lock-In: nur für Spiele innerhalb der nächsten 48 Stunden
+                ko_dt = parse_iso_dt(m.get("kickoff_utc"))
+                within_48h = ko_dt is not None and (-2 * 3600 <= (ko_dt - now).total_seconds() <= 48 * 3600)
+                if not m["finished"] and within_48h and m["id"] not in history["locked_predictions"]:
+                    history["locked_predictions"][m["id"]] = {
+                        "league_id": lid,
+                        "home": m["home"],
+                        "away": m["away"],
+                        "locked_at": now_iso,
+                        "basis": pred_basis,
+                        "adaptive": pred_adapt,
+                        "audited": False,
+                    }
 
-            enriched_matches.append({
-                **m,
-                "delta_home_pct": delta_home,
-                "locked": m["id"] in history["locked_predictions"],
-                "prediction_basis": pred_basis,
-                "prediction_adaptive": pred_adapt,
+                enriched_matches.append({
+                    **m,
+                    "delta_home_pct": delta_home,
+                    "locked": m["id"] in history["locked_predictions"],
+                    "prediction_basis": pred_basis,
+                    "prediction_adaptive": pred_adapt,
+                })
+
+            enriched_rounds.append({
+                "id": rd["id"],
+                "round_no": rd.get("round_no"),
+                "label": rd["label"],
+                "status": rd["status"],
+                "matches": enriched_matches,
             })
+
+        default_rd = next((r for r in enriched_rounds if r["id"] == data["default_round_id"]), None)
+        if not default_rd and enriched_rounds:
+            default_rd = enriched_rounds[0]
 
         output_leagues[lid] = {
             "id": lid,
             "name": cfg["name"],
             "source": data["source"],
-            "current_round_label": data["current_round_label"],
+            "current_round_label": default_rd["label"] if default_rd else "Aktueller Spieltag",
+            "default_round_id": default_rd["id"] if default_rd else None,
+            "rounds": enriched_rounds,
             "params_adaptive": adapt_params,
             "standings": data["standings"],
             "top_scorers": data["top_scorers"][:25],
-            "matches": enriched_matches,
+            "matches": default_rd["matches"] if default_rd else [],
         }
 
     last_db = load_json(DB_PATH, {})
@@ -784,7 +953,7 @@ def main():
         history["previous_day_probs"] = today_probs
 
     db_payload = {
-        "schema_version": "3.1",
+        "schema_version": "3.2",
         "generated_at": now_iso,
         "season": f"{season}/{str(season + 1)[-2:]}",
         "learning_summary": learning_summary,
@@ -796,7 +965,7 @@ def main():
     DB_PATH.write_text(json.dumps(db_payload, ensure_ascii=False, indent=2), encoding="utf-8")
     HISTORY_PATH.write_text(json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8")
     write_markdown_report(now_iso, learning_summary, history)
-    print(f"[DONE] database.json erfolgreich aktualisiert ({now_iso}). {learning_summary['note']}")
+    print(f"[DONE] database.json v3.2 aktualisiert ({now_iso}). {learning_summary['note']}")
 
 
 if __name__ == "__main__":
