@@ -198,6 +198,25 @@
     .scorer-preview .sc-item { color: var(--muted); }
     .scorer-preview strong { color: #e2e8f0; }
 
+    .card.is-finished {
+      border-color: rgba(16, 185, 129, 0.42);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.06), rgba(17, 24, 39, 1) 42%);
+    }
+    .score-center.is-final {
+      background: var(--accent-soft);
+      border-color: rgba(16, 185, 129, 0.55);
+      color: #ecfdf5;
+    }
+    .goals-log {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(38, 51, 77, 0.85);
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .goals-log strong { color: #e2e8f0; }
     .card-footer {
       display: flex; justify-content: space-between; align-items: center; gap: 8px;
       padding-top: 8px; border-top: 1px solid rgba(38, 51, 77, 0.65);
@@ -765,23 +784,39 @@ function renderMatches() {
 
     const topScH = pred.scorers?.home?.[0];
     const topScA = pred.scorers?.away?.[0];
-    const scorerLine = (topScH || topScA) ? `
+    const hasFinal = !!(m.finished && m.ft_home !== null && m.ft_away !== null);
+    let realResBadge = "";
+    if (hasFinal) {
+      const realOut = m.ft_home > m.ft_away ? "home" : (m.ft_home === m.ft_away ? "draw" : "away");
+      const pickOut = ft.home >= ft.draw && ft.home >= ft.away ? "home" : (ft.away >= ft.draw ? "away" : "draw");
+      realResBadge = realOut === pickOut
+        ? `<span class="badge badge-green">✓ Tendenz getroffen</span>`
+        : `<span class="badge badge-amber">✗ Tendenz verfehlt</span>`;
+    }
+    const realGoals = hasFinal && Array.isArray(m.goals) && m.goals.length
+      ? `<div class="goals-log"><strong>⚽ Tore:</strong> ${m.goals.map(g => {
+          const min = g.minute != null && g.minute !== "" ? `${g.minute}' ` : "";
+          const tag = g.is_own_goal ? " (ET)" : (g.is_penalty ? " (Elfm.)" : "");
+          return `${min}${g.scorer || "Unbekannt"}${tag}`;
+        }).join(" · ")}</div>`
+      : "";
+
+    const scorerLine = !hasFinal && (topScH || topScA) ? `
       <div class="scorer-preview" title="Torschützen-Top-Kandidaten (bei Startelf-Einsatz)">
         <span class="sc-item">⚽ ${topScH ? `<strong>${shortLastName(topScH.name)}</strong> ${(topScH.prob*100).toFixed(0)} %` : "—"}</span>
         <span style="color:var(--muted);font-size:10px;">Trifft (Startelf)</span>
         <span class="sc-item">${topScA ? `<strong>${shortLastName(topScA.name)}</strong> ${(topScA.prob*100).toFixed(0)} %` : "—"} ⚽</span>
       </div>
-    ` : "";
+    ` : realGoals;
 
     return `
-      <article class="card">
+      <article class="card ${hasFinal ? "is-finished" : ""}">
         <div class="card-header">
           <span>${fmtDate(m.kickoff_utc)}</span>
           <div style="display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;">
-            ${deltaBadge}
-            ${fatBadge}
-            <span class="badge ${m.finished ? "badge-muted" : isLocked ? "badge-green" : "badge-blue"}">
-              ${m.finished ? "Beendet" : isLocked ? "🔒 Lock-In" : "Prognose"}
+            ${hasFinal ? realResBadge : `${deltaBadge}${fatBadge}`}
+            <span class="badge ${hasFinal ? "badge-green" : isLocked ? "badge-green" : "badge-blue"}">
+              ${hasFinal ? "Endstand" : isLocked ? "🔒 Lock-In" : "Prognose"}
             </span>
           </div>
         </div>
@@ -792,9 +827,9 @@ function renderMatches() {
             <div class="team-meta">Elo ${Math.round(pred.elo_home || 1650)} · xG ${Number(ft.xg_home).toFixed(2)}</div>
             ${renderFormPills(pred.form_home)}
           </div>
-          <div class="score-center">
-            <div class="score-main">${m.finished && m.ft_home !== null ? `${m.ft_home}:${m.ft_away}` : topScore}</div>
-            <div class="score-sub">${m.finished ? (m.ht_home !== null ? `HZ ${m.ht_home}:${m.ht_away}` : "Endstand") : "Top-Tipp"}</div>
+          <div class="score-center ${hasFinal ? "is-final" : ""}">
+            <div class="score-main">${hasFinal ? `${m.ft_home}:${m.ft_away}` : topScore}</div>
+            <div class="score-sub">${hasFinal ? (m.ht_home !== null ? `HZ ${m.ht_home}:${m.ht_away}` : "Endstand") : "Top-Tipp"}</div>
           </div>
           <div class="team-box away">
             <div class="team-name">${m.away}</div>
