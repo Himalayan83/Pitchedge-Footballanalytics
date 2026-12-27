@@ -37,7 +37,32 @@
       "ht_share": 0.44
     }
   },
-  "team_residuals": {},
+  "team_residuals": {
+    "coventry city": {
+      "att": -0.001,
+      "def": 0.0028
+    },
+    "chelsea": {
+      "att": 0.0028,
+      "def": -0.001
+    },
+    "manchester united": {
+      "att": 0.0105,
+      "def": -0.0199
+    },
+    "nottingham forest": {
+      "att": -0.0199,
+      "def": 0.0105
+    },
+    "crystal palace": {
+      "att": 0.0006,
+      "def": -0.0327
+    },
+    "arsenal": {
+      "att": -0.0327,
+      "def": 0.0006
+    }
+  },
   "locked_predictions": {
     "espn_eng.1_401878736": {
       "league_id": "pl",
@@ -130,7 +155,7 @@
           "away": []
         }
       },
-      "audited": false
+      "audited": true
     },
     "espn_eng.1_401879195": {
       "league_id": "pl",
@@ -223,7 +248,7 @@
           "away": []
         }
       },
-      "audited": false
+      "audited": true
     },
     "espn_eng.1_401878735": {
       "league_id": "pl",
@@ -316,10 +341,212 @@
           "away": []
         }
       },
-      "audited": false
+      "audited": true
     }
   },
-  "audited_matches": [],
+  "audited_matches": [
+    {
+      "match_id": "espn_eng.1_401878736",
+      "league_id": "pl",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "audited_at": "2026-12-27T23:12:42Z",
+      "ft_home": 1,
+      "ft_away": 3,
+      "ht_home": 0,
+      "ht_away": 1,
+      "sot_home": 4,
+      "sot_away": 4,
+      "shots_home": 11,
+      "shots_away": 13,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.2288,
+        "draw": 0.2234,
+        "away": 0.5478,
+        "over25": 0.6898,
+        "btts": 0.673,
+        "xg_home": 1.378,
+        "xg_away": 2.183,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.095
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0935
+          },
+          {
+            "score": "1:3",
+            "prob": 0.068
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.2054,
+        "draw": 0.2176,
+        "away": 0.577,
+        "over25": 0.6873,
+        "btts": 0.6601,
+        "xg_home": 1.302,
+        "xg_away": 2.246,
+        "top_scores": [
+          {
+            "score": "1:2",
+            "prob": 0.0947
+          },
+          {
+            "score": "1:1",
+            "prob": 0.0936
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0727
+          }
+        ]
+      },
+      "basis_brier": 0.10225,
+      "adaptive_brier": 0.08949,
+      "basis_logloss": 0.60185,
+      "adaptive_logloss": 0.54991
+    },
+    {
+      "match_id": "espn_eng.1_401879195",
+      "league_id": "pl",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "audited_at": "2026-12-27T23:12:42Z",
+      "ft_home": 2,
+      "ft_away": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "sot_home": 3,
+      "sot_away": 4,
+      "shots_home": 16,
+      "shots_away": 13,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.2884,
+        "draw": 0.2631,
+        "away": 0.4485,
+        "over25": 0.5761,
+        "btts": 0.6077,
+        "xg_home": 1.316,
+        "xg_away": 1.682,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1226
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0929
+          },
+          {
+            "score": "2:1",
+            "prob": 0.0727
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.2631,
+        "draw": 0.2607,
+        "away": 0.4762,
+        "over25": 0.5706,
+        "btts": 0.5974,
+        "xg_home": 1.243,
+        "xg_away": 1.731,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1221
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0952
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0766
+          }
+        ]
+      },
+      "basis_brier": 0.25892,
+      "adaptive_brier": 0.27925,
+      "basis_logloss": 1.24341,
+      "adaptive_logloss": 1.33522
+    },
+    {
+      "match_id": "espn_eng.1_401878735",
+      "league_id": "pl",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "audited_at": "2026-12-27T23:12:42Z",
+      "ft_home": 1,
+      "ft_away": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "sot_home": 1,
+      "sot_away": 7,
+      "shots_home": 6,
+      "shots_away": 9,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.0577,
+        "draw": 0.1218,
+        "away": 0.8205,
+        "over25": 0.7485,
+        "btts": 0.5314,
+        "xg_home": 0.799,
+        "xg_away": 3.137,
+        "top_scores": [
+          {
+            "score": "0:3",
+            "prob": 0.102
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0976
+          },
+          {
+            "score": "1:3",
+            "prob": 0.0815
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.0497,
+        "draw": 0.1124,
+        "away": 0.8379,
+        "over25": 0.755,
+        "btts": 0.5136,
+        "xg_home": 0.755,
+        "xg_away": 3.227,
+        "top_scores": [
+          {
+            "score": "0:3",
+            "prob": 0.1063
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0988
+          },
+          {
+            "score": "0:4",
+            "prob": 0.0858
+          }
+        ]
+      },
+      "basis_brier": 0.48259,
+      "adaptive_brier": 0.49746,
+      "basis_logloss": 2.10537,
+      "adaptive_logloss": 2.18569
+    }
+  ],
   "previous_day_probs": {
     "oldb_ucl_87494": {
       "home": 0.5255,
@@ -1151,14 +1378,178 @@
     }
   },
   "snapshots": [],
-  "audit_log": [],
+  "audit_log": [
+    {
+      "timestamp": "2026-12-27T23:12:42Z",
+      "new_games": 3,
+      "total_games": 3,
+      "basis_brier": 0.28125,
+      "adaptive_brier": 0.28873,
+      "red_cards_dampened": 0,
+      "sot_enriched": 3,
+      "note": "3 neue Spiele ausgewertet (gesamt: 3). 3x mit Torschuss-Daten angereichert."
+    }
+  ],
   "scorer_calib": 1.0,
   "audited_scorers": [],
-  "espn_summary_cache": {},
+  "espn_summary_cache": {
+    "eng.1:401878736": {
+      "shots_home": 11,
+      "shots_away": 13,
+      "sot_home": 4,
+      "sot_away": 4,
+      "red_home": 0,
+      "red_away": 0,
+      "ht_home": 0,
+      "ht_away": 1
+    },
+    "eng.1:401879195": {
+      "shots_home": 16,
+      "shots_away": 13,
+      "sot_home": 3,
+      "sot_away": 4,
+      "red_home": 0,
+      "red_away": 0,
+      "ht_home": 0,
+      "ht_away": 0
+    },
+    "eng.1:401878735": {
+      "shots_home": 6,
+      "shots_away": 9,
+      "sot_home": 1,
+      "sot_away": 7,
+      "red_home": 0,
+      "red_away": 0,
+      "ht_home": 0,
+      "ht_away": 0
+    }
+  },
   "espn_season_matches": {
     "eng.1": {
       "season": 2026,
-      "matches": {}
+      "matches": {
+        "espn_eng.1_401878736": {
+          "id": "espn_eng.1_401878736",
+          "espn_event_id": "401878736",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-27T14:00Z",
+          "home": "Coventry City",
+          "away": "Chelsea",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 3,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "João Pedro",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "7'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "João Pedro",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "56'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "João Pedro",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "62'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Ephron Mason-Clark",
+              "team": "Coventry City",
+              "side": "home",
+              "minute": "76'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN"
+        },
+        "espn_eng.1_401879195": {
+          "id": "espn_eng.1_401879195",
+          "espn_event_id": "401879195",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-27T16:30Z",
+          "home": "Manchester United",
+          "away": "Nottingham Forest",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 0,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Youri Tielemans",
+              "team": "Manchester United",
+              "side": "home",
+              "minute": "47'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Marcus Rashford",
+              "team": "Manchester United",
+              "side": "home",
+              "minute": "51'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN"
+        },
+        "espn_eng.1_401878735": {
+          "id": "espn_eng.1_401878735",
+          "espn_event_id": "401878735",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-27T19:00Z",
+          "home": "Crystal Palace",
+          "away": "Arsenal",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Kai Havertz",
+              "team": "Arsenal",
+              "side": "away",
+              "minute": "71'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Axel Disasi",
+              "team": "Crystal Palace",
+              "side": "home",
+              "minute": "80'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN"
+        }
+      }
     },
     "esp.1": {
       "season": 2026,

@@ -1,20 +1,233 @@
 {
   "schema_version": "3.3",
-  "generated_at": "2026-12-27T12:10:02Z",
+  "generated_at": "2026-12-27T23:12:42Z",
   "season": "2026/27",
   "learning_summary": {
-    "total_audited": 0,
-    "newly_audited": 0,
-    "basis_brier": null,
-    "adaptive_brier": null,
+    "total_audited": 3,
+    "newly_audited": 3,
+    "basis_brier": 0.28125,
+    "adaptive_brier": 0.28873,
     "scorer_audited": 0,
     "scorer_hits": 0,
     "scorer_brier": null,
     "scorer_calib": 1.0,
-    "note": "0 neue Spiele ausgewertet (gesamt: 0)."
+    "note": "3 neue Spiele ausgewertet (gesamt: 3). 3x mit Torschuss-Daten angereichert."
   },
-  "audit_log": [],
-  "audited_matches": [],
+  "audit_log": [
+    {
+      "timestamp": "2026-12-27T23:12:42Z",
+      "new_games": 3,
+      "total_games": 3,
+      "basis_brier": 0.28125,
+      "adaptive_brier": 0.28873,
+      "red_cards_dampened": 0,
+      "sot_enriched": 3,
+      "note": "3 neue Spiele ausgewertet (gesamt: 3). 3x mit Torschuss-Daten angereichert."
+    }
+  ],
+  "audited_matches": [
+    {
+      "match_id": "espn_eng.1_401878736",
+      "league_id": "pl",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "audited_at": "2026-12-27T23:12:42Z",
+      "ft_home": 1,
+      "ft_away": 3,
+      "ht_home": 0,
+      "ht_away": 1,
+      "sot_home": 4,
+      "sot_away": 4,
+      "shots_home": 11,
+      "shots_away": 13,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.2288,
+        "draw": 0.2234,
+        "away": 0.5478,
+        "over25": 0.6898,
+        "btts": 0.673,
+        "xg_home": 1.378,
+        "xg_away": 2.183,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.095
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0935
+          },
+          {
+            "score": "1:3",
+            "prob": 0.068
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.2054,
+        "draw": 0.2176,
+        "away": 0.577,
+        "over25": 0.6873,
+        "btts": 0.6601,
+        "xg_home": 1.302,
+        "xg_away": 2.246,
+        "top_scores": [
+          {
+            "score": "1:2",
+            "prob": 0.0947
+          },
+          {
+            "score": "1:1",
+            "prob": 0.0936
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0727
+          }
+        ]
+      },
+      "basis_brier": 0.10225,
+      "adaptive_brier": 0.08949,
+      "basis_logloss": 0.60185,
+      "adaptive_logloss": 0.54991
+    },
+    {
+      "match_id": "espn_eng.1_401879195",
+      "league_id": "pl",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "audited_at": "2026-12-27T23:12:42Z",
+      "ft_home": 2,
+      "ft_away": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "sot_home": 3,
+      "sot_away": 4,
+      "shots_home": 16,
+      "shots_away": 13,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.2884,
+        "draw": 0.2631,
+        "away": 0.4485,
+        "over25": 0.5761,
+        "btts": 0.6077,
+        "xg_home": 1.316,
+        "xg_away": 1.682,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1226
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0929
+          },
+          {
+            "score": "2:1",
+            "prob": 0.0727
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.2631,
+        "draw": 0.2607,
+        "away": 0.4762,
+        "over25": 0.5706,
+        "btts": 0.5974,
+        "xg_home": 1.243,
+        "xg_away": 1.731,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1221
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0952
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0766
+          }
+        ]
+      },
+      "basis_brier": 0.25892,
+      "adaptive_brier": 0.27925,
+      "basis_logloss": 1.24341,
+      "adaptive_logloss": 1.33522
+    },
+    {
+      "match_id": "espn_eng.1_401878735",
+      "league_id": "pl",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "audited_at": "2026-12-27T23:12:42Z",
+      "ft_home": 1,
+      "ft_away": 1,
+      "ht_home": 0,
+      "ht_away": 0,
+      "sot_home": 1,
+      "sot_away": 7,
+      "shots_home": 6,
+      "shots_away": 9,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.0577,
+        "draw": 0.1218,
+        "away": 0.8205,
+        "over25": 0.7485,
+        "btts": 0.5314,
+        "xg_home": 0.799,
+        "xg_away": 3.137,
+        "top_scores": [
+          {
+            "score": "0:3",
+            "prob": 0.102
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0976
+          },
+          {
+            "score": "1:3",
+            "prob": 0.0815
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.0497,
+        "draw": 0.1124,
+        "away": 0.8379,
+        "over25": 0.755,
+        "btts": 0.5136,
+        "xg_home": 0.755,
+        "xg_away": 3.227,
+        "top_scores": [
+          {
+            "score": "0:3",
+            "prob": 0.1063
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0988
+          },
+          {
+            "score": "0:4",
+            "prob": 0.0858
+          }
+        ]
+      },
+      "basis_brier": 0.48259,
+      "adaptive_brier": 0.49746,
+      "basis_logloss": 2.10537,
+      "adaptive_logloss": 2.18569
+    }
+  ],
   "audited_scorers": [],
   "leagues": {
     "ucl": {
@@ -31917,14 +32130,14 @@
       "id": "pl",
       "name": "Premier League",
       "source": "ESPN",
-      "current_round_label": "Kommende Runde (27.12.)",
+      "current_round_label": "Letzte Runde (27.12.)",
       "default_round_id": "espn_r_1",
       "rounds": [
         {
           "id": "espn_r_1",
           "round_no": 1,
-          "label": "Kommende Runde (27.12.)",
-          "status": "upcoming",
+          "label": "Letzte Runde (27.12.)",
+          "status": "finished",
           "matches": [
             {
               "id": "espn_eng.1_401878736",
@@ -31934,101 +32147,170 @@
               "kickoff_utc": "2026-12-27T14:00Z",
               "home": "Coventry City",
               "away": "Chelsea",
-              "finished": false,
-              "ft_home": null,
-              "ft_away": null,
+              "finished": true,
+              "ft_home": 1,
+              "ft_away": 3,
               "ht_home": null,
               "ht_away": null,
               "red_cards_home": 0,
               "red_cards_away": 0,
-              "goals": [],
+              "goals": [
+                {
+                  "scorer": "João Pedro",
+                  "team": "Chelsea",
+                  "side": "away",
+                  "minute": "7'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "João Pedro",
+                  "team": "Chelsea",
+                  "side": "away",
+                  "minute": "56'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "João Pedro",
+                  "team": "Chelsea",
+                  "side": "away",
+                  "minute": "62'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Ephron Mason-Clark",
+                  "team": "Coventry City",
+                  "side": "home",
+                  "minute": "76'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
               "source": "ESPN",
               "delta_home_pct": 0.0,
               "locked": true,
               "prediction_basis": {
-                "elo_home": 1620.3,
-                "elo_away": 1731.0,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1609.4,
+                "elo_away": 1749.1,
+                "form_home": "N",
+                "form_away": "S",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.2288,
-                  "draw": 0.2234,
-                  "away": 0.5478,
-                  "over25": 0.6898,
-                  "btts": 0.673,
-                  "xg_home": 1.378,
-                  "xg_away": 2.183,
-                  "top_scores": [
-                    {
-                      "score": "1:1",
-                      "prob": 0.095
-                    },
-                    {
-                      "score": "1:2",
-                      "prob": 0.0935
-                    },
-                    {
-                      "score": "1:3",
-                      "prob": 0.068
-                    }
-                  ]
-                },
-                "ht": {
-                  "home": 0.213,
-                  "draw": 0.3732,
-                  "away": 0.4139,
-                  "xg_home": 0.607,
-                  "xg_away": 0.961,
-                  "over05": 0.7915
-                },
-                "scorers": {
-                  "home": [],
-                  "away": []
-                }
-              },
-              "prediction_adaptive": {
-                "elo_home": 1620.3,
-                "elo_away": 1731.0,
-                "form_home": "",
-                "form_away": "",
-                "fatigue_home": false,
-                "fatigue_away": false,
-                "ft": {
-                  "home": 0.2054,
-                  "draw": 0.2176,
-                  "away": 0.577,
-                  "over25": 0.6873,
-                  "btts": 0.6601,
-                  "xg_home": 1.302,
-                  "xg_away": 2.246,
+                  "home": 0.1935,
+                  "draw": 0.2096,
+                  "away": 0.597,
+                  "over25": 0.7045,
+                  "btts": 0.6666,
+                  "xg_home": 1.301,
+                  "xg_away": 2.345,
                   "top_scores": [
                     {
                       "score": "1:2",
-                      "prob": 0.0947
-                    },
-                    {
-                      "score": "1:1",
                       "prob": 0.0936
                     },
                     {
-                      "score": "0:2",
-                      "prob": 0.0727
+                      "score": "1:1",
+                      "prob": 0.0886
+                    },
+                    {
+                      "score": "1:3",
+                      "prob": 0.0732
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.1972,
-                  "draw": 0.3703,
-                  "away": 0.4325,
-                  "xg_home": 0.573,
-                  "xg_away": 0.988,
-                  "over05": 0.7901
+                  "home": 0.1903,
+                  "draw": 0.3623,
+                  "away": 0.4473,
+                  "xg_home": 0.572,
+                  "xg_away": 1.032,
+                  "over05": 0.7989
                 },
                 "scorers": {
-                  "home": [],
-                  "away": []
+                  "home": [
+                    {
+                      "name": "Ephron Mason-Clark",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.3518,
+                      "fair_odds": 2.84
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "João Pedro",
+                      "season_goals": 3,
+                      "recent5_goals": 3,
+                      "share": 0.52,
+                      "prob": 0.7046,
+                      "fair_odds": 1.42
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1609.4,
+                "elo_away": 1749.1,
+                "form_home": "N",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1603,
+                  "draw": 0.195,
+                  "away": 0.6447,
+                  "over25": 0.7132,
+                  "btts": 0.6508,
+                  "xg_home": 1.207,
+                  "xg_away": 2.492,
+                  "top_scores": [
+                    {
+                      "score": "1:2",
+                      "prob": 0.0931
+                    },
+                    {
+                      "score": "1:1",
+                      "prob": 0.083
+                    },
+                    {
+                      "score": "1:3",
+                      "prob": 0.0774
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1677,
+                  "draw": 0.3519,
+                  "away": 0.4805,
+                  "xg_home": 0.531,
+                  "xg_away": 1.097,
+                  "over05": 0.8037
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Ephron Mason-Clark",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.3311,
+                      "fair_odds": 3.02
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "João Pedro",
+                      "season_goals": 3,
+                      "recent5_goals": 3,
+                      "share": 0.52,
+                      "prob": 0.7264,
+                      "fair_odds": 1.38
+                    }
+                  ]
                 }
               }
             },
@@ -32040,100 +32322,151 @@
               "kickoff_utc": "2026-12-27T16:30Z",
               "home": "Manchester United",
               "away": "Nottingham Forest",
-              "finished": false,
-              "ft_home": null,
-              "ft_away": null,
+              "finished": true,
+              "ft_home": 2,
+              "ft_away": 0,
               "ht_home": null,
               "ht_away": null,
               "red_cards_home": 0,
               "red_cards_away": 0,
-              "goals": [],
+              "goals": [
+                {
+                  "scorer": "Youri Tielemans",
+                  "team": "Manchester United",
+                  "side": "home",
+                  "minute": "47'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Marcus Rashford",
+                  "team": "Manchester United",
+                  "side": "home",
+                  "minute": "51'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
               "source": "ESPN",
               "delta_home_pct": 0.0,
               "locked": true,
               "prediction_basis": {
-                "elo_home": 1582.8,
-                "elo_away": 1672.5,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1609.7,
+                "elo_away": 1658.6,
+                "form_home": "S",
+                "form_away": "N",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.2884,
-                  "draw": 0.2631,
-                  "away": 0.4485,
-                  "over25": 0.5761,
-                  "btts": 0.6077,
-                  "xg_home": 1.316,
-                  "xg_away": 1.682,
+                  "home": 0.3523,
+                  "draw": 0.2709,
+                  "away": 0.3768,
+                  "over25": 0.5631,
+                  "btts": 0.6053,
+                  "xg_home": 1.442,
+                  "xg_away": 1.498,
                   "top_scores": [
                     {
                       "score": "1:1",
-                      "prob": 0.1226
+                      "prob": 0.1268
                     },
                     {
                       "score": "1:2",
-                      "prob": 0.0929
+                      "prob": 0.0855
                     },
                     {
                       "score": "2:1",
-                      "prob": 0.0727
+                      "prob": 0.0824
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.2424,
-                  "draw": 0.4168,
-                  "away": 0.3408,
-                  "xg_home": 0.579,
-                  "xg_away": 0.74,
-                  "over05": 0.7326
+                  "home": 0.2808,
+                  "draw": 0.4235,
+                  "away": 0.2957,
+                  "xg_home": 0.635,
+                  "xg_away": 0.659,
+                  "over05": 0.7258
                 },
                 "scorers": {
-                  "home": [],
+                  "home": [
+                    {
+                      "name": "Youri Tielemans",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.3152,
+                      "fair_odds": 3.17
+                    },
+                    {
+                      "name": "Marcus Rashford",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.3152,
+                      "fair_odds": 3.17
+                    }
+                  ],
                   "away": []
                 }
               },
               "prediction_adaptive": {
-                "elo_home": 1582.8,
-                "elo_away": 1672.5,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1609.7,
+                "elo_away": 1658.6,
+                "form_home": "S",
+                "form_away": "N",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.2631,
-                  "draw": 0.2607,
-                  "away": 0.4762,
-                  "over25": 0.5706,
-                  "btts": 0.5974,
-                  "xg_home": 1.243,
-                  "xg_away": 1.731,
+                  "home": 0.3698,
+                  "draw": 0.2753,
+                  "away": 0.3549,
+                  "over25": 0.5455,
+                  "btts": 0.5921,
+                  "xg_home": 1.449,
+                  "xg_away": 1.415,
                   "top_scores": [
                     {
                       "score": "1:1",
-                      "prob": 0.1221
+                      "prob": 0.1299
+                    },
+                    {
+                      "score": "2:1",
+                      "prob": 0.0847
                     },
                     {
                       "score": "1:2",
-                      "prob": 0.0952
-                    },
-                    {
-                      "score": "0:2",
-                      "prob": 0.0766
+                      "prob": 0.0828
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.226,
-                  "draw": 0.4167,
-                  "away": 0.3572,
-                  "xg_home": 0.547,
-                  "xg_away": 0.761,
-                  "over05": 0.7296
+                  "home": 0.2899,
+                  "draw": 0.4293,
+                  "away": 0.2808,
+                  "xg_home": 0.637,
+                  "xg_away": 0.623,
+                  "over05": 0.7163
                 },
                 "scorers": {
-                  "home": [],
+                  "home": [
+                    {
+                      "name": "Youri Tielemans",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.3163,
+                      "fair_odds": 3.16
+                    },
+                    {
+                      "name": "Marcus Rashford",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.3163,
+                      "fair_odds": 3.16
+                    }
+                  ],
                   "away": []
                 }
               }
@@ -32146,101 +32479,154 @@
               "kickoff_utc": "2026-12-27T19:00Z",
               "home": "Crystal Palace",
               "away": "Arsenal",
-              "finished": false,
-              "ft_home": null,
-              "ft_away": null,
+              "finished": true,
+              "ft_home": 1,
+              "ft_away": 1,
               "ht_home": null,
               "ht_away": null,
               "red_cards_home": 0,
               "red_cards_away": 0,
-              "goals": [],
+              "goals": [
+                {
+                  "scorer": "Kai Havertz",
+                  "team": "Arsenal",
+                  "side": "away",
+                  "minute": "71'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Axel Disasi",
+                  "team": "Crystal Palace",
+                  "side": "home",
+                  "minute": "80'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
               "source": "ESPN",
               "delta_home_pct": 0.0,
               "locked": true,
               "prediction_basis": {
-                "elo_home": 1586.7,
-                "elo_away": 1892.0,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1591.3,
+                "elo_away": 1878.6,
+                "form_home": "U",
+                "form_away": "U",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.0577,
-                  "draw": 0.1218,
-                  "away": 0.8205,
-                  "over25": 0.7485,
-                  "btts": 0.5314,
-                  "xg_home": 0.799,
-                  "xg_away": 3.137,
+                  "home": 0.0678,
+                  "draw": 0.1361,
+                  "away": 0.7962,
+                  "over25": 0.7241,
+                  "btts": 0.5353,
+                  "xg_home": 0.818,
+                  "xg_away": 2.958,
                   "top_scores": [
                     {
-                      "score": "0:3",
-                      "prob": 0.102
-                    },
-                    {
                       "score": "0:2",
-                      "prob": 0.0976
+                      "prob": 0.1014
                     },
                     {
-                      "score": "1:3",
-                      "prob": 0.0815
+                      "score": "0:3",
+                      "prob": 0.1
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0829
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.0861,
-                  "draw": 0.2938,
-                  "away": 0.6201,
-                  "xg_home": 0.352,
-                  "xg_away": 1.38,
-                  "over05": 0.8231
+                  "home": 0.0944,
+                  "draw": 0.3097,
+                  "away": 0.5959,
+                  "xg_home": 0.36,
+                  "xg_away": 1.302,
+                  "over05": 0.8102
                 },
                 "scorers": {
-                  "home": [],
-                  "away": []
+                  "home": [
+                    {
+                      "name": "Axel Disasi",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2385,
+                      "fair_odds": 4.19
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Kai Havertz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.6269,
+                      "fair_odds": 1.6
+                    }
+                  ]
                 }
               },
               "prediction_adaptive": {
-                "elo_home": 1586.7,
-                "elo_away": 1892.0,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1591.3,
+                "elo_away": 1878.6,
+                "form_home": "U",
+                "form_away": "U",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.0497,
-                  "draw": 0.1124,
-                  "away": 0.8379,
-                  "over25": 0.755,
-                  "btts": 0.5136,
-                  "xg_home": 0.755,
-                  "xg_away": 3.227,
+                  "home": 0.0725,
+                  "draw": 0.1492,
+                  "away": 0.7783,
+                  "over25": 0.6828,
+                  "btts": 0.5121,
+                  "xg_home": 0.776,
+                  "xg_away": 2.757,
                   "top_scores": [
                     {
-                      "score": "0:3",
-                      "prob": 0.1063
-                    },
-                    {
                       "score": "0:2",
-                      "prob": 0.0988
+                      "prob": 0.1119
                     },
                     {
-                      "score": "0:4",
-                      "prob": 0.0858
+                      "score": "0:3",
+                      "prob": 0.1028
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0868
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.0782,
-                  "draw": 0.2849,
-                  "away": 0.6369,
-                  "xg_home": 0.332,
-                  "xg_away": 1.42,
-                  "over05": 0.8266
+                  "home": 0.0965,
+                  "draw": 0.3273,
+                  "away": 0.5761,
+                  "xg_home": 0.341,
+                  "xg_away": 1.213,
+                  "over05": 0.7886
                 },
                 "scorers": {
-                  "home": [],
-                  "away": []
+                  "home": [
+                    {
+                      "name": "Axel Disasi",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2279,
+                      "fair_odds": 4.39
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Kai Havertz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.601,
+                      "fair_odds": 1.66
+                    }
+                  ]
                 }
               }
             }
@@ -32256,18 +32642,18 @@
         {
           "rank": 1,
           "team": "Arsenal",
-          "played": 16,
+          "played": 17,
           "won": 11,
-          "draw": 4,
+          "draw": 5,
           "lost": 1,
-          "gf": 28,
-          "ga": 14,
-          "pts": 37,
-          "gf_per_game": 1.75,
-          "ga_per_game": 0.875,
-          "form": "",
+          "gf": 29,
+          "ga": 15,
+          "pts": 38,
+          "gf_per_game": 1.706,
+          "ga_per_game": 0.882,
+          "form": "U",
           "home_gf_pg": null,
-          "away_gf_pg": null
+          "away_gf_pg": 1.0
         },
         {
           "rank": 2,
@@ -32367,6 +32753,22 @@
         },
         {
           "rank": 8,
+          "team": "Chelsea",
+          "played": 17,
+          "won": 8,
+          "draw": 2,
+          "lost": 7,
+          "gf": 33,
+          "ga": 30,
+          "pts": 26,
+          "gf_per_game": 1.941,
+          "ga_per_game": 1.765,
+          "form": "S",
+          "home_gf_pg": null,
+          "away_gf_pg": 3.0
+        },
+        {
+          "rank": 9,
           "team": "Hull City",
           "played": 17,
           "won": 6,
@@ -32382,7 +32784,7 @@
           "away_gf_pg": null
         },
         {
-          "rank": 9,
+          "rank": 10,
           "team": "Newcastle United",
           "played": 17,
           "won": 7,
@@ -32393,22 +32795,6 @@
           "pts": 25,
           "gf_per_game": 1.529,
           "ga_per_game": 1.353,
-          "form": "",
-          "home_gf_pg": null,
-          "away_gf_pg": null
-        },
-        {
-          "rank": 10,
-          "team": "Chelsea",
-          "played": 16,
-          "won": 7,
-          "draw": 2,
-          "lost": 7,
-          "gf": 30,
-          "ga": 29,
-          "pts": 23,
-          "gf_per_game": 1.875,
-          "ga_per_game": 1.812,
           "form": "",
           "home_gf_pg": null,
           "away_gf_pg": null
@@ -32448,18 +32834,18 @@
         {
           "rank": 13,
           "team": "Nottingham Forest",
-          "played": 16,
+          "played": 17,
           "won": 4,
           "draw": 6,
-          "lost": 6,
+          "lost": 7,
           "gf": 17,
-          "ga": 21,
+          "ga": 23,
           "pts": 18,
-          "gf_per_game": 1.062,
-          "ga_per_game": 1.312,
-          "form": "",
+          "gf_per_game": 1.0,
+          "ga_per_game": 1.353,
+          "form": "N",
           "home_gf_pg": null,
-          "away_gf_pg": null
+          "away_gf_pg": 0.0
         },
         {
           "rank": 14,
@@ -32496,21 +32882,37 @@
         {
           "rank": 16,
           "team": "Coventry City",
-          "played": 16,
+          "played": 17,
           "won": 5,
           "draw": 1,
-          "lost": 10,
-          "gf": 17,
-          "ga": 34,
+          "lost": 11,
+          "gf": 18,
+          "ga": 37,
           "pts": 16,
-          "gf_per_game": 1.062,
-          "ga_per_game": 2.125,
-          "form": "",
-          "home_gf_pg": null,
+          "gf_per_game": 1.059,
+          "ga_per_game": 2.176,
+          "form": "N",
+          "home_gf_pg": 1.0,
           "away_gf_pg": null
         },
         {
           "rank": 17,
+          "team": "Manchester United",
+          "played": 17,
+          "won": 3,
+          "draw": 5,
+          "lost": 9,
+          "gf": 23,
+          "ga": 35,
+          "pts": 14,
+          "gf_per_game": 1.353,
+          "ga_per_game": 2.059,
+          "form": "S",
+          "home_gf_pg": 2.0,
+          "away_gf_pg": null
+        },
+        {
+          "rank": 18,
           "team": "Fulham",
           "played": 17,
           "won": 2,
@@ -32526,7 +32928,23 @@
           "away_gf_pg": null
         },
         {
-          "rank": 18,
+          "rank": 19,
+          "team": "Crystal Palace",
+          "played": 17,
+          "won": 3,
+          "draw": 4,
+          "lost": 10,
+          "gf": 23,
+          "ga": 39,
+          "pts": 13,
+          "gf_per_game": 1.353,
+          "ga_per_game": 2.294,
+          "form": "U",
+          "home_gf_pg": 1.0,
+          "away_gf_pg": null
+        },
+        {
+          "rank": 20,
           "team": "Ipswich Town",
           "played": 17,
           "won": 3,
@@ -32540,41 +32958,46 @@
           "form": "",
           "home_gf_pg": null,
           "away_gf_pg": null
-        },
-        {
-          "rank": 19,
-          "team": "Crystal Palace",
-          "played": 16,
-          "won": 3,
-          "draw": 3,
-          "lost": 10,
-          "gf": 22,
-          "ga": 38,
-          "pts": 12,
-          "gf_per_game": 1.375,
-          "ga_per_game": 2.375,
-          "form": "",
-          "home_gf_pg": null,
-          "away_gf_pg": null
-        },
-        {
-          "rank": 20,
-          "team": "Manchester United",
-          "played": 16,
-          "won": 2,
-          "draw": 5,
-          "lost": 9,
-          "gf": 21,
-          "ga": 35,
-          "pts": 11,
-          "gf_per_game": 1.312,
-          "ga_per_game": 2.188,
-          "form": "",
-          "home_gf_pg": null,
-          "away_gf_pg": null
         }
       ],
-      "top_scorers": [],
+      "top_scorers": [
+        {
+          "name": "João Pedro",
+          "team": "Chelsea",
+          "goals": 3,
+          "recent5": 3
+        },
+        {
+          "name": "Ephron Mason-Clark",
+          "team": "Coventry City",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "Youri Tielemans",
+          "team": "Manchester United",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "Marcus Rashford",
+          "team": "Manchester United",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "Axel Disasi",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "Kai Havertz",
+          "team": "Arsenal",
+          "goals": 1,
+          "recent5": 1
+        }
+      ],
       "matches": [
         {
           "id": "espn_eng.1_401878736",
@@ -32584,101 +33007,170 @@
           "kickoff_utc": "2026-12-27T14:00Z",
           "home": "Coventry City",
           "away": "Chelsea",
-          "finished": false,
-          "ft_home": null,
-          "ft_away": null,
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 3,
           "ht_home": null,
           "ht_away": null,
           "red_cards_home": 0,
           "red_cards_away": 0,
-          "goals": [],
+          "goals": [
+            {
+              "scorer": "João Pedro",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "7'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "João Pedro",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "56'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "João Pedro",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "62'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Ephron Mason-Clark",
+              "team": "Coventry City",
+              "side": "home",
+              "minute": "76'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
           "source": "ESPN",
           "delta_home_pct": 0.0,
           "locked": true,
           "prediction_basis": {
-            "elo_home": 1620.3,
-            "elo_away": 1731.0,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1609.4,
+            "elo_away": 1749.1,
+            "form_home": "N",
+            "form_away": "S",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.2288,
-              "draw": 0.2234,
-              "away": 0.5478,
-              "over25": 0.6898,
-              "btts": 0.673,
-              "xg_home": 1.378,
-              "xg_away": 2.183,
-              "top_scores": [
-                {
-                  "score": "1:1",
-                  "prob": 0.095
-                },
-                {
-                  "score": "1:2",
-                  "prob": 0.0935
-                },
-                {
-                  "score": "1:3",
-                  "prob": 0.068
-                }
-              ]
-            },
-            "ht": {
-              "home": 0.213,
-              "draw": 0.3732,
-              "away": 0.4139,
-              "xg_home": 0.607,
-              "xg_away": 0.961,
-              "over05": 0.7915
-            },
-            "scorers": {
-              "home": [],
-              "away": []
-            }
-          },
-          "prediction_adaptive": {
-            "elo_home": 1620.3,
-            "elo_away": 1731.0,
-            "form_home": "",
-            "form_away": "",
-            "fatigue_home": false,
-            "fatigue_away": false,
-            "ft": {
-              "home": 0.2054,
-              "draw": 0.2176,
-              "away": 0.577,
-              "over25": 0.6873,
-              "btts": 0.6601,
-              "xg_home": 1.302,
-              "xg_away": 2.246,
+              "home": 0.1935,
+              "draw": 0.2096,
+              "away": 0.597,
+              "over25": 0.7045,
+              "btts": 0.6666,
+              "xg_home": 1.301,
+              "xg_away": 2.345,
               "top_scores": [
                 {
                   "score": "1:2",
-                  "prob": 0.0947
-                },
-                {
-                  "score": "1:1",
                   "prob": 0.0936
                 },
                 {
-                  "score": "0:2",
-                  "prob": 0.0727
+                  "score": "1:1",
+                  "prob": 0.0886
+                },
+                {
+                  "score": "1:3",
+                  "prob": 0.0732
                 }
               ]
             },
             "ht": {
-              "home": 0.1972,
-              "draw": 0.3703,
-              "away": 0.4325,
-              "xg_home": 0.573,
-              "xg_away": 0.988,
-              "over05": 0.7901
+              "home": 0.1903,
+              "draw": 0.3623,
+              "away": 0.4473,
+              "xg_home": 0.572,
+              "xg_away": 1.032,
+              "over05": 0.7989
             },
             "scorers": {
-              "home": [],
-              "away": []
+              "home": [
+                {
+                  "name": "Ephron Mason-Clark",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.3518,
+                  "fair_odds": 2.84
+                }
+              ],
+              "away": [
+                {
+                  "name": "João Pedro",
+                  "season_goals": 3,
+                  "recent5_goals": 3,
+                  "share": 0.52,
+                  "prob": 0.7046,
+                  "fair_odds": 1.42
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1609.4,
+            "elo_away": 1749.1,
+            "form_home": "N",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1603,
+              "draw": 0.195,
+              "away": 0.6447,
+              "over25": 0.7132,
+              "btts": 0.6508,
+              "xg_home": 1.207,
+              "xg_away": 2.492,
+              "top_scores": [
+                {
+                  "score": "1:2",
+                  "prob": 0.0931
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.083
+                },
+                {
+                  "score": "1:3",
+                  "prob": 0.0774
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1677,
+              "draw": 0.3519,
+              "away": 0.4805,
+              "xg_home": 0.531,
+              "xg_away": 1.097,
+              "over05": 0.8037
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Ephron Mason-Clark",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.3311,
+                  "fair_odds": 3.02
+                }
+              ],
+              "away": [
+                {
+                  "name": "João Pedro",
+                  "season_goals": 3,
+                  "recent5_goals": 3,
+                  "share": 0.52,
+                  "prob": 0.7264,
+                  "fair_odds": 1.38
+                }
+              ]
             }
           }
         },
@@ -32690,100 +33182,151 @@
           "kickoff_utc": "2026-12-27T16:30Z",
           "home": "Manchester United",
           "away": "Nottingham Forest",
-          "finished": false,
-          "ft_home": null,
-          "ft_away": null,
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 0,
           "ht_home": null,
           "ht_away": null,
           "red_cards_home": 0,
           "red_cards_away": 0,
-          "goals": [],
+          "goals": [
+            {
+              "scorer": "Youri Tielemans",
+              "team": "Manchester United",
+              "side": "home",
+              "minute": "47'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Marcus Rashford",
+              "team": "Manchester United",
+              "side": "home",
+              "minute": "51'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
           "source": "ESPN",
           "delta_home_pct": 0.0,
           "locked": true,
           "prediction_basis": {
-            "elo_home": 1582.8,
-            "elo_away": 1672.5,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1609.7,
+            "elo_away": 1658.6,
+            "form_home": "S",
+            "form_away": "N",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.2884,
-              "draw": 0.2631,
-              "away": 0.4485,
-              "over25": 0.5761,
-              "btts": 0.6077,
-              "xg_home": 1.316,
-              "xg_away": 1.682,
+              "home": 0.3523,
+              "draw": 0.2709,
+              "away": 0.3768,
+              "over25": 0.5631,
+              "btts": 0.6053,
+              "xg_home": 1.442,
+              "xg_away": 1.498,
               "top_scores": [
                 {
                   "score": "1:1",
-                  "prob": 0.1226
+                  "prob": 0.1268
                 },
                 {
                   "score": "1:2",
-                  "prob": 0.0929
+                  "prob": 0.0855
                 },
                 {
                   "score": "2:1",
-                  "prob": 0.0727
+                  "prob": 0.0824
                 }
               ]
             },
             "ht": {
-              "home": 0.2424,
-              "draw": 0.4168,
-              "away": 0.3408,
-              "xg_home": 0.579,
-              "xg_away": 0.74,
-              "over05": 0.7326
+              "home": 0.2808,
+              "draw": 0.4235,
+              "away": 0.2957,
+              "xg_home": 0.635,
+              "xg_away": 0.659,
+              "over05": 0.7258
             },
             "scorers": {
-              "home": [],
+              "home": [
+                {
+                  "name": "Youri Tielemans",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.3152,
+                  "fair_odds": 3.17
+                },
+                {
+                  "name": "Marcus Rashford",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.3152,
+                  "fair_odds": 3.17
+                }
+              ],
               "away": []
             }
           },
           "prediction_adaptive": {
-            "elo_home": 1582.8,
-            "elo_away": 1672.5,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1609.7,
+            "elo_away": 1658.6,
+            "form_home": "S",
+            "form_away": "N",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.2631,
-              "draw": 0.2607,
-              "away": 0.4762,
-              "over25": 0.5706,
-              "btts": 0.5974,
-              "xg_home": 1.243,
-              "xg_away": 1.731,
+              "home": 0.3698,
+              "draw": 0.2753,
+              "away": 0.3549,
+              "over25": 0.5455,
+              "btts": 0.5921,
+              "xg_home": 1.449,
+              "xg_away": 1.415,
               "top_scores": [
                 {
                   "score": "1:1",
-                  "prob": 0.1221
+                  "prob": 0.1299
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0847
                 },
                 {
                   "score": "1:2",
-                  "prob": 0.0952
-                },
-                {
-                  "score": "0:2",
-                  "prob": 0.0766
+                  "prob": 0.0828
                 }
               ]
             },
             "ht": {
-              "home": 0.226,
-              "draw": 0.4167,
-              "away": 0.3572,
-              "xg_home": 0.547,
-              "xg_away": 0.761,
-              "over05": 0.7296
+              "home": 0.2899,
+              "draw": 0.4293,
+              "away": 0.2808,
+              "xg_home": 0.637,
+              "xg_away": 0.623,
+              "over05": 0.7163
             },
             "scorers": {
-              "home": [],
+              "home": [
+                {
+                  "name": "Youri Tielemans",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.3163,
+                  "fair_odds": 3.16
+                },
+                {
+                  "name": "Marcus Rashford",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.3163,
+                  "fair_odds": 3.16
+                }
+              ],
               "away": []
             }
           }
@@ -32796,101 +33339,154 @@
           "kickoff_utc": "2026-12-27T19:00Z",
           "home": "Crystal Palace",
           "away": "Arsenal",
-          "finished": false,
-          "ft_home": null,
-          "ft_away": null,
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
           "ht_home": null,
           "ht_away": null,
           "red_cards_home": 0,
           "red_cards_away": 0,
-          "goals": [],
+          "goals": [
+            {
+              "scorer": "Kai Havertz",
+              "team": "Arsenal",
+              "side": "away",
+              "minute": "71'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Axel Disasi",
+              "team": "Crystal Palace",
+              "side": "home",
+              "minute": "80'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
           "source": "ESPN",
           "delta_home_pct": 0.0,
           "locked": true,
           "prediction_basis": {
-            "elo_home": 1586.7,
-            "elo_away": 1892.0,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1591.3,
+            "elo_away": 1878.6,
+            "form_home": "U",
+            "form_away": "U",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.0577,
-              "draw": 0.1218,
-              "away": 0.8205,
-              "over25": 0.7485,
-              "btts": 0.5314,
-              "xg_home": 0.799,
-              "xg_away": 3.137,
+              "home": 0.0678,
+              "draw": 0.1361,
+              "away": 0.7962,
+              "over25": 0.7241,
+              "btts": 0.5353,
+              "xg_home": 0.818,
+              "xg_away": 2.958,
               "top_scores": [
                 {
-                  "score": "0:3",
-                  "prob": 0.102
-                },
-                {
                   "score": "0:2",
-                  "prob": 0.0976
+                  "prob": 0.1014
                 },
                 {
-                  "score": "1:3",
-                  "prob": 0.0815
+                  "score": "0:3",
+                  "prob": 0.1
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0829
                 }
               ]
             },
             "ht": {
-              "home": 0.0861,
-              "draw": 0.2938,
-              "away": 0.6201,
-              "xg_home": 0.352,
-              "xg_away": 1.38,
-              "over05": 0.8231
+              "home": 0.0944,
+              "draw": 0.3097,
+              "away": 0.5959,
+              "xg_home": 0.36,
+              "xg_away": 1.302,
+              "over05": 0.8102
             },
             "scorers": {
-              "home": [],
-              "away": []
+              "home": [
+                {
+                  "name": "Axel Disasi",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2385,
+                  "fair_odds": 4.19
+                }
+              ],
+              "away": [
+                {
+                  "name": "Kai Havertz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.6269,
+                  "fair_odds": 1.6
+                }
+              ]
             }
           },
           "prediction_adaptive": {
-            "elo_home": 1586.7,
-            "elo_away": 1892.0,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1591.3,
+            "elo_away": 1878.6,
+            "form_home": "U",
+            "form_away": "U",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.0497,
-              "draw": 0.1124,
-              "away": 0.8379,
-              "over25": 0.755,
-              "btts": 0.5136,
-              "xg_home": 0.755,
-              "xg_away": 3.227,
+              "home": 0.0725,
+              "draw": 0.1492,
+              "away": 0.7783,
+              "over25": 0.6828,
+              "btts": 0.5121,
+              "xg_home": 0.776,
+              "xg_away": 2.757,
               "top_scores": [
                 {
-                  "score": "0:3",
-                  "prob": 0.1063
-                },
-                {
                   "score": "0:2",
-                  "prob": 0.0988
+                  "prob": 0.1119
                 },
                 {
-                  "score": "0:4",
-                  "prob": 0.0858
+                  "score": "0:3",
+                  "prob": 0.1028
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0868
                 }
               ]
             },
             "ht": {
-              "home": 0.0782,
-              "draw": 0.2849,
-              "away": 0.6369,
-              "xg_home": 0.332,
-              "xg_away": 1.42,
-              "over05": 0.8266
+              "home": 0.0965,
+              "draw": 0.3273,
+              "away": 0.5761,
+              "xg_home": 0.341,
+              "xg_away": 1.213,
+              "over05": 0.7886
             },
             "scorers": {
-              "home": [],
-              "away": []
+              "home": [
+                {
+                  "name": "Axel Disasi",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2279,
+                  "fair_odds": 4.39
+                }
+              ],
+              "away": [
+                {
+                  "name": "Kai Havertz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.601,
+                  "fair_odds": 1.66
+                }
+              ]
             }
           }
         }
