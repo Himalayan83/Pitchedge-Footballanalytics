@@ -61,6 +61,30 @@
     "arsenal": {
       "att": -0.0327,
       "def": 0.0006
+    },
+    "hull city": {
+      "att": -0.0175,
+      "def": 0.0295
+    },
+    "leeds united": {
+      "att": 0.0295,
+      "def": -0.0175
+    },
+    "tottenham hotspur": {
+      "att": 0.0066,
+      "def": -0.0068
+    },
+    "brighton hove albion": {
+      "att": -0.0068,
+      "def": 0.0066
+    },
+    "everton": {
+      "att": -0.0085,
+      "def": -0.0382
+    },
+    "manchester city": {
+      "att": -0.0382,
+      "def": -0.0085
     }
   },
   "locked_predictions": {
@@ -434,7 +458,7 @@
           "away": []
         }
       },
-      "audited": false
+      "audited": true
     },
     "espn_eng.1_401879186": {
       "league_id": "pl",
@@ -527,7 +551,7 @@
           "away": []
         }
       },
-      "audited": false
+      "audited": true
     },
     "espn_eng.1_401879192": {
       "league_id": "pl",
@@ -620,7 +644,7 @@
           "away": []
         }
       },
-      "audited": false
+      "audited": true
     }
   },
   "audited_matches": [
@@ -824,6 +848,207 @@
       "adaptive_brier": 0.49746,
       "basis_logloss": 2.10537,
       "adaptive_logloss": 2.18569
+    },
+    {
+      "match_id": "espn_eng.1_401879190",
+      "league_id": "pl",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "audited_at": "2026-12-29T23:14:31Z",
+      "ft_home": 0,
+      "ft_away": 5,
+      "ht_home": 0,
+      "ht_away": 3,
+      "sot_home": 2,
+      "sot_away": 6,
+      "shots_home": 2,
+      "shots_away": 15,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.3633,
+        "draw": 0.3051,
+        "away": 0.3316,
+        "over25": 0.4307,
+        "btts": 0.5027,
+        "xg_home": 1.234,
+        "xg_away": 1.168,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1449
+          },
+          {
+            "score": "0:0",
+            "prob": 0.1049
+          },
+          {
+            "score": "1:0",
+            "prob": 0.0974
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.3372,
+        "draw": 0.3077,
+        "away": 0.355,
+        "over25": 0.4217,
+        "btts": 0.4957,
+        "xg_home": 1.165,
+        "xg_away": 1.202,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1457
+          },
+          {
+            "score": "0:0",
+            "prob": 0.1082
+          },
+          {
+            "score": "0:1",
+            "prob": 0.0982
+          }
+        ]
+      },
+      "basis_brier": 0.22394,
+      "adaptive_brier": 0.20814,
+      "basis_logloss": 1.10383,
+      "adaptive_logloss": 1.03564
+    },
+    {
+      "match_id": "espn_eng.1_401879186",
+      "league_id": "pl",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "audited_at": "2026-12-29T23:14:31Z",
+      "ft_home": 1,
+      "ft_away": 1,
+      "ht_home": 1,
+      "ht_away": 1,
+      "sot_home": 3,
+      "sot_away": 5,
+      "shots_home": 11,
+      "shots_away": 15,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.1666,
+        "draw": 0.2586,
+        "away": 0.5748,
+        "over25": 0.4768,
+        "btts": 0.4812,
+        "xg_home": 0.841,
+        "xg_away": 1.741,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.123
+          },
+          {
+            "score": "0:1",
+            "prob": 0.1195
+          },
+          {
+            "score": "0:2",
+            "prob": 0.1146
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.1503,
+        "draw": 0.2511,
+        "away": 0.5987,
+        "over25": 0.4777,
+        "btts": 0.4686,
+        "xg_home": 0.795,
+        "xg_away": 1.791,
+        "top_scores": [
+          {
+            "score": "0:1",
+            "prob": 0.1232
+          },
+          {
+            "score": "0:2",
+            "prob": 0.1209
+          },
+          {
+            "score": "1:1",
+            "prob": 0.1191
+          }
+        ]
+      },
+      "basis_brier": 0.30261,
+      "adaptive_brier": 0.31396,
+      "basis_logloss": 1.35247,
+      "adaptive_logloss": 1.3819
+    },
+    {
+      "match_id": "espn_eng.1_401879192",
+      "league_id": "pl",
+      "home": "Everton",
+      "away": "Manchester City",
+      "audited_at": "2026-12-29T23:14:31Z",
+      "ft_home": 0,
+      "ft_away": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "sot_home": 3,
+      "sot_away": 1,
+      "shots_home": 11,
+      "shots_away": 9,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.1694,
+        "draw": 0.2222,
+        "away": 0.6084,
+        "over25": 0.6182,
+        "btts": 0.5863,
+        "xg_home": 1.06,
+        "xg_away": 2.134,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1031
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0991
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0935
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.1513,
+        "draw": 0.2143,
+        "away": 0.6344,
+        "over25": 0.6187,
+        "btts": 0.572,
+        "xg_home": 1.002,
+        "xg_away": 2.196,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0989
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0987
+          }
+        ]
+      },
+      "basis_brier": 0.33461,
+      "adaptive_brier": 0.34756,
+      "basis_logloss": 1.50418,
+      "adaptive_logloss": 1.54038
     }
   ],
   "previous_day_probs": {
@@ -3714,6 +3939,16 @@
       "red_cards_dampened": 0,
       "sot_enriched": 3,
       "note": "3 neue Spiele ausgewertet (gesamt: 3). 3x mit Torschuss-Daten angereichert."
+    },
+    {
+      "timestamp": "2026-12-29T23:14:31Z",
+      "new_games": 3,
+      "total_games": 6,
+      "basis_brier": 0.28415,
+      "adaptive_brier": 0.28931,
+      "red_cards_dampened": 0,
+      "sot_enriched": 3,
+      "note": "3 neue Spiele ausgewertet (gesamt: 6). 3x mit Torschuss-Daten angereichert."
     }
   ],
   "scorer_calib": 1.0,
@@ -3744,6 +3979,36 @@
       "shots_away": 9,
       "sot_home": 1,
       "sot_away": 7,
+      "red_home": 0,
+      "red_away": 0,
+      "ht_home": 0,
+      "ht_away": 0
+    },
+    "eng.1:401879190": {
+      "shots_home": 2,
+      "shots_away": 15,
+      "sot_home": 2,
+      "sot_away": 6,
+      "red_home": 0,
+      "red_away": 0,
+      "ht_home": 0,
+      "ht_away": 3
+    },
+    "eng.1:401879186": {
+      "shots_home": 11,
+      "shots_away": 15,
+      "sot_home": 3,
+      "sot_away": 5,
+      "red_home": 0,
+      "red_away": 0,
+      "ht_home": 1,
+      "ht_away": 1
+    },
+    "eng.1:401879192": {
+      "shots_home": 11,
+      "shots_away": 9,
+      "sot_home": 3,
+      "sot_away": 1,
       "red_home": 0,
       "red_away": 0,
       "ht_home": 0,
@@ -3873,6 +4138,118 @@
               "is_own_goal": false
             }
           ],
+          "source": "ESPN"
+        },
+        "espn_eng.1_401879190": {
+          "id": "espn_eng.1_401879190",
+          "espn_event_id": "401879190",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-29T19:30Z",
+          "home": "Hull City",
+          "away": "Leeds United",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 5,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Dominic Calvert-Lewin",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "5'",
+              "is_penalty": true,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "James Justin",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "37'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Nico Elvedi",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "40'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Anton Stach",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "80'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Anton Stach",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "87'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN"
+        },
+        "espn_eng.1_401879186": {
+          "id": "espn_eng.1_401879186",
+          "espn_event_id": "401879186",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-29T19:30Z",
+          "home": "Tottenham Hotspur",
+          "away": "Brighton & Hove Albion",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Omar Marmoush",
+              "team": "Tottenham Hotspur",
+              "side": "home",
+              "minute": "4'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Charalambos Kostoulas",
+              "team": "Brighton & Hove Albion",
+              "side": "away",
+              "minute": "33'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN"
+        },
+        "espn_eng.1_401879192": {
+          "id": "espn_eng.1_401879192",
+          "espn_event_id": "401879192",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-29T20:15Z",
+          "home": "Everton",
+          "away": "Manchester City",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 0,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [],
           "source": "ESPN"
         }
       }

@@ -1,17 +1,17 @@
 {
   "schema_version": "3.3",
-  "generated_at": "2026-12-29T07:09:40Z",
+  "generated_at": "2026-12-29T23:14:31Z",
   "season": "2026/27",
   "learning_summary": {
-    "total_audited": 3,
-    "newly_audited": 0,
-    "basis_brier": 0.28125,
-    "adaptive_brier": 0.28873,
+    "total_audited": 6,
+    "newly_audited": 3,
+    "basis_brier": 0.28415,
+    "adaptive_brier": 0.28931,
     "scorer_audited": 0,
     "scorer_hits": 0,
     "scorer_brier": null,
     "scorer_calib": 1.0,
-    "note": "0 neue Spiele ausgewertet (gesamt: 3)."
+    "note": "3 neue Spiele ausgewertet (gesamt: 6). 3x mit Torschuss-Daten angereichert."
   },
   "audit_log": [
     {
@@ -23,6 +23,16 @@
       "red_cards_dampened": 0,
       "sot_enriched": 3,
       "note": "3 neue Spiele ausgewertet (gesamt: 3). 3x mit Torschuss-Daten angereichert."
+    },
+    {
+      "timestamp": "2026-12-29T23:14:31Z",
+      "new_games": 3,
+      "total_games": 6,
+      "basis_brier": 0.28415,
+      "adaptive_brier": 0.28931,
+      "red_cards_dampened": 0,
+      "sot_enriched": 3,
+      "note": "3 neue Spiele ausgewertet (gesamt: 6). 3x mit Torschuss-Daten angereichert."
     }
   ],
   "audited_matches": [
@@ -226,6 +236,207 @@
       "adaptive_brier": 0.49746,
       "basis_logloss": 2.10537,
       "adaptive_logloss": 2.18569
+    },
+    {
+      "match_id": "espn_eng.1_401879190",
+      "league_id": "pl",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "audited_at": "2026-12-29T23:14:31Z",
+      "ft_home": 0,
+      "ft_away": 5,
+      "ht_home": 0,
+      "ht_away": 3,
+      "sot_home": 2,
+      "sot_away": 6,
+      "shots_home": 2,
+      "shots_away": 15,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.3633,
+        "draw": 0.3051,
+        "away": 0.3316,
+        "over25": 0.4307,
+        "btts": 0.5027,
+        "xg_home": 1.234,
+        "xg_away": 1.168,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1449
+          },
+          {
+            "score": "0:0",
+            "prob": 0.1049
+          },
+          {
+            "score": "1:0",
+            "prob": 0.0974
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.3372,
+        "draw": 0.3077,
+        "away": 0.355,
+        "over25": 0.4217,
+        "btts": 0.4957,
+        "xg_home": 1.165,
+        "xg_away": 1.202,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1457
+          },
+          {
+            "score": "0:0",
+            "prob": 0.1082
+          },
+          {
+            "score": "0:1",
+            "prob": 0.0982
+          }
+        ]
+      },
+      "basis_brier": 0.22394,
+      "adaptive_brier": 0.20814,
+      "basis_logloss": 1.10383,
+      "adaptive_logloss": 1.03564
+    },
+    {
+      "match_id": "espn_eng.1_401879186",
+      "league_id": "pl",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "audited_at": "2026-12-29T23:14:31Z",
+      "ft_home": 1,
+      "ft_away": 1,
+      "ht_home": 1,
+      "ht_away": 1,
+      "sot_home": 3,
+      "sot_away": 5,
+      "shots_home": 11,
+      "shots_away": 15,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.1666,
+        "draw": 0.2586,
+        "away": 0.5748,
+        "over25": 0.4768,
+        "btts": 0.4812,
+        "xg_home": 0.841,
+        "xg_away": 1.741,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.123
+          },
+          {
+            "score": "0:1",
+            "prob": 0.1195
+          },
+          {
+            "score": "0:2",
+            "prob": 0.1146
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.1503,
+        "draw": 0.2511,
+        "away": 0.5987,
+        "over25": 0.4777,
+        "btts": 0.4686,
+        "xg_home": 0.795,
+        "xg_away": 1.791,
+        "top_scores": [
+          {
+            "score": "0:1",
+            "prob": 0.1232
+          },
+          {
+            "score": "0:2",
+            "prob": 0.1209
+          },
+          {
+            "score": "1:1",
+            "prob": 0.1191
+          }
+        ]
+      },
+      "basis_brier": 0.30261,
+      "adaptive_brier": 0.31396,
+      "basis_logloss": 1.35247,
+      "adaptive_logloss": 1.3819
+    },
+    {
+      "match_id": "espn_eng.1_401879192",
+      "league_id": "pl",
+      "home": "Everton",
+      "away": "Manchester City",
+      "audited_at": "2026-12-29T23:14:31Z",
+      "ft_home": 0,
+      "ft_away": 0,
+      "ht_home": 0,
+      "ht_away": 0,
+      "sot_home": 3,
+      "sot_away": 1,
+      "shots_home": 11,
+      "shots_away": 9,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.1694,
+        "draw": 0.2222,
+        "away": 0.6084,
+        "over25": 0.6182,
+        "btts": 0.5863,
+        "xg_home": 1.06,
+        "xg_away": 2.134,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1031
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0991
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0935
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.1513,
+        "draw": 0.2143,
+        "away": 0.6344,
+        "over25": 0.6187,
+        "btts": 0.572,
+        "xg_home": 1.002,
+        "xg_away": 2.196,
+        "top_scores": [
+          {
+            "score": "1:1",
+            "prob": 0.1
+          },
+          {
+            "score": "1:2",
+            "prob": 0.0989
+          },
+          {
+            "score": "0:2",
+            "prob": 0.0987
+          }
+        ]
+      },
+      "basis_brier": 0.33461,
+      "adaptive_brier": 0.34756,
+      "basis_logloss": 1.50418,
+      "adaptive_logloss": 1.54038
     }
   ],
   "audited_scorers": [],
@@ -778,7 +989,7 @@
                 }
               ],
               "source": "OpenLigaDB",
-              "delta_home_pct": 0.0,
+              "delta_home_pct": 0.2,
               "locked": false,
               "prediction_basis": {
                 "elo_home": 2006.4,
@@ -881,35 +1092,35 @@
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.7667,
-                  "draw": 0.1313,
-                  "away": 0.102,
-                  "over25": 0.8538,
-                  "btts": 0.7147,
-                  "xg_home": 3.478,
-                  "xg_away": 1.323,
+                  "home": 0.7686,
+                  "draw": 0.1315,
+                  "away": 0.0999,
+                  "over25": 0.8477,
+                  "btts": 0.7058,
+                  "xg_home": 3.447,
+                  "xg_away": 1.291,
                   "top_scores": [
                     {
                       "score": "3:1",
-                      "prob": 0.0783
-                    },
-                    {
-                      "score": "4:1",
-                      "prob": 0.0681
+                      "prob": 0.0791
                     },
                     {
                       "score": "2:1",
-                      "prob": 0.0675
+                      "prob": 0.0689
+                    },
+                    {
+                      "score": "4:1",
+                      "prob": 0.0682
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.5869,
-                  "draw": 0.281,
-                  "away": 0.1321,
-                  "xg_home": 1.53,
-                  "xg_away": 0.582,
-                  "over05": 0.879
+                  "home": 0.5876,
+                  "draw": 0.2825,
+                  "away": 0.1299,
+                  "xg_home": 1.517,
+                  "xg_away": 0.568,
+                  "over05": 0.8757
                 },
                 "scorers": {
                   "home": [
@@ -918,24 +1129,24 @@
                       "season_goals": 5,
                       "recent5_goals": 3,
                       "share": 0.2114,
-                      "prob": 0.5206,
-                      "fair_odds": 1.92
+                      "prob": 0.5175,
+                      "fair_odds": 1.93
                     },
                     {
                       "name": "K. Adeyemi",
                       "season_goals": 3,
                       "recent5_goals": 2,
                       "share": 0.1311,
-                      "prob": 0.3662,
-                      "fair_odds": 2.73
+                      "prob": 0.3636,
+                      "fair_odds": 2.75
                     },
                     {
                       "name": "L. Yamal",
                       "season_goals": 3,
                       "recent5_goals": 2,
                       "share": 0.1311,
-                      "prob": 0.3662,
-                      "fair_odds": 2.73
+                      "prob": 0.3636,
+                      "fair_odds": 2.75
                     }
                   ],
                   "away": [
@@ -944,24 +1155,24 @@
                       "season_goals": 6,
                       "recent5_goals": 4,
                       "share": 0.326,
-                      "prob": 0.3504,
-                      "fair_odds": 2.85
+                      "prob": 0.3436,
+                      "fair_odds": 2.91
                     },
                     {
                       "name": "P. Foden",
                       "season_goals": 3,
                       "recent5_goals": 3,
                       "share": 0.1871,
-                      "prob": 0.2193,
-                      "fair_odds": 4.56
+                      "prob": 0.2146,
+                      "fair_odds": 4.66
                     },
                     {
                       "name": "Rayan Cherki",
                       "season_goals": 2,
                       "recent5_goals": 2,
                       "share": 0.1247,
-                      "prob": 0.1521,
-                      "fair_odds": 6.57
+                      "prob": 0.1487,
+                      "fair_odds": 6.72
                     }
                   ]
                 }
@@ -6592,7 +6803,7 @@
               "ht_away": null,
               "goals": [],
               "source": "OpenLigaDB",
-              "delta_home_pct": 0.0,
+              "delta_home_pct": -0.2,
               "locked": false,
               "prediction_basis": {
                 "elo_home": 1634.9,
@@ -6695,35 +6906,35 @@
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.1278,
-                  "draw": 0.1431,
-                  "away": 0.7291,
-                  "over25": 0.862,
-                  "btts": 0.751,
-                  "xg_home": 1.483,
+                  "home": 0.126,
+                  "draw": 0.1425,
+                  "away": 0.7315,
+                  "over25": 0.8607,
+                  "btts": 0.748,
+                  "xg_home": 1.47,
                   "xg_away": 3.4,
                   "top_scores": [
                     {
                       "score": "1:3",
-                      "prob": 0.0753
+                      "prob": 0.0756
                     },
                     {
                       "score": "1:2",
-                      "prob": 0.0665
+                      "prob": 0.0667
                     },
                     {
                       "score": "1:4",
-                      "prob": 0.064
+                      "prob": 0.0643
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.1536,
-                  "draw": 0.2883,
-                  "away": 0.5581,
-                  "xg_home": 0.653,
+                  "home": 0.1521,
+                  "draw": 0.2881,
+                  "away": 0.5598,
+                  "xg_home": 0.647,
                   "xg_away": 1.496,
-                  "over05": 0.8834
+                  "over05": 0.8827
                 },
                 "scorers": {
                   "home": [
@@ -6732,24 +6943,24 @@
                       "season_goals": 3,
                       "recent5_goals": 2,
                       "share": 0.2706,
-                      "prob": 0.3306,
-                      "fair_odds": 3.02
+                      "prob": 0.3282,
+                      "fair_odds": 3.05
                     },
                     {
                       "name": "R. Aguilar",
                       "season_goals": 2,
                       "recent5_goals": 1,
                       "share": 0.1648,
-                      "prob": 0.2169,
-                      "fair_odds": 4.61
+                      "prob": 0.2151,
+                      "fair_odds": 4.65
                     },
                     {
                       "name": "Matthieu Udol",
                       "season_goals": 1,
                       "recent5_goals": 1,
                       "share": 0.1058,
-                      "prob": 0.1452,
-                      "fair_odds": 6.89
+                      "prob": 0.144,
+                      "fair_odds": 6.94
                     }
                   ],
                   "away": [
@@ -8224,7 +8435,7 @@
               "ht_away": null,
               "goals": [],
               "source": "OpenLigaDB",
-              "delta_home_pct": 0.0,
+              "delta_home_pct": -0.5,
               "locked": false,
               "prediction_basis": {
                 "elo_home": 1829.6,
@@ -8327,35 +8538,35 @@
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.3057,
-                  "draw": 0.2409,
-                  "away": 0.4534,
-                  "over25": 0.6737,
-                  "btts": 0.6829,
-                  "xg_home": 1.555,
-                  "xg_away": 1.917,
+                  "home": 0.3003,
+                  "draw": 0.2427,
+                  "away": 0.4571,
+                  "over25": 0.6641,
+                  "btts": 0.6749,
+                  "xg_home": 1.52,
+                  "xg_away": 1.902,
                   "top_scores": [
                     {
                       "score": "1:1",
-                      "prob": 0.1029
+                      "prob": 0.1049
                     },
                     {
                       "score": "1:2",
-                      "prob": 0.0888
+                      "prob": 0.0898
                     },
                     {
                       "score": "2:1",
-                      "prob": 0.0721
+                      "prob": 0.0718
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.2612,
-                  "draw": 0.3859,
-                  "away": 0.3529,
-                  "xg_home": 0.684,
-                  "xg_away": 0.843,
-                  "over05": 0.7828
+                  "home": 0.257,
+                  "draw": 0.3887,
+                  "away": 0.3543,
+                  "xg_home": 0.669,
+                  "xg_away": 0.837,
+                  "over05": 0.7782
                 },
                 "scorers": {
                   "home": [
@@ -8364,24 +8575,24 @@
                       "season_goals": 6,
                       "recent5_goals": 4,
                       "share": 0.326,
-                      "prob": 0.3977,
-                      "fair_odds": 2.51
+                      "prob": 0.3908,
+                      "fair_odds": 2.56
                     },
                     {
                       "name": "P. Foden",
                       "season_goals": 3,
                       "recent5_goals": 3,
                       "share": 0.1871,
-                      "prob": 0.2525,
-                      "fair_odds": 3.96
+                      "prob": 0.2475,
+                      "fair_odds": 4.04
                     },
                     {
                       "name": "Rayan Cherki",
                       "season_goals": 2,
                       "recent5_goals": 2,
                       "share": 0.1247,
-                      "prob": 0.1763,
-                      "fair_odds": 5.67
+                      "prob": 0.1727,
+                      "fair_odds": 5.79
                     }
                   ],
                   "away": [
@@ -8390,24 +8601,24 @@
                       "season_goals": 6,
                       "recent5_goals": 5,
                       "share": 0.52,
-                      "prob": 0.631,
-                      "fair_odds": 1.58
+                      "prob": 0.628,
+                      "fair_odds": 1.59
                     },
                     {
                       "name": "Issa Doumbia",
                       "season_goals": 2,
                       "recent5_goals": 2,
                       "share": 0.1907,
-                      "prob": 0.3062,
-                      "fair_odds": 3.27
+                      "prob": 0.3041,
+                      "fair_odds": 3.29
                     },
                     {
                       "name": "G. Catamo",
                       "season_goals": 1,
                       "recent5_goals": 0,
                       "share": 0.0542,
-                      "prob": 0.0987,
-                      "fair_odds": 10.13
+                      "prob": 0.0979,
+                      "fair_odds": 10.21
                     }
                   ]
                 }
@@ -14583,7 +14794,7 @@
           "ht_away": null,
           "goals": [],
           "source": "OpenLigaDB",
-          "delta_home_pct": 0.0,
+          "delta_home_pct": -0.2,
           "locked": false,
           "prediction_basis": {
             "elo_home": 1634.9,
@@ -14686,35 +14897,35 @@
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.1278,
-              "draw": 0.1431,
-              "away": 0.7291,
-              "over25": 0.862,
-              "btts": 0.751,
-              "xg_home": 1.483,
+              "home": 0.126,
+              "draw": 0.1425,
+              "away": 0.7315,
+              "over25": 0.8607,
+              "btts": 0.748,
+              "xg_home": 1.47,
               "xg_away": 3.4,
               "top_scores": [
                 {
                   "score": "1:3",
-                  "prob": 0.0753
+                  "prob": 0.0756
                 },
                 {
                   "score": "1:2",
-                  "prob": 0.0665
+                  "prob": 0.0667
                 },
                 {
                   "score": "1:4",
-                  "prob": 0.064
+                  "prob": 0.0643
                 }
               ]
             },
             "ht": {
-              "home": 0.1536,
-              "draw": 0.2883,
-              "away": 0.5581,
-              "xg_home": 0.653,
+              "home": 0.1521,
+              "draw": 0.2881,
+              "away": 0.5598,
+              "xg_home": 0.647,
               "xg_away": 1.496,
-              "over05": 0.8834
+              "over05": 0.8827
             },
             "scorers": {
               "home": [
@@ -14723,24 +14934,24 @@
                   "season_goals": 3,
                   "recent5_goals": 2,
                   "share": 0.2706,
-                  "prob": 0.3306,
-                  "fair_odds": 3.02
+                  "prob": 0.3282,
+                  "fair_odds": 3.05
                 },
                 {
                   "name": "R. Aguilar",
                   "season_goals": 2,
                   "recent5_goals": 1,
                   "share": 0.1648,
-                  "prob": 0.2169,
-                  "fair_odds": 4.61
+                  "prob": 0.2151,
+                  "fair_odds": 4.65
                 },
                 {
                   "name": "Matthieu Udol",
                   "season_goals": 1,
                   "recent5_goals": 1,
                   "share": 0.1058,
-                  "prob": 0.1452,
-                  "fair_odds": 6.89
+                  "prob": 0.144,
+                  "fair_odds": 6.94
                 }
               ],
               "away": [
@@ -32130,14 +32341,14 @@
       "id": "pl",
       "name": "Premier League",
       "source": "ESPN",
-      "current_round_label": "Kommende Runde (29.12.)",
+      "current_round_label": "Letzte Runde (29.12.)",
       "default_round_id": "espn_r_1",
       "rounds": [
         {
           "id": "espn_r_1",
           "round_no": 1,
-          "label": "Kommende Runde (29.12.)",
-          "status": "upcoming",
+          "label": "Letzte Runde (29.12.)",
+          "status": "finished",
           "matches": [
             {
               "id": "espn_eng.1_401879190",
@@ -32147,101 +32358,192 @@
               "kickoff_utc": "2026-12-29T19:30Z",
               "home": "Hull City",
               "away": "Leeds United",
-              "finished": false,
-              "ft_home": null,
-              "ft_away": null,
+              "finished": true,
+              "ft_home": 0,
+              "ft_away": 5,
               "ht_home": null,
               "ht_away": null,
               "red_cards_home": 0,
               "red_cards_away": 0,
-              "goals": [],
+              "goals": [
+                {
+                  "scorer": "Dominic Calvert-Lewin",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "5'",
+                  "is_penalty": true,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "James Justin",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "37'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Nico Elvedi",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "40'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Anton Stach",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "80'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Anton Stach",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "87'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
               "source": "ESPN",
-              "delta_home_pct": 0.0,
+              "delta_home_pct": -13.6,
               "locked": true,
               "prediction_basis": {
-                "elo_home": 1748.0,
-                "elo_away": 1770.0,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1723.6,
+                "elo_away": 1791.9,
+                "form_home": "N",
+                "form_away": "S",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.3633,
-                  "draw": 0.3051,
-                  "away": 0.3316,
-                  "over25": 0.4307,
-                  "btts": 0.5027,
-                  "xg_home": 1.234,
-                  "xg_away": 1.168,
+                  "home": 0.2689,
+                  "draw": 0.2894,
+                  "away": 0.4417,
+                  "over25": 0.4668,
+                  "btts": 0.5217,
+                  "xg_home": 1.087,
+                  "xg_away": 1.455,
                   "top_scores": [
                     {
                       "score": "1:1",
-                      "prob": 0.1449
-                    },
-                    {
-                      "score": "0:0",
-                      "prob": 0.1049
-                    },
-                    {
-                      "score": "1:0",
-                      "prob": 0.0974
-                    }
-                  ]
-                },
-                "ht": {
-                  "home": 0.2746,
-                  "draw": 0.4699,
-                  "away": 0.2556,
-                  "xg_home": 0.543,
-                  "xg_away": 0.514,
-                  "over05": 0.6525
-                },
-                "scorers": {
-                  "home": [],
-                  "away": []
-                }
-              },
-              "prediction_adaptive": {
-                "elo_home": 1748.0,
-                "elo_away": 1770.0,
-                "form_home": "",
-                "form_away": "",
-                "fatigue_home": false,
-                "fatigue_away": false,
-                "ft": {
-                  "home": 0.3372,
-                  "draw": 0.3077,
-                  "away": 0.355,
-                  "over25": 0.4217,
-                  "btts": 0.4957,
-                  "xg_home": 1.165,
-                  "xg_away": 1.202,
-                  "top_scores": [
-                    {
-                      "score": "1:1",
-                      "prob": 0.1457
-                    },
-                    {
-                      "score": "0:0",
-                      "prob": 0.1082
+                      "prob": 0.1382
                     },
                     {
                       "score": "0:1",
-                      "prob": 0.0982
+                      "prob": 0.1008
+                    },
+                    {
+                      "score": "0:0",
+                      "prob": 0.0924
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.258,
-                  "draw": 0.4734,
-                  "away": 0.2686,
-                  "xg_home": 0.513,
-                  "xg_away": 0.529,
-                  "over05": 0.6473
+                  "home": 0.2208,
+                  "draw": 0.4538,
+                  "away": 0.3254,
+                  "xg_home": 0.478,
+                  "xg_away": 0.64,
+                  "over05": 0.6731
                 },
                 "scorers": {
                   "home": [],
-                  "away": []
+                  "away": [
+                    {
+                      "name": "Anton Stach",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2934,
+                      "prob": 0.3474,
+                      "fair_odds": 2.88
+                    },
+                    {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.1922,
+                      "fair_odds": 5.2
+                    },
+                    {
+                      "name": "James Justin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.1922,
+                      "fair_odds": 5.2
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1723.6,
+                "elo_away": 1791.9,
+                "form_home": "N",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.2009,
+                  "draw": 0.269,
+                  "away": 0.5301,
+                  "over25": 0.4841,
+                  "btts": 0.5086,
+                  "xg_home": 0.945,
+                  "xg_away": 1.665,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1285
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.1097
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.1019
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.179,
+                  "draw": 0.4398,
+                  "away": 0.3812,
+                  "xg_home": 0.416,
+                  "xg_away": 0.733,
+                  "over05": 0.683
+                },
+                "scorers": {
+                  "home": [],
+                  "away": [
+                    {
+                      "name": "Anton Stach",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2934,
+                      "prob": 0.3865,
+                      "fair_odds": 2.59
+                    },
+                    {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2168,
+                      "fair_odds": 4.61
+                    },
+                    {
+                      "name": "James Justin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2168,
+                      "fair_odds": 4.61
+                    }
+                  ]
                 }
               }
             },
@@ -32253,101 +32555,154 @@
               "kickoff_utc": "2026-12-29T19:30Z",
               "home": "Tottenham Hotspur",
               "away": "Brighton & Hove Albion",
-              "finished": false,
-              "ft_home": null,
-              "ft_away": null,
+              "finished": true,
+              "ft_home": 1,
+              "ft_away": 1,
               "ht_home": null,
               "ht_away": null,
               "red_cards_home": 0,
               "red_cards_away": 0,
-              "goals": [],
+              "goals": [
+                {
+                  "scorer": "Omar Marmoush",
+                  "team": "Tottenham Hotspur",
+                  "side": "home",
+                  "minute": "4'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Charalambos Kostoulas",
+                  "team": "Brighton & Hove Albion",
+                  "side": "away",
+                  "minute": "33'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
               "source": "ESPN",
-              "delta_home_pct": 0.0,
+              "delta_home_pct": 1.9,
               "locked": true,
               "prediction_basis": {
-                "elo_home": 1718.5,
-                "elo_away": 1863.1,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1715.6,
+                "elo_away": 1852.1,
+                "form_home": "U",
+                "form_away": "U",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.1666,
-                  "draw": 0.2586,
-                  "away": 0.5748,
-                  "over25": 0.4768,
-                  "btts": 0.4812,
-                  "xg_home": 0.841,
-                  "xg_away": 1.741,
+                  "home": 0.1744,
+                  "draw": 0.2642,
+                  "away": 0.5614,
+                  "over25": 0.4682,
+                  "btts": 0.4806,
+                  "xg_home": 0.852,
+                  "xg_away": 1.696,
                   "top_scores": [
                     {
                       "score": "1:1",
-                      "prob": 0.123
+                      "prob": 0.1255
                     },
                     {
                       "score": "0:1",
-                      "prob": 0.1195
+                      "prob": 0.1203
                     },
                     {
                       "score": "0:2",
-                      "prob": 0.1146
+                      "prob": 0.1126
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.1555,
-                  "draw": 0.4363,
-                  "away": 0.4082,
-                  "xg_home": 0.37,
-                  "xg_away": 0.766,
-                  "over05": 0.6789
+                  "home": 0.1601,
+                  "draw": 0.4412,
+                  "away": 0.3987,
+                  "xg_home": 0.375,
+                  "xg_away": 0.746,
+                  "over05": 0.674
                 },
                 "scorers": {
-                  "home": [],
-                  "away": []
+                  "home": [
+                    {
+                      "name": "Omar Marmoush",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2471,
+                      "fair_odds": 4.05
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Charalambos Kostoulas",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.4319,
+                      "fair_odds": 2.32
+                    }
+                  ]
                 }
               },
               "prediction_adaptive": {
-                "elo_home": 1718.5,
-                "elo_away": 1863.1,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1715.6,
+                "elo_away": 1852.1,
+                "form_home": "U",
+                "form_away": "U",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.1503,
-                  "draw": 0.2511,
-                  "away": 0.5987,
-                  "over25": 0.4777,
-                  "btts": 0.4686,
-                  "xg_home": 0.795,
-                  "xg_away": 1.791,
+                  "home": 0.1693,
+                  "draw": 0.2685,
+                  "away": 0.5622,
+                  "over25": 0.447,
+                  "btts": 0.4615,
+                  "xg_home": 0.81,
+                  "xg_away": 1.655,
                   "top_scores": [
                     {
                       "score": "0:1",
-                      "prob": 0.1232
-                    },
-                    {
-                      "score": "0:2",
-                      "prob": 0.1209
+                      "prob": 0.1282
                     },
                     {
                       "score": "1:1",
-                      "prob": 0.1191
+                      "prob": 0.1265
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.1165
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.1443,
-                  "draw": 0.4323,
-                  "away": 0.4235,
-                  "xg_home": 0.35,
-                  "xg_away": 0.788,
-                  "over05": 0.6795
+                  "home": 0.155,
+                  "draw": 0.4484,
+                  "away": 0.3966,
+                  "xg_home": 0.356,
+                  "xg_away": 0.728,
+                  "over05": 0.6618
                 },
                 "scorers": {
-                  "home": [],
-                  "away": []
+                  "home": [
+                    {
+                      "name": "Omar Marmoush",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2365,
+                      "fair_odds": 4.23
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Charalambos Kostoulas",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.4241,
+                      "fair_odds": 2.36
+                    }
+                  ]
                 }
               }
             },
@@ -32359,54 +32714,54 @@
               "kickoff_utc": "2026-12-29T20:15Z",
               "home": "Everton",
               "away": "Manchester City",
-              "finished": false,
-              "ft_home": null,
-              "ft_away": null,
+              "finished": true,
+              "ft_home": 0,
+              "ft_away": 0,
               "ht_home": null,
               "ht_away": null,
               "red_cards_home": 0,
               "red_cards_away": 0,
               "goals": [],
               "source": "ESPN",
-              "delta_home_pct": 0.0,
+              "delta_home_pct": 2.3,
               "locked": true,
               "prediction_basis": {
-                "elo_home": 1656.1,
-                "elo_away": 1839.5,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1656.6,
+                "elo_away": 1829.8,
+                "form_home": "U",
+                "form_away": "U",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.1694,
-                  "draw": 0.2222,
-                  "away": 0.6084,
-                  "over25": 0.6182,
-                  "btts": 0.5863,
-                  "xg_home": 1.06,
-                  "xg_away": 2.134,
+                  "home": 0.1764,
+                  "draw": 0.2345,
+                  "away": 0.5891,
+                  "over25": 0.5808,
+                  "btts": 0.564,
+                  "xg_home": 1.021,
+                  "xg_away": 1.999,
                   "top_scores": [
                     {
                       "score": "1:1",
-                      "prob": 0.1031
+                      "prob": 0.1107
                     },
                     {
                       "score": "1:2",
-                      "prob": 0.0991
+                      "prob": 0.0997
                     },
                     {
                       "score": "0:2",
-                      "prob": 0.0935
+                      "prob": 0.0976
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.1677,
-                  "draw": 0.3863,
-                  "away": 0.4461,
-                  "xg_home": 0.466,
-                  "xg_away": 0.939,
-                  "over05": 0.7546
+                  "home": 0.1699,
+                  "draw": 0.4007,
+                  "away": 0.4294,
+                  "xg_home": 0.449,
+                  "xg_away": 0.879,
+                  "over05": 0.735
                 },
                 "scorers": {
                   "home": [],
@@ -32414,42 +32769,42 @@
                 }
               },
               "prediction_adaptive": {
-                "elo_home": 1656.1,
-                "elo_away": 1839.5,
-                "form_home": "",
-                "form_away": "",
+                "elo_home": 1656.6,
+                "elo_away": 1829.8,
+                "form_home": "U",
+                "form_away": "U",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.1513,
-                  "draw": 0.2143,
-                  "away": 0.6344,
-                  "over25": 0.6187,
-                  "btts": 0.572,
-                  "xg_home": 1.002,
-                  "xg_away": 2.196,
+                  "home": 0.1746,
+                  "draw": 0.251,
+                  "away": 0.5743,
+                  "over25": 0.5157,
+                  "btts": 0.5153,
+                  "xg_home": 0.918,
+                  "xg_away": 1.821,
                   "top_scores": [
                     {
                       "score": "1:1",
-                      "prob": 0.1
-                    },
-                    {
-                      "score": "1:2",
-                      "prob": 0.0989
+                      "prob": 0.12
                     },
                     {
                       "score": "0:2",
-                      "prob": 0.0987
+                      "prob": 0.1072
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.1059
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.155,
-                  "draw": 0.3816,
-                  "away": 0.4634,
-                  "xg_home": 0.441,
-                  "xg_away": 0.966,
-                  "over05": 0.7551
+                  "home": 0.1639,
+                  "draw": 0.4235,
+                  "away": 0.4126,
+                  "xg_home": 0.404,
+                  "xg_away": 0.801,
+                  "over05": 0.7003
                 },
                 "scorers": {
                   "home": [],
@@ -32485,37 +32840,53 @@
         {
           "rank": 2,
           "team": "Manchester City",
-          "played": 17,
+          "played": 18,
           "won": 10,
-          "draw": 4,
+          "draw": 5,
           "lost": 3,
           "gf": 34,
           "ga": 22,
-          "pts": 34,
-          "gf_per_game": 2.0,
-          "ga_per_game": 1.294,
-          "form": "",
+          "pts": 35,
+          "gf_per_game": 1.889,
+          "ga_per_game": 1.222,
+          "form": "U",
           "home_gf_pg": null,
-          "away_gf_pg": null
+          "away_gf_pg": 0.0
         },
         {
           "rank": 3,
           "team": "Brighton & Hove Albion",
-          "played": 17,
+          "played": 18,
           "won": 10,
-          "draw": 3,
+          "draw": 4,
           "lost": 4,
-          "gf": 36,
-          "ga": 11,
-          "pts": 33,
-          "gf_per_game": 2.118,
-          "ga_per_game": 0.647,
-          "form": "",
+          "gf": 37,
+          "ga": 12,
+          "pts": 34,
+          "gf_per_game": 2.056,
+          "ga_per_game": 0.667,
+          "form": "U",
           "home_gf_pg": null,
-          "away_gf_pg": null
+          "away_gf_pg": 1.0
         },
         {
           "rank": 4,
+          "team": "Leeds United",
+          "played": 18,
+          "won": 8,
+          "draw": 6,
+          "lost": 4,
+          "gf": 27,
+          "ga": 14,
+          "pts": 30,
+          "gf_per_game": 1.5,
+          "ga_per_game": 0.778,
+          "form": "S",
+          "home_gf_pg": null,
+          "away_gf_pg": 5.0
+        },
+        {
+          "rank": 5,
           "team": "Liverpool",
           "played": 17,
           "won": 8,
@@ -32531,7 +32902,7 @@
           "away_gf_pg": null
         },
         {
-          "rank": 5,
+          "rank": 6,
           "team": "Aston Villa",
           "played": 17,
           "won": 7,
@@ -32542,22 +32913,6 @@
           "pts": 28,
           "gf_per_game": 1.824,
           "ga_per_game": 1.353,
-          "form": "",
-          "home_gf_pg": null,
-          "away_gf_pg": null
-        },
-        {
-          "rank": 6,
-          "team": "Leeds United",
-          "played": 17,
-          "won": 7,
-          "draw": 6,
-          "lost": 4,
-          "gf": 22,
-          "ga": 14,
-          "pts": 27,
-          "gf_per_game": 1.294,
-          "ga_per_game": 0.824,
           "form": "",
           "home_gf_pg": null,
           "away_gf_pg": null
@@ -32596,22 +32951,6 @@
         },
         {
           "rank": 9,
-          "team": "Hull City",
-          "played": 17,
-          "won": 6,
-          "draw": 7,
-          "lost": 4,
-          "gf": 23,
-          "ga": 17,
-          "pts": 25,
-          "gf_per_game": 1.353,
-          "ga_per_game": 1.0,
-          "form": "",
-          "home_gf_pg": null,
-          "away_gf_pg": null
-        },
-        {
-          "rank": 10,
           "team": "Newcastle United",
           "played": 17,
           "won": 7,
@@ -32627,19 +32966,35 @@
           "away_gf_pg": null
         },
         {
+          "rank": 10,
+          "team": "Hull City",
+          "played": 18,
+          "won": 6,
+          "draw": 7,
+          "lost": 5,
+          "gf": 23,
+          "ga": 22,
+          "pts": 25,
+          "gf_per_game": 1.278,
+          "ga_per_game": 1.222,
+          "form": "N",
+          "home_gf_pg": 0.0,
+          "away_gf_pg": null
+        },
+        {
           "rank": 11,
           "team": "Tottenham Hotspur",
-          "played": 17,
+          "played": 18,
           "won": 6,
-          "draw": 5,
+          "draw": 6,
           "lost": 6,
-          "gf": 18,
-          "ga": 17,
-          "pts": 23,
-          "gf_per_game": 1.059,
+          "gf": 19,
+          "ga": 18,
+          "pts": 24,
+          "gf_per_game": 1.056,
           "ga_per_game": 1.0,
-          "form": "",
-          "home_gf_pg": null,
+          "form": "U",
+          "home_gf_pg": 1.0,
           "away_gf_pg": null
         },
         {
@@ -32660,6 +33015,22 @@
         },
         {
           "rank": 13,
+          "team": "Everton",
+          "played": 18,
+          "won": 4,
+          "draw": 7,
+          "lost": 7,
+          "gf": 18,
+          "ga": 25,
+          "pts": 19,
+          "gf_per_game": 1.0,
+          "ga_per_game": 1.389,
+          "form": "U",
+          "home_gf_pg": 0.0,
+          "away_gf_pg": null
+        },
+        {
+          "rank": 14,
           "team": "Nottingham Forest",
           "played": 17,
           "won": 4,
@@ -32673,22 +33044,6 @@
           "form": "N",
           "home_gf_pg": null,
           "away_gf_pg": 0.0
-        },
-        {
-          "rank": 14,
-          "team": "Everton",
-          "played": 17,
-          "won": 4,
-          "draw": 6,
-          "lost": 7,
-          "gf": 18,
-          "ga": 25,
-          "pts": 18,
-          "gf_per_game": 1.059,
-          "ga_per_game": 1.471,
-          "form": "",
-          "home_gf_pg": null,
-          "away_gf_pg": null
         },
         {
           "rank": 15,
@@ -32795,6 +33150,12 @@
           "recent5": 3
         },
         {
+          "name": "Anton Stach",
+          "team": "Leeds United",
+          "goals": 2,
+          "recent5": 2
+        },
+        {
           "name": "Ephron Mason-Clark",
           "team": "Coventry City",
           "goals": 1,
@@ -32823,6 +33184,36 @@
           "team": "Arsenal",
           "goals": 1,
           "recent5": 1
+        },
+        {
+          "name": "Dominic Calvert-Lewin",
+          "team": "Leeds United",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "James Justin",
+          "team": "Leeds United",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "Nico Elvedi",
+          "team": "Leeds United",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "Omar Marmoush",
+          "team": "Tottenham Hotspur",
+          "goals": 1,
+          "recent5": 1
+        },
+        {
+          "name": "Charalambos Kostoulas",
+          "team": "Brighton & Hove Albion",
+          "goals": 1,
+          "recent5": 1
         }
       ],
       "matches": [
@@ -32834,101 +33225,192 @@
           "kickoff_utc": "2026-12-29T19:30Z",
           "home": "Hull City",
           "away": "Leeds United",
-          "finished": false,
-          "ft_home": null,
-          "ft_away": null,
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 5,
           "ht_home": null,
           "ht_away": null,
           "red_cards_home": 0,
           "red_cards_away": 0,
-          "goals": [],
+          "goals": [
+            {
+              "scorer": "Dominic Calvert-Lewin",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "5'",
+              "is_penalty": true,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "James Justin",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "37'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Nico Elvedi",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "40'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Anton Stach",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "80'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Anton Stach",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "87'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
           "source": "ESPN",
-          "delta_home_pct": 0.0,
+          "delta_home_pct": -13.6,
           "locked": true,
           "prediction_basis": {
-            "elo_home": 1748.0,
-            "elo_away": 1770.0,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1723.6,
+            "elo_away": 1791.9,
+            "form_home": "N",
+            "form_away": "S",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.3633,
-              "draw": 0.3051,
-              "away": 0.3316,
-              "over25": 0.4307,
-              "btts": 0.5027,
-              "xg_home": 1.234,
-              "xg_away": 1.168,
+              "home": 0.2689,
+              "draw": 0.2894,
+              "away": 0.4417,
+              "over25": 0.4668,
+              "btts": 0.5217,
+              "xg_home": 1.087,
+              "xg_away": 1.455,
               "top_scores": [
                 {
                   "score": "1:1",
-                  "prob": 0.1449
-                },
-                {
-                  "score": "0:0",
-                  "prob": 0.1049
-                },
-                {
-                  "score": "1:0",
-                  "prob": 0.0974
-                }
-              ]
-            },
-            "ht": {
-              "home": 0.2746,
-              "draw": 0.4699,
-              "away": 0.2556,
-              "xg_home": 0.543,
-              "xg_away": 0.514,
-              "over05": 0.6525
-            },
-            "scorers": {
-              "home": [],
-              "away": []
-            }
-          },
-          "prediction_adaptive": {
-            "elo_home": 1748.0,
-            "elo_away": 1770.0,
-            "form_home": "",
-            "form_away": "",
-            "fatigue_home": false,
-            "fatigue_away": false,
-            "ft": {
-              "home": 0.3372,
-              "draw": 0.3077,
-              "away": 0.355,
-              "over25": 0.4217,
-              "btts": 0.4957,
-              "xg_home": 1.165,
-              "xg_away": 1.202,
-              "top_scores": [
-                {
-                  "score": "1:1",
-                  "prob": 0.1457
-                },
-                {
-                  "score": "0:0",
-                  "prob": 0.1082
+                  "prob": 0.1382
                 },
                 {
                   "score": "0:1",
-                  "prob": 0.0982
+                  "prob": 0.1008
+                },
+                {
+                  "score": "0:0",
+                  "prob": 0.0924
                 }
               ]
             },
             "ht": {
-              "home": 0.258,
-              "draw": 0.4734,
-              "away": 0.2686,
-              "xg_home": 0.513,
-              "xg_away": 0.529,
-              "over05": 0.6473
+              "home": 0.2208,
+              "draw": 0.4538,
+              "away": 0.3254,
+              "xg_home": 0.478,
+              "xg_away": 0.64,
+              "over05": 0.6731
             },
             "scorers": {
               "home": [],
-              "away": []
+              "away": [
+                {
+                  "name": "Anton Stach",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2934,
+                  "prob": 0.3474,
+                  "fair_odds": 2.88
+                },
+                {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.1922,
+                  "fair_odds": 5.2
+                },
+                {
+                  "name": "James Justin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.1922,
+                  "fair_odds": 5.2
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1723.6,
+            "elo_away": 1791.9,
+            "form_home": "N",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.2009,
+              "draw": 0.269,
+              "away": 0.5301,
+              "over25": 0.4841,
+              "btts": 0.5086,
+              "xg_home": 0.945,
+              "xg_away": 1.665,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1285
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.1097
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.1019
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.179,
+              "draw": 0.4398,
+              "away": 0.3812,
+              "xg_home": 0.416,
+              "xg_away": 0.733,
+              "over05": 0.683
+            },
+            "scorers": {
+              "home": [],
+              "away": [
+                {
+                  "name": "Anton Stach",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2934,
+                  "prob": 0.3865,
+                  "fair_odds": 2.59
+                },
+                {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2168,
+                  "fair_odds": 4.61
+                },
+                {
+                  "name": "James Justin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2168,
+                  "fair_odds": 4.61
+                }
+              ]
             }
           }
         },
@@ -32940,101 +33422,154 @@
           "kickoff_utc": "2026-12-29T19:30Z",
           "home": "Tottenham Hotspur",
           "away": "Brighton & Hove Albion",
-          "finished": false,
-          "ft_home": null,
-          "ft_away": null,
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
           "ht_home": null,
           "ht_away": null,
           "red_cards_home": 0,
           "red_cards_away": 0,
-          "goals": [],
+          "goals": [
+            {
+              "scorer": "Omar Marmoush",
+              "team": "Tottenham Hotspur",
+              "side": "home",
+              "minute": "4'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Charalambos Kostoulas",
+              "team": "Brighton & Hove Albion",
+              "side": "away",
+              "minute": "33'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
           "source": "ESPN",
-          "delta_home_pct": 0.0,
+          "delta_home_pct": 1.9,
           "locked": true,
           "prediction_basis": {
-            "elo_home": 1718.5,
-            "elo_away": 1863.1,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1715.6,
+            "elo_away": 1852.1,
+            "form_home": "U",
+            "form_away": "U",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.1666,
-              "draw": 0.2586,
-              "away": 0.5748,
-              "over25": 0.4768,
-              "btts": 0.4812,
-              "xg_home": 0.841,
-              "xg_away": 1.741,
+              "home": 0.1744,
+              "draw": 0.2642,
+              "away": 0.5614,
+              "over25": 0.4682,
+              "btts": 0.4806,
+              "xg_home": 0.852,
+              "xg_away": 1.696,
               "top_scores": [
                 {
                   "score": "1:1",
-                  "prob": 0.123
+                  "prob": 0.1255
                 },
                 {
                   "score": "0:1",
-                  "prob": 0.1195
+                  "prob": 0.1203
                 },
                 {
                   "score": "0:2",
-                  "prob": 0.1146
+                  "prob": 0.1126
                 }
               ]
             },
             "ht": {
-              "home": 0.1555,
-              "draw": 0.4363,
-              "away": 0.4082,
-              "xg_home": 0.37,
-              "xg_away": 0.766,
-              "over05": 0.6789
+              "home": 0.1601,
+              "draw": 0.4412,
+              "away": 0.3987,
+              "xg_home": 0.375,
+              "xg_away": 0.746,
+              "over05": 0.674
             },
             "scorers": {
-              "home": [],
-              "away": []
+              "home": [
+                {
+                  "name": "Omar Marmoush",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2471,
+                  "fair_odds": 4.05
+                }
+              ],
+              "away": [
+                {
+                  "name": "Charalambos Kostoulas",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.4319,
+                  "fair_odds": 2.32
+                }
+              ]
             }
           },
           "prediction_adaptive": {
-            "elo_home": 1718.5,
-            "elo_away": 1863.1,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1715.6,
+            "elo_away": 1852.1,
+            "form_home": "U",
+            "form_away": "U",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.1503,
-              "draw": 0.2511,
-              "away": 0.5987,
-              "over25": 0.4777,
-              "btts": 0.4686,
-              "xg_home": 0.795,
-              "xg_away": 1.791,
+              "home": 0.1693,
+              "draw": 0.2685,
+              "away": 0.5622,
+              "over25": 0.447,
+              "btts": 0.4615,
+              "xg_home": 0.81,
+              "xg_away": 1.655,
               "top_scores": [
                 {
                   "score": "0:1",
-                  "prob": 0.1232
-                },
-                {
-                  "score": "0:2",
-                  "prob": 0.1209
+                  "prob": 0.1282
                 },
                 {
                   "score": "1:1",
-                  "prob": 0.1191
+                  "prob": 0.1265
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.1165
                 }
               ]
             },
             "ht": {
-              "home": 0.1443,
-              "draw": 0.4323,
-              "away": 0.4235,
-              "xg_home": 0.35,
-              "xg_away": 0.788,
-              "over05": 0.6795
+              "home": 0.155,
+              "draw": 0.4484,
+              "away": 0.3966,
+              "xg_home": 0.356,
+              "xg_away": 0.728,
+              "over05": 0.6618
             },
             "scorers": {
-              "home": [],
-              "away": []
+              "home": [
+                {
+                  "name": "Omar Marmoush",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2365,
+                  "fair_odds": 4.23
+                }
+              ],
+              "away": [
+                {
+                  "name": "Charalambos Kostoulas",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.4241,
+                  "fair_odds": 2.36
+                }
+              ]
             }
           }
         },
@@ -33046,54 +33581,54 @@
           "kickoff_utc": "2026-12-29T20:15Z",
           "home": "Everton",
           "away": "Manchester City",
-          "finished": false,
-          "ft_home": null,
-          "ft_away": null,
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 0,
           "ht_home": null,
           "ht_away": null,
           "red_cards_home": 0,
           "red_cards_away": 0,
           "goals": [],
           "source": "ESPN",
-          "delta_home_pct": 0.0,
+          "delta_home_pct": 2.3,
           "locked": true,
           "prediction_basis": {
-            "elo_home": 1656.1,
-            "elo_away": 1839.5,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1656.6,
+            "elo_away": 1829.8,
+            "form_home": "U",
+            "form_away": "U",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.1694,
-              "draw": 0.2222,
-              "away": 0.6084,
-              "over25": 0.6182,
-              "btts": 0.5863,
-              "xg_home": 1.06,
-              "xg_away": 2.134,
+              "home": 0.1764,
+              "draw": 0.2345,
+              "away": 0.5891,
+              "over25": 0.5808,
+              "btts": 0.564,
+              "xg_home": 1.021,
+              "xg_away": 1.999,
               "top_scores": [
                 {
                   "score": "1:1",
-                  "prob": 0.1031
+                  "prob": 0.1107
                 },
                 {
                   "score": "1:2",
-                  "prob": 0.0991
+                  "prob": 0.0997
                 },
                 {
                   "score": "0:2",
-                  "prob": 0.0935
+                  "prob": 0.0976
                 }
               ]
             },
             "ht": {
-              "home": 0.1677,
-              "draw": 0.3863,
-              "away": 0.4461,
-              "xg_home": 0.466,
-              "xg_away": 0.939,
-              "over05": 0.7546
+              "home": 0.1699,
+              "draw": 0.4007,
+              "away": 0.4294,
+              "xg_home": 0.449,
+              "xg_away": 0.879,
+              "over05": 0.735
             },
             "scorers": {
               "home": [],
@@ -33101,42 +33636,42 @@
             }
           },
           "prediction_adaptive": {
-            "elo_home": 1656.1,
-            "elo_away": 1839.5,
-            "form_home": "",
-            "form_away": "",
+            "elo_home": 1656.6,
+            "elo_away": 1829.8,
+            "form_home": "U",
+            "form_away": "U",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.1513,
-              "draw": 0.2143,
-              "away": 0.6344,
-              "over25": 0.6187,
-              "btts": 0.572,
-              "xg_home": 1.002,
-              "xg_away": 2.196,
+              "home": 0.1746,
+              "draw": 0.251,
+              "away": 0.5743,
+              "over25": 0.5157,
+              "btts": 0.5153,
+              "xg_home": 0.918,
+              "xg_away": 1.821,
               "top_scores": [
                 {
                   "score": "1:1",
-                  "prob": 0.1
-                },
-                {
-                  "score": "1:2",
-                  "prob": 0.0989
+                  "prob": 0.12
                 },
                 {
                   "score": "0:2",
-                  "prob": 0.0987
+                  "prob": 0.1072
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.1059
                 }
               ]
             },
             "ht": {
-              "home": 0.155,
-              "draw": 0.3816,
-              "away": 0.4634,
-              "xg_home": 0.441,
-              "xg_away": 0.966,
-              "over05": 0.7551
+              "home": 0.1639,
+              "draw": 0.4235,
+              "away": 0.4126,
+              "xg_home": 0.404,
+              "xg_away": 0.801,
+              "over05": 0.7003
             },
             "scorers": {
               "home": [],

@@ -1,10 +1,10 @@
 # PitchEdge Analytics v3.3 – Automatisches Lern- & Audit-Protokoll
 
-- **Letzter Lauf (UTC):** `2026-12-29T07:09:40Z`
-- **Ausgewertete Lock-In-Spiele:** `3` (neu: `0`)
-- **Brier Score Basis vs. Adaptiv:** `0.28125` vs. `0.28873`
+- **Letzter Lauf (UTC):** `2026-12-29T23:14:31Z`
+- **Ausgewertete Lock-In-Spiele:** `6` (neu: `3`)
+- **Brier Score Basis vs. Adaptiv:** `0.28415` vs. `0.28931`
 - **Torschützen-Audit:** `0/0` Treffer · Brier `None` · Faktor `1.0`
-- **Status:** 0 neue Spiele ausgewertet (gesamt: 3).
+- **Status:** 3 neue Spiele ausgewertet (gesamt: 6). 3x mit Torschuss-Daten angereichert.
 
 ## Aktuelle gelernte Liga-Parameter
 | Liga | Heimvorteil | Dixon-Coles ρ | 1.-HZ-Anteil |
@@ -20,6 +20,9 @@
 ## Letzte ausgewertete Spiele
 | Liga | Partie | Endstand | SoT | Rot | Brier Basis | Brier Adaptiv |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| PL | Everton – Manchester City | 0:0 | 3:1 | — | 0.3346 | 0.3476 |
+| PL | Tottenham Hotspur – Brighton & Hove Albion | 1:1 | 3:5 | — | 0.3026 | 0.3140 |
+| PL | Hull City – Leeds United | 0:5 | 2:6 | — | 0.2239 | 0.2081 |
 | PL | Crystal Palace – Arsenal | 1:1 | 1:7 | — | 0.4826 | 0.4975 |
 | PL | Manchester United – Nottingham Forest | 2:0 | 3:4 | — | 0.2589 | 0.2792 |
 | PL | Coventry City – Chelsea | 1:3 | 4:4 | — | 0.1022 | 0.0895 |
