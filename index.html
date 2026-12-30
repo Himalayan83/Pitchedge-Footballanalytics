@@ -151,6 +151,15 @@
     }
     .score-main { font-size: 16px; font-weight: 800; letter-spacing: 0.03em; }
     .score-sub { font-size: 10px; color: var(--muted); }
+    .score-tip {
+      margin-top: 3px;
+      padding-top: 3px;
+      border-top: 1px solid rgba(148, 163, 184, 0.22);
+      font-size: 10px;
+      font-weight: 700;
+      color: #cbd5e1;
+      letter-spacing: 0.01em;
+    }
 
     /* Form pills (S/U/N) */
     .form-pills { display: inline-flex; gap: 3px; margin-top: 2px; }
@@ -830,6 +839,7 @@ function renderMatches() {
           <div class="score-center ${hasFinal ? "is-final" : ""}">
             <div class="score-main">${hasFinal ? `${m.ft_home}:${m.ft_away}` : topScore}</div>
             <div class="score-sub">${hasFinal ? (m.ht_home !== null ? `HZ ${m.ht_home}:${m.ht_away}` : "Endstand") : "Top-Tipp"}</div>
+            ${hasFinal && topScore !== "—" ? `<div class="score-tip">Tipp: ${topScore}</div>` : ""}
           </div>
           <div class="team-box away">
             <div class="team-name">${m.away}</div>
