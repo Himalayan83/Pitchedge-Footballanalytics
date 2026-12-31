@@ -1,6 +1,6 @@
 {
   "schema_version": "3.3",
-  "generated_at": "2026-12-31T06:57:57Z",
+  "generated_at": "2026-12-31T23:15:16Z",
   "season": "2026/27",
   "learning_summary": {
     "total_audited": 6,
@@ -28779,7 +28779,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1641.8,
                 "elo_away": 1835.7,
@@ -28885,7 +28885,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1578.5,
                 "elo_away": 1610.2,
@@ -28991,7 +28991,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1670.3,
                 "elo_away": 1614.9,
@@ -29097,7 +29097,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1674.0,
                 "elo_away": 2024.4,
@@ -29535,7 +29535,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1641.8,
             "elo_away": 1835.7,
@@ -29641,7 +29641,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1578.5,
             "elo_away": 1610.2,
@@ -29747,7 +29747,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1670.3,
             "elo_away": 1614.9,
@@ -29853,7 +29853,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1674.0,
             "elo_away": 2024.4,
@@ -29974,7 +29974,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1610.1,
                 "elo_away": 1607.5,
@@ -30080,7 +30080,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1559.5,
                 "elo_away": 1931.2,
@@ -30186,7 +30186,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1649.2,
                 "elo_away": 1540.0,
@@ -30292,7 +30292,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1847.0,
                 "elo_away": 1742.7,
@@ -30398,7 +30398,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1644.0,
                 "elo_away": 1844.1,
@@ -30836,7 +30836,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1610.1,
             "elo_away": 1607.5,
@@ -30942,7 +30942,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1559.5,
             "elo_away": 1931.2,
@@ -31048,7 +31048,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1649.2,
             "elo_away": 1540.0,
@@ -31154,7 +31154,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1847.0,
             "elo_away": 1742.7,
@@ -31260,7 +31260,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1644.0,
             "elo_away": 1844.1,
@@ -31381,7 +31381,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1680.4,
                 "elo_away": 1757.5,
@@ -31487,7 +31487,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1692.1,
                 "elo_away": 1661.0,
@@ -31593,7 +31593,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1681.8,
                 "elo_away": 1540.5,
@@ -31699,7 +31699,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1631.3,
                 "elo_away": 1507.8,
@@ -31805,7 +31805,7 @@
               "goals": [],
               "source": "ESPN",
               "delta_home_pct": 0.0,
-              "locked": false,
+              "locked": true,
               "prediction_basis": {
                 "elo_home": 1556.9,
                 "elo_away": 1689.1,
@@ -32211,7 +32211,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1680.4,
             "elo_away": 1757.5,
@@ -32317,7 +32317,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1692.1,
             "elo_away": 1661.0,
@@ -32423,7 +32423,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1681.8,
             "elo_away": 1540.5,
@@ -32529,7 +32529,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1631.3,
             "elo_away": 1507.8,
@@ -32635,7 +32635,7 @@
           "goals": [],
           "source": "ESPN",
           "delta_home_pct": 0.0,
-          "locked": false,
+          "locked": true,
           "prediction_basis": {
             "elo_home": 1556.9,
             "elo_away": 1689.1,
