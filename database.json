@@ -1,17 +1,17 @@
 {
   "schema_version": "3.3",
-  "generated_at": "2027-01-01T19:05:51Z",
+  "generated_at": "2027-01-01T23:14:19Z",
   "season": "2026/27",
   "learning_summary": {
-    "total_audited": 6,
-    "newly_audited": 0,
-    "basis_brier": 0.28415,
-    "adaptive_brier": 0.28931,
-    "scorer_audited": 0,
-    "scorer_hits": 0,
-    "scorer_brier": null,
+    "total_audited": 7,
+    "newly_audited": 1,
+    "basis_brier": 0.25112,
+    "adaptive_brier": 0.25698,
+    "scorer_audited": 2,
+    "scorer_hits": 1,
+    "scorer_brier": 0.37757,
     "scorer_calib": 1.0,
-    "note": "0 neue Spiele ausgewertet (gesamt: 6)."
+    "note": "1 neue Spiele ausgewertet (gesamt: 7). 1x mit Torschuss-Daten angereichert."
   },
   "audit_log": [
     {
@@ -33,6 +33,16 @@
       "red_cards_dampened": 0,
       "sot_enriched": 3,
       "note": "3 neue Spiele ausgewertet (gesamt: 6). 3x mit Torschuss-Daten angereichert."
+    },
+    {
+      "timestamp": "2027-01-01T23:14:19Z",
+      "new_games": 1,
+      "total_games": 7,
+      "basis_brier": 0.25112,
+      "adaptive_brier": 0.25698,
+      "red_cards_dampened": 0,
+      "sot_enriched": 1,
+      "note": "1 neue Spiele ausgewertet (gesamt: 7). 1x mit Torschuss-Daten angereichert."
     }
   ],
   "audited_matches": [
@@ -437,9 +447,97 @@
       "adaptive_brier": 0.34756,
       "basis_logloss": 1.50418,
       "adaptive_logloss": 1.54038
+    },
+    {
+      "match_id": "espn_eng.1_401879182",
+      "league_id": "pl",
+      "home": "Leeds United",
+      "away": "Everton",
+      "audited_at": "2027-01-01T23:14:19Z",
+      "ft_home": 3,
+      "ft_away": 1,
+      "ht_home": 3,
+      "ht_away": 0,
+      "sot_home": 6,
+      "sot_away": 2,
+      "shots_home": 14,
+      "shots_away": 9,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.6802,
+        "draw": 0.212,
+        "away": 0.1078,
+        "over25": 0.532,
+        "btts": 0.4607,
+        "xg_home": 2.086,
+        "xg_away": 0.723,
+        "top_scores": [
+          {
+            "score": "2:0",
+            "prob": 0.1313
+          },
+          {
+            "score": "1:0",
+            "prob": 0.1159
+          },
+          {
+            "score": "1:1",
+            "prob": 0.101
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.6513,
+        "draw": 0.2318,
+        "away": 0.1169,
+        "over25": 0.481,
+        "btts": 0.4362,
+        "xg_home": 1.907,
+        "xg_away": 0.693,
+        "top_scores": [
+          {
+            "score": "2:0",
+            "prob": 0.1352
+          },
+          {
+            "score": "1:0",
+            "prob": 0.131
+          },
+          {
+            "score": "1:1",
+            "prob": 0.109
+          }
+        ]
+      },
+      "basis_brier": 0.05295,
+      "adaptive_brier": 0.063,
+      "basis_logloss": 0.38537,
+      "adaptive_logloss": 0.42878
     }
   ],
-  "audited_scorers": [],
+  "audited_scorers": [
+    {
+      "match_id": "espn_eng.1_401879182",
+      "league_id": "pl",
+      "player": "Anton Stach",
+      "team": "Leeds United",
+      "prob": 0.4285,
+      "scored": 0,
+      "brier": 0.18361,
+      "audited_at": "2027-01-01T23:14:19Z"
+    },
+    {
+      "match_id": "espn_eng.1_401879182",
+      "league_id": "pl",
+      "player": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "prob": 0.244,
+      "scored": 1,
+      "brier": 0.57154,
+      "audited_at": "2027-01-01T23:14:19Z"
+    }
+  ],
   "leagues": {
     "ucl": {
       "id": "ucl",
@@ -27942,14 +28040,14 @@
       "id": "pl",
       "name": "Premier League",
       "source": "ESPN",
-      "current_round_label": "Kommende Runde (01.01.)",
+      "current_round_label": "Letzte Runde (01.01.)",
       "default_round_id": "espn_r_1",
       "rounds": [
         {
           "id": "espn_r_1",
           "round_no": 1,
-          "label": "Kommende Runde (01.01.)",
-          "status": "upcoming",
+          "label": "Letzte Runde (01.01.)",
+          "status": "finished",
           "matches": [
             {
               "id": "espn_eng.1_401879182",
@@ -27959,151 +28057,202 @@
               "kickoff_utc": "2027-01-01T20:00Z",
               "home": "Leeds United",
               "away": "Everton",
-              "finished": false,
-              "ft_home": null,
-              "ft_away": null,
+              "finished": true,
+              "ft_home": 3,
+              "ft_away": 1,
               "ht_home": null,
               "ht_away": null,
               "red_cards_home": 0,
               "red_cards_away": 0,
-              "goals": [],
+              "goals": [
+                {
+                  "scorer": "Noah Okafor",
+                  "team": "Leeds United",
+                  "side": "home",
+                  "minute": "9'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Sean Longstaff",
+                  "team": "Leeds United",
+                  "side": "home",
+                  "minute": "24'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Dominic Calvert-Lewin",
+                  "team": "Leeds United",
+                  "side": "home",
+                  "minute": "45'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Charly Alcaraz",
+                  "team": "Everton",
+                  "side": "away",
+                  "minute": "80'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
               "source": "ESPN",
-              "delta_home_pct": 0.0,
+              "delta_home_pct": 6.7,
               "locked": true,
               "prediction_basis": {
-                "elo_home": 1791.9,
-                "elo_away": 1656.6,
-                "form_home": "S",
-                "form_away": "U",
+                "elo_home": 1804.9,
+                "elo_away": 1645.0,
+                "form_home": "SS",
+                "form_away": "UN",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.6802,
-                  "draw": 0.212,
-                  "away": 0.1078,
-                  "over25": 0.532,
-                  "btts": 0.4607,
-                  "xg_home": 2.086,
-                  "xg_away": 0.723,
+                  "home": 0.7221,
+                  "draw": 0.1889,
+                  "away": 0.089,
+                  "over25": 0.5694,
+                  "btts": 0.4586,
+                  "xg_home": 2.276,
+                  "xg_away": 0.696,
                   "top_scores": [
                     {
                       "score": "2:0",
-                      "prob": 0.1313
+                      "prob": 0.133
                     },
                     {
                       "score": "1:0",
-                      "prob": 0.1159
+                      "prob": 0.1079
                     },
                     {
-                      "score": "1:1",
-                      "prob": 0.101
+                      "score": "3:0",
+                      "prob": 0.1009
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.4844,
-                  "draw": 0.3987,
-                  "away": 0.1169,
-                  "xg_home": 0.918,
-                  "xg_away": 0.318,
-                  "over05": 0.7095
+                  "home": 0.5189,
+                  "draw": 0.3768,
+                  "away": 0.1043,
+                  "xg_home": 1.002,
+                  "xg_away": 0.306,
+                  "over05": 0.7296
                 },
                 "scorers": {
                   "home": [
                     {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.371,
+                      "fair_odds": 2.7
+                    },
+                    {
                       "name": "Anton Stach",
                       "season_goals": 2,
                       "recent5_goals": 2,
-                      "share": 0.2934,
-                      "prob": 0.4578,
-                      "fair_odds": 2.18
-                    },
-                    {
-                      "name": "Dominic Calvert-Lewin",
-                      "season_goals": 1,
-                      "recent5_goals": 1,
-                      "share": 0.1467,
-                      "prob": 0.2636,
-                      "fair_odds": 3.79
+                      "share": 0.2037,
+                      "prob": 0.371,
+                      "fair_odds": 2.7
                     },
                     {
                       "name": "James Justin",
                       "season_goals": 1,
                       "recent5_goals": 1,
-                      "share": 0.1467,
-                      "prob": 0.2636,
-                      "fair_odds": 3.79
+                      "share": 0.1018,
+                      "prob": 0.2068,
+                      "fair_odds": 4.83
                     }
                   ],
-                  "away": []
+                  "away": [
+                    {
+                      "name": "Charly Alcaraz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2069,
+                      "fair_odds": 4.83
+                    }
+                  ]
                 }
               },
               "prediction_adaptive": {
-                "elo_home": 1791.9,
-                "elo_away": 1656.6,
-                "form_home": "S",
-                "form_away": "U",
+                "elo_home": 1804.9,
+                "elo_away": 1645.0,
+                "form_home": "SS",
+                "form_away": "UN",
                 "fatigue_home": false,
                 "fatigue_away": false,
                 "ft": {
-                  "home": 0.6513,
-                  "draw": 0.2318,
-                  "away": 0.1169,
-                  "over25": 0.481,
-                  "btts": 0.4362,
-                  "xg_home": 1.907,
-                  "xg_away": 0.693,
+                  "home": 0.7187,
+                  "draw": 0.193,
+                  "away": 0.0882,
+                  "over25": 0.5506,
+                  "btts": 0.4437,
+                  "xg_home": 2.22,
+                  "xg_away": 0.669,
                   "top_scores": [
                     {
                       "score": "2:0",
-                      "prob": 0.1352
+                      "prob": 0.1374
                     },
                     {
                       "score": "1:0",
-                      "prob": 0.131
+                      "prob": 0.1147
                     },
                     {
-                      "score": "1:1",
-                      "prob": 0.109
+                      "score": "3:0",
+                      "prob": 0.1017
                     }
                   ]
                 },
                 "ht": {
-                  "home": 0.4582,
-                  "draw": 0.4214,
-                  "away": 0.1204,
-                  "xg_home": 0.839,
-                  "xg_away": 0.305,
-                  "over05": 0.6815
+                  "home": 0.514,
+                  "draw": 0.3835,
+                  "away": 0.1025,
+                  "xg_home": 0.977,
+                  "xg_away": 0.294,
+                  "over05": 0.7194
                 },
                 "scorers": {
                   "home": [
                     {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.3638,
+                      "fair_odds": 2.75
+                    },
+                    {
                       "name": "Anton Stach",
                       "season_goals": 2,
                       "recent5_goals": 2,
-                      "share": 0.2934,
-                      "prob": 0.4285,
-                      "fair_odds": 2.33
-                    },
-                    {
-                      "name": "Dominic Calvert-Lewin",
-                      "season_goals": 1,
-                      "recent5_goals": 1,
-                      "share": 0.1467,
-                      "prob": 0.244,
-                      "fair_odds": 4.1
+                      "share": 0.2037,
+                      "prob": 0.3638,
+                      "fair_odds": 2.75
                     },
                     {
                       "name": "James Justin",
                       "season_goals": 1,
                       "recent5_goals": 1,
-                      "share": 0.1467,
-                      "prob": 0.244,
-                      "fair_odds": 4.1
+                      "share": 0.1018,
+                      "prob": 0.2023,
+                      "fair_odds": 4.94
                     }
                   ],
-                  "away": []
+                  "away": [
+                    {
+                      "name": "Charly Alcaraz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.1998,
+                      "fair_odds": 5.0
+                    }
+                  ]
                 }
               }
             }
@@ -28166,6 +28315,22 @@
         },
         {
           "rank": 4,
+          "team": "Leeds United",
+          "played": 19,
+          "won": 9,
+          "draw": 6,
+          "lost": 4,
+          "gf": 30,
+          "ga": 15,
+          "pts": 33,
+          "gf_per_game": 1.579,
+          "ga_per_game": 0.789,
+          "form": "SS",
+          "home_gf_pg": 3.0,
+          "away_gf_pg": 5.0
+        },
+        {
+          "rank": 5,
           "team": "Liverpool",
           "played": 18,
           "won": 9,
@@ -28176,22 +28341,6 @@
           "pts": 33,
           "gf_per_game": 1.611,
           "ga_per_game": 1.056,
-          "form": "S",
-          "home_gf_pg": null,
-          "away_gf_pg": 5.0
-        },
-        {
-          "rank": 5,
-          "team": "Leeds United",
-          "played": 18,
-          "won": 8,
-          "draw": 6,
-          "lost": 4,
-          "gf": 27,
-          "ga": 14,
-          "pts": 30,
-          "gf_per_game": 1.5,
-          "ga_per_game": 0.778,
           "form": "S",
           "home_gf_pg": null,
           "away_gf_pg": 5.0
@@ -28327,18 +28476,18 @@
         {
           "rank": 14,
           "team": "Everton",
-          "played": 18,
+          "played": 19,
           "won": 4,
           "draw": 7,
-          "lost": 7,
-          "gf": 18,
-          "ga": 25,
+          "lost": 8,
+          "gf": 19,
+          "ga": 28,
           "pts": 19,
           "gf_per_game": 1.0,
-          "ga_per_game": 1.389,
-          "form": "U",
+          "ga_per_game": 1.474,
+          "form": "UN",
           "home_gf_pg": 0.0,
-          "away_gf_pg": null
+          "away_gf_pg": 1.0
         },
         {
           "rank": 15,
@@ -28451,6 +28600,12 @@
           "recent5": 2
         },
         {
+          "name": "Dominic Calvert-Lewin",
+          "team": "Leeds United",
+          "goals": 2,
+          "recent5": 2
+        },
+        {
           "name": "Anton Stach",
           "team": "Leeds United",
           "goals": 2,
@@ -28489,12 +28644,6 @@
         {
           "name": "Kai Havertz",
           "team": "Arsenal",
-          "goals": 1,
-          "recent5": 1
-        },
-        {
-          "name": "Dominic Calvert-Lewin",
-          "team": "Leeds United",
           "goals": 1,
           "recent5": 1
         },
@@ -28598,151 +28747,202 @@
           "kickoff_utc": "2027-01-01T20:00Z",
           "home": "Leeds United",
           "away": "Everton",
-          "finished": false,
-          "ft_home": null,
-          "ft_away": null,
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 1,
           "ht_home": null,
           "ht_away": null,
           "red_cards_home": 0,
           "red_cards_away": 0,
-          "goals": [],
+          "goals": [
+            {
+              "scorer": "Noah Okafor",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "9'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Sean Longstaff",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "24'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Dominic Calvert-Lewin",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "45'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Charly Alcaraz",
+              "team": "Everton",
+              "side": "away",
+              "minute": "80'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
           "source": "ESPN",
-          "delta_home_pct": 0.0,
+          "delta_home_pct": 6.7,
           "locked": true,
           "prediction_basis": {
-            "elo_home": 1791.9,
-            "elo_away": 1656.6,
-            "form_home": "S",
-            "form_away": "U",
+            "elo_home": 1804.9,
+            "elo_away": 1645.0,
+            "form_home": "SS",
+            "form_away": "UN",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.6802,
-              "draw": 0.212,
-              "away": 0.1078,
-              "over25": 0.532,
-              "btts": 0.4607,
-              "xg_home": 2.086,
-              "xg_away": 0.723,
+              "home": 0.7221,
+              "draw": 0.1889,
+              "away": 0.089,
+              "over25": 0.5694,
+              "btts": 0.4586,
+              "xg_home": 2.276,
+              "xg_away": 0.696,
               "top_scores": [
                 {
                   "score": "2:0",
-                  "prob": 0.1313
+                  "prob": 0.133
                 },
                 {
                   "score": "1:0",
-                  "prob": 0.1159
+                  "prob": 0.1079
                 },
                 {
-                  "score": "1:1",
-                  "prob": 0.101
+                  "score": "3:0",
+                  "prob": 0.1009
                 }
               ]
             },
             "ht": {
-              "home": 0.4844,
-              "draw": 0.3987,
-              "away": 0.1169,
-              "xg_home": 0.918,
-              "xg_away": 0.318,
-              "over05": 0.7095
+              "home": 0.5189,
+              "draw": 0.3768,
+              "away": 0.1043,
+              "xg_home": 1.002,
+              "xg_away": 0.306,
+              "over05": 0.7296
             },
             "scorers": {
               "home": [
                 {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.371,
+                  "fair_odds": 2.7
+                },
+                {
                   "name": "Anton Stach",
                   "season_goals": 2,
                   "recent5_goals": 2,
-                  "share": 0.2934,
-                  "prob": 0.4578,
-                  "fair_odds": 2.18
-                },
-                {
-                  "name": "Dominic Calvert-Lewin",
-                  "season_goals": 1,
-                  "recent5_goals": 1,
-                  "share": 0.1467,
-                  "prob": 0.2636,
-                  "fair_odds": 3.79
+                  "share": 0.2037,
+                  "prob": 0.371,
+                  "fair_odds": 2.7
                 },
                 {
                   "name": "James Justin",
                   "season_goals": 1,
                   "recent5_goals": 1,
-                  "share": 0.1467,
-                  "prob": 0.2636,
-                  "fair_odds": 3.79
+                  "share": 0.1018,
+                  "prob": 0.2068,
+                  "fair_odds": 4.83
                 }
               ],
-              "away": []
+              "away": [
+                {
+                  "name": "Charly Alcaraz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2069,
+                  "fair_odds": 4.83
+                }
+              ]
             }
           },
           "prediction_adaptive": {
-            "elo_home": 1791.9,
-            "elo_away": 1656.6,
-            "form_home": "S",
-            "form_away": "U",
+            "elo_home": 1804.9,
+            "elo_away": 1645.0,
+            "form_home": "SS",
+            "form_away": "UN",
             "fatigue_home": false,
             "fatigue_away": false,
             "ft": {
-              "home": 0.6513,
-              "draw": 0.2318,
-              "away": 0.1169,
-              "over25": 0.481,
-              "btts": 0.4362,
-              "xg_home": 1.907,
-              "xg_away": 0.693,
+              "home": 0.7187,
+              "draw": 0.193,
+              "away": 0.0882,
+              "over25": 0.5506,
+              "btts": 0.4437,
+              "xg_home": 2.22,
+              "xg_away": 0.669,
               "top_scores": [
                 {
                   "score": "2:0",
-                  "prob": 0.1352
+                  "prob": 0.1374
                 },
                 {
                   "score": "1:0",
-                  "prob": 0.131
+                  "prob": 0.1147
                 },
                 {
-                  "score": "1:1",
-                  "prob": 0.109
+                  "score": "3:0",
+                  "prob": 0.1017
                 }
               ]
             },
             "ht": {
-              "home": 0.4582,
-              "draw": 0.4214,
-              "away": 0.1204,
-              "xg_home": 0.839,
-              "xg_away": 0.305,
-              "over05": 0.6815
+              "home": 0.514,
+              "draw": 0.3835,
+              "away": 0.1025,
+              "xg_home": 0.977,
+              "xg_away": 0.294,
+              "over05": 0.7194
             },
             "scorers": {
               "home": [
                 {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.3638,
+                  "fair_odds": 2.75
+                },
+                {
                   "name": "Anton Stach",
                   "season_goals": 2,
                   "recent5_goals": 2,
-                  "share": 0.2934,
-                  "prob": 0.4285,
-                  "fair_odds": 2.33
-                },
-                {
-                  "name": "Dominic Calvert-Lewin",
-                  "season_goals": 1,
-                  "recent5_goals": 1,
-                  "share": 0.1467,
-                  "prob": 0.244,
-                  "fair_odds": 4.1
+                  "share": 0.2037,
+                  "prob": 0.3638,
+                  "fair_odds": 2.75
                 },
                 {
                   "name": "James Justin",
                   "season_goals": 1,
                   "recent5_goals": 1,
-                  "share": 0.1467,
-                  "prob": 0.244,
-                  "fair_odds": 4.1
+                  "share": 0.1018,
+                  "prob": 0.2023,
+                  "fair_odds": 4.94
                 }
               ],
-              "away": []
+              "away": [
+                {
+                  "name": "Charly Alcaraz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.1998,
+                  "fair_odds": 5.0
+                }
+              ]
             }
           }
         }

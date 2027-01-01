@@ -67,8 +67,8 @@
       "def": 0.0295
     },
     "leeds united": {
-      "att": 0.0295,
-      "def": -0.0175
+      "att": 0.0422,
+      "def": -0.0107
     },
     "tottenham hotspur": {
       "att": 0.0066,
@@ -79,8 +79,8 @@
       "def": 0.0066
     },
     "everton": {
-      "att": -0.0085,
-      "def": -0.0382
+      "att": -0.0024,
+      "def": -0.0201
     },
     "manchester city": {
       "att": -0.0382,
@@ -787,7 +787,7 @@
           "away": []
         }
       },
-      "audited": false
+      "audited": true
     },
     "espn_esp.1_401882750": {
       "league_id": "laliga",
@@ -2494,6 +2494,73 @@
       "adaptive_brier": 0.34756,
       "basis_logloss": 1.50418,
       "adaptive_logloss": 1.54038
+    },
+    {
+      "match_id": "espn_eng.1_401879182",
+      "league_id": "pl",
+      "home": "Leeds United",
+      "away": "Everton",
+      "audited_at": "2027-01-01T23:14:19Z",
+      "ft_home": 3,
+      "ft_away": 1,
+      "ht_home": 3,
+      "ht_away": 0,
+      "sot_home": 6,
+      "sot_away": 2,
+      "shots_home": 14,
+      "shots_away": 9,
+      "red_cards_home": 0,
+      "red_cards_away": 0,
+      "pred_basis": {
+        "home": 0.6802,
+        "draw": 0.212,
+        "away": 0.1078,
+        "over25": 0.532,
+        "btts": 0.4607,
+        "xg_home": 2.086,
+        "xg_away": 0.723,
+        "top_scores": [
+          {
+            "score": "2:0",
+            "prob": 0.1313
+          },
+          {
+            "score": "1:0",
+            "prob": 0.1159
+          },
+          {
+            "score": "1:1",
+            "prob": 0.101
+          }
+        ]
+      },
+      "pred_adaptive": {
+        "home": 0.6513,
+        "draw": 0.2318,
+        "away": 0.1169,
+        "over25": 0.481,
+        "btts": 0.4362,
+        "xg_home": 1.907,
+        "xg_away": 0.693,
+        "top_scores": [
+          {
+            "score": "2:0",
+            "prob": 0.1352
+          },
+          {
+            "score": "1:0",
+            "prob": 0.131
+          },
+          {
+            "score": "1:1",
+            "prob": 0.109
+          }
+        ]
+      },
+      "basis_brier": 0.05295,
+      "adaptive_brier": 0.063,
+      "basis_logloss": 0.38537,
+      "adaptive_logloss": 0.42878
     }
   ],
   "previous_day_probs": {
@@ -4934,10 +5001,41 @@
       "red_cards_dampened": 0,
       "sot_enriched": 3,
       "note": "3 neue Spiele ausgewertet (gesamt: 6). 3x mit Torschuss-Daten angereichert."
+    },
+    {
+      "timestamp": "2027-01-01T23:14:19Z",
+      "new_games": 1,
+      "total_games": 7,
+      "basis_brier": 0.25112,
+      "adaptive_brier": 0.25698,
+      "red_cards_dampened": 0,
+      "sot_enriched": 1,
+      "note": "1 neue Spiele ausgewertet (gesamt: 7). 1x mit Torschuss-Daten angereichert."
     }
   ],
   "scorer_calib": 1.0,
-  "audited_scorers": [],
+  "audited_scorers": [
+    {
+      "match_id": "espn_eng.1_401879182",
+      "league_id": "pl",
+      "player": "Anton Stach",
+      "team": "Leeds United",
+      "prob": 0.4285,
+      "scored": 0,
+      "brier": 0.18361,
+      "audited_at": "2027-01-01T23:14:19Z"
+    },
+    {
+      "match_id": "espn_eng.1_401879182",
+      "league_id": "pl",
+      "player": "Dominic Calvert-Lewin",
+      "team": "Leeds United",
+      "prob": 0.244,
+      "scored": 1,
+      "brier": 0.57154,
+      "audited_at": "2027-01-01T23:14:19Z"
+    }
+  ],
   "espn_summary_cache": {
     "eng.1:401878736": {
       "shots_home": 11,
@@ -4997,6 +5095,16 @@
       "red_home": 0,
       "red_away": 0,
       "ht_home": 0,
+      "ht_away": 0
+    },
+    "eng.1:401879182": {
+      "shots_home": 14,
+      "shots_away": 9,
+      "sot_home": 6,
+      "sot_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "ht_home": 3,
       "ht_away": 0
     }
   },
@@ -5572,6 +5680,57 @@
               "team": "Chelsea",
               "side": "away",
               "minute": "83'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN"
+        },
+        "espn_eng.1_401879182": {
+          "id": "espn_eng.1_401879182",
+          "espn_event_id": "401879182",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2027-01-01T20:00Z",
+          "home": "Leeds United",
+          "away": "Everton",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 1,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Noah Okafor",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "9'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Sean Longstaff",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "24'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Dominic Calvert-Lewin",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "45'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Charly Alcaraz",
+              "team": "Everton",
+              "side": "away",
+              "minute": "80'",
               "is_penalty": false,
               "is_own_goal": false
             }

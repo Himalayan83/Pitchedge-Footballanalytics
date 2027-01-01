@@ -1,10 +1,10 @@
 # PitchEdge Analytics v3.3 – Automatisches Lern- & Audit-Protokoll
 
-- **Letzter Lauf (UTC):** `2027-01-01T19:05:51Z`
-- **Ausgewertete Lock-In-Spiele:** `6` (neu: `0`)
-- **Brier Score Basis vs. Adaptiv:** `0.28415` vs. `0.28931`
-- **Torschützen-Audit:** `0/0` Treffer · Brier `None` · Faktor `1.0`
-- **Status:** 0 neue Spiele ausgewertet (gesamt: 6).
+- **Letzter Lauf (UTC):** `2027-01-01T23:14:19Z`
+- **Ausgewertete Lock-In-Spiele:** `7` (neu: `1`)
+- **Brier Score Basis vs. Adaptiv:** `0.25112` vs. `0.25698`
+- **Torschützen-Audit:** `1/2` Treffer · Brier `0.37757` · Faktor `1.0`
+- **Status:** 1 neue Spiele ausgewertet (gesamt: 7). 1x mit Torschuss-Daten angereichert.
 
 ## Aktuelle gelernte Liga-Parameter
 | Liga | Heimvorteil | Dixon-Coles ρ | 1.-HZ-Anteil |
@@ -20,6 +20,7 @@
 ## Letzte ausgewertete Spiele
 | Liga | Partie | Endstand | SoT | Rot | Brier Basis | Brier Adaptiv |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| PL | Leeds United – Everton | 3:1 | 6:2 | — | 0.0529 | 0.0630 |
 | PL | Everton – Manchester City | 0:0 | 3:1 | — | 0.3346 | 0.3476 |
 | PL | Tottenham Hotspur – Brighton & Hove Albion | 1:1 | 3:5 | — | 0.3026 | 0.3140 |
 | PL | Hull City – Leeds United | 0:5 | 2:6 | — | 0.2239 | 0.2081 |
