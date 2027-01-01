@@ -634,7 +634,7 @@ def group_matches_into_rounds(events: list[dict]) -> list[dict]:
             clusters.append([m])
             continue
         prev_dt = parse_iso_dt(clusters[-1][-1].get("kickoff_utc"))
-        if dt and prev_dt and (dt - prev_dt).total_seconds() > 3.2 * 86400:
+        if dt and prev_dt and (dt - prev_dt).total_seconds() > 2.7 * 86400:
             clusters.append([m])
         else:
             clusters[-1].append(m)
@@ -710,7 +710,7 @@ def fetch_espn_league(espn_slug: str, now: datetime, season: int, history: dict)
             cursor = w_end + timedelta(days=1)
 
     seen_recent = {}
-    windows = [(-10, -3), (-2, 4), (5, 12), (13, 20), (21, 29)]
+    windows = [(-10, -3), (-2, 4), (5, 12), (13, 20), (21, 29), (30, 38)]
     for d_from, d_to in windows:
         d1 = (now + timedelta(days=d_from)).strftime("%Y%m%d")
         d2 = (now + timedelta(days=d_to)).strftime("%Y%m%d")
@@ -769,8 +769,8 @@ def fetch_espn_league(espn_slug: str, now: datetime, season: int, history: dict)
         })
 
     rounds = group_matches_into_rounds(display_events)
-    finished_rounds = [r for r in rounds if r["status"] == "finished"][-1:]
-    open_rounds = [r for r in rounds if r["status"] != "finished"][:3]
+    finished_rounds = [r for r in rounds if r["status"] == "finished"][-2:]
+    open_rounds = [r for r in rounds if r["status"] != "finished"][:4]
     selected_rounds = finished_rounds + open_rounds
     default_round = open_rounds[0] if open_rounds else (selected_rounds[0] if selected_rounds else None)
 
