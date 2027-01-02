@@ -738,7 +738,7 @@ function renderLeagueStrip() {
 function renderRoundStrip(lg, activeRound) {
   const wrap = document.getElementById("round-strip");
   const rounds = getLeagueRounds(lg);
-  if (rounds.length <= 1) {
+  if (!rounds.length) {
     wrap.innerHTML = "";
     return;
   }
