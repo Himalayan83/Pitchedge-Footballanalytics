@@ -1,6 +1,6 @@
 # PitchEdge Analytics v3.3 – Automatisches Lern- & Audit-Protokoll
 
-- **Letzter Lauf (UTC):** `2027-01-02T06:44:45Z`
+- **Letzter Lauf (UTC):** `2027-01-02T09:24:51Z`
 - **Ausgewertete Lock-In-Spiele:** `7` (neu: `0`)
 - **Brier Score Basis vs. Adaptiv:** `0.25112` vs. `0.25698`
 - **Torschützen-Audit:** `1/2` Treffer · Brier `0.37757` · Faktor `1.0`
