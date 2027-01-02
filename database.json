@@ -1,6 +1,6 @@
 {
   "schema_version": "3.3",
-  "generated_at": "2027-01-02T09:24:51Z",
+  "generated_at": "2027-01-02T09:45:49Z",
   "season": "2026/27",
   "learning_summary": {
     "total_audited": 7,
@@ -28040,15 +28040,2099 @@
       "id": "pl",
       "name": "Premier League",
       "source": "ESPN",
-      "current_round_label": "Kommende Runde (02.01.)",
+      "current_round_label": "Aktuelle Runde (29.12.)",
       "default_round_id": "espn_r_1",
       "rounds": [
         {
           "id": "espn_r_1",
           "round_no": 1,
-          "label": "Kommende Runde (02.01.)",
-          "status": "upcoming",
+          "label": "Aktuelle Runde (29.12.)",
+          "status": "live",
           "matches": [
+            {
+              "id": "espn_eng.1_401879190",
+              "espn_event_id": "401879190",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-29T19:30Z",
+              "home": "Hull City",
+              "away": "Leeds United",
+              "finished": true,
+              "ft_home": 0,
+              "ft_away": 5,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Dominic Calvert-Lewin",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "5'",
+                  "is_penalty": true,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "James Justin",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "37'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Nico Elvedi",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "40'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Anton Stach",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "80'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Anton Stach",
+                  "team": "Leeds United",
+                  "side": "away",
+                  "minute": "87'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": true,
+              "prediction_basis": {
+                "elo_home": 1723.6,
+                "elo_away": 1804.9,
+                "form_home": "N",
+                "form_away": "SS",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.2537,
+                  "draw": 0.2837,
+                  "away": 0.4625,
+                  "over25": 0.4781,
+                  "btts": 0.5261,
+                  "xg_home": 1.069,
+                  "xg_away": 1.518,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1356
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.1008
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0927
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.2123,
+                  "draw": 0.4484,
+                  "away": 0.3392,
+                  "xg_home": 0.47,
+                  "xg_away": 0.668,
+                  "over05": 0.6795
+                },
+                "scorers": {
+                  "home": [],
+                  "away": [
+                    {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.2659,
+                      "fair_odds": 3.76
+                    },
+                    {
+                      "name": "Anton Stach",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.2659,
+                      "fair_odds": 3.76
+                    },
+                    {
+                      "name": "James Justin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1018,
+                      "prob": 0.1431,
+                      "fair_odds": 6.99
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1723.6,
+                "elo_away": 1804.9,
+                "form_home": "N",
+                "form_away": "SS",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1861,
+                  "draw": 0.2575,
+                  "away": 0.5564,
+                  "over25": 0.5077,
+                  "btts": 0.5172,
+                  "xg_home": 0.939,
+                  "xg_away": 1.767,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1231
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.1059
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.1043
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1711,
+                  "draw": 0.4286,
+                  "away": 0.4003,
+                  "xg_home": 0.413,
+                  "xg_away": 0.778,
+                  "over05": 0.6961
+                },
+                "scorers": {
+                  "home": [],
+                  "away": [
+                    {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.3023,
+                      "fair_odds": 3.31
+                    },
+                    {
+                      "name": "Anton Stach",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.3023,
+                      "fair_odds": 3.31
+                    },
+                    {
+                      "name": "James Justin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1018,
+                      "prob": 0.1647,
+                      "fair_odds": 6.07
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879186",
+              "espn_event_id": "401879186",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-29T19:30Z",
+              "home": "Tottenham Hotspur",
+              "away": "Brighton & Hove Albion",
+              "finished": true,
+              "ft_home": 1,
+              "ft_away": 1,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Omar Marmoush",
+                  "team": "Tottenham Hotspur",
+                  "side": "home",
+                  "minute": "4'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Charalambos Kostoulas",
+                  "team": "Brighton & Hove Albion",
+                  "side": "away",
+                  "minute": "33'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": true,
+              "prediction_basis": {
+                "elo_home": 1715.6,
+                "elo_away": 1852.1,
+                "form_home": "U",
+                "form_away": "U",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1744,
+                  "draw": 0.2642,
+                  "away": 0.5614,
+                  "over25": 0.4682,
+                  "btts": 0.4806,
+                  "xg_home": 0.852,
+                  "xg_away": 1.696,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1255
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.1203
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.1126
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1601,
+                  "draw": 0.4412,
+                  "away": 0.3987,
+                  "xg_home": 0.375,
+                  "xg_away": 0.746,
+                  "over05": 0.674
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Omar Marmoush",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2471,
+                      "fair_odds": 4.05
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Charalambos Kostoulas",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.4319,
+                      "fair_odds": 2.32
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1715.6,
+                "elo_away": 1852.1,
+                "form_home": "U",
+                "form_away": "U",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1693,
+                  "draw": 0.2685,
+                  "away": 0.5622,
+                  "over25": 0.447,
+                  "btts": 0.4615,
+                  "xg_home": 0.81,
+                  "xg_away": 1.655,
+                  "top_scores": [
+                    {
+                      "score": "0:1",
+                      "prob": 0.1282
+                    },
+                    {
+                      "score": "1:1",
+                      "prob": 0.1265
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.1165
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.155,
+                  "draw": 0.4484,
+                  "away": 0.3966,
+                  "xg_home": 0.356,
+                  "xg_away": 0.728,
+                  "over05": 0.6618
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Omar Marmoush",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2365,
+                      "fair_odds": 4.23
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Charalambos Kostoulas",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.4241,
+                      "fair_odds": 2.36
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879192",
+              "espn_event_id": "401879192",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-29T20:15Z",
+              "home": "Everton",
+              "away": "Manchester City",
+              "finished": true,
+              "ft_home": 0,
+              "ft_away": 0,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": true,
+              "prediction_basis": {
+                "elo_home": 1645.0,
+                "elo_away": 1829.8,
+                "form_home": "UN",
+                "form_away": "U",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1617,
+                  "draw": 0.2246,
+                  "away": 0.6137,
+                  "over25": 0.596,
+                  "btts": 0.5641,
+                  "xg_home": 0.999,
+                  "xg_away": 2.09,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1057
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.0996
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0995
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1608,
+                  "draw": 0.3921,
+                  "away": 0.4471,
+                  "xg_home": 0.44,
+                  "xg_away": 0.92,
+                  "over05": 0.7433
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Charly Alcaraz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2833,
+                      "fair_odds": 3.53
+                    }
+                  ],
+                  "away": []
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1645.0,
+                "elo_away": 1829.8,
+                "form_home": "UN",
+                "form_away": "U",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1495,
+                  "draw": 0.2306,
+                  "away": 0.62,
+                  "over25": 0.5515,
+                  "btts": 0.5212,
+                  "xg_home": 0.893,
+                  "xg_away": 1.998,
+                  "top_scores": [
+                    {
+                      "score": "0:2",
+                      "prob": 0.111
+                    },
+                    {
+                      "score": "1:1",
+                      "prob": 0.11
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.1002
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.149,
+                  "draw": 0.4047,
+                  "away": 0.4463,
+                  "xg_home": 0.393,
+                  "xg_away": 0.879,
+                  "over05": 0.7197
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Charly Alcaraz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2573,
+                      "fair_odds": 3.89
+                    }
+                  ],
+                  "away": []
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401878730",
+              "espn_event_id": "401878730",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-30T19:30Z",
+              "home": "Coventry City",
+              "away": "Brentford",
+              "finished": true,
+              "ft_home": 1,
+              "ft_away": 3,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 1,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Jaidon Anthony",
+                  "team": "Brentford",
+                  "side": "away",
+                  "minute": "5'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Jack Rudoni",
+                  "team": "Coventry City",
+                  "side": "home",
+                  "minute": "27'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Igor Thiago",
+                  "team": "Brentford",
+                  "side": "away",
+                  "minute": "45'",
+                  "is_penalty": true,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Fábio Carvalho",
+                  "team": "Brentford",
+                  "side": "away",
+                  "minute": "87'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": false,
+              "prediction_basis": {
+                "elo_home": 1599.8,
+                "elo_away": 1786.2,
+                "form_home": "NN",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1113,
+                  "draw": 0.1841,
+                  "away": 0.7046,
+                  "over25": 0.6536,
+                  "btts": 0.5547,
+                  "xg_home": 0.91,
+                  "xg_away": 2.463,
+                  "top_scores": [
+                    {
+                      "score": "0:2",
+                      "prob": 0.1044
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.095
+                    },
+                    {
+                      "score": "0:3",
+                      "prob": 0.0858
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1272,
+                  "draw": 0.3565,
+                  "away": 0.5163,
+                  "xg_home": 0.4,
+                  "xg_away": 1.084,
+                  "over05": 0.7733
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Ephron Mason-Clark",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.2124,
+                      "fair_odds": 4.71
+                    },
+                    {
+                      "name": "Jack Rudoni",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.2124,
+                      "fair_odds": 4.71
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Jaidon Anthony",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4006,
+                      "fair_odds": 2.5
+                    },
+                    {
+                      "name": "Igor Thiago",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4006,
+                      "fair_odds": 2.5
+                    },
+                    {
+                      "name": "Fábio Carvalho",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4006,
+                      "fair_odds": 2.5
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1599.8,
+                "elo_away": 1786.2,
+                "form_home": "NN",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.0803,
+                  "draw": 0.1526,
+                  "away": 0.7672,
+                  "over25": 0.6961,
+                  "btts": 0.5385,
+                  "xg_home": 0.838,
+                  "xg_away": 2.769,
+                  "top_scores": [
+                    {
+                      "score": "0:2",
+                      "prob": 0.1048
+                    },
+                    {
+                      "score": "0:3",
+                      "prob": 0.0968
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0878
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1041,
+                  "draw": 0.3272,
+                  "away": 0.5688,
+                  "xg_home": 0.369,
+                  "xg_away": 1.218,
+                  "over05": 0.7955
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Ephron Mason-Clark",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.1974,
+                      "fair_odds": 5.07
+                    },
+                    {
+                      "name": "Jack Rudoni",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.1974,
+                      "fair_odds": 5.07
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Jaidon Anthony",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4375,
+                      "fair_odds": 2.29
+                    },
+                    {
+                      "name": "Igor Thiago",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4375,
+                      "fair_odds": 2.29
+                    },
+                    {
+                      "name": "Fábio Carvalho",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4375,
+                      "fair_odds": 2.29
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879193",
+              "espn_event_id": "401879193",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-30T19:30Z",
+              "home": "Crystal Palace",
+              "away": "AFC Bournemouth",
+              "finished": true,
+              "ft_home": 0,
+              "ft_away": 2,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "David Brooks",
+                  "team": "AFC Bournemouth",
+                  "side": "away",
+                  "minute": "72'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Justin Kluivert",
+                  "team": "AFC Bournemouth",
+                  "side": "away",
+                  "minute": "90'+2'",
+                  "is_penalty": true,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": false,
+              "prediction_basis": {
+                "elo_home": 1582.6,
+                "elo_away": 1731.7,
+                "form_home": "UN",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1984,
+                  "draw": 0.2299,
+                  "away": 0.5716,
+                  "over25": 0.6294,
+                  "btts": 0.6135,
+                  "xg_home": 1.17,
+                  "xg_away": 2.078,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.105
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0983
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.084
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1884,
+                  "draw": 0.3884,
+                  "away": 0.4232,
+                  "xg_home": 0.515,
+                  "xg_away": 0.914,
+                  "over05": 0.7605
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Axel Disasi",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.3228,
+                      "fair_odds": 3.1
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "David Brooks",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.4204,
+                      "fair_odds": 2.38
+                    },
+                    {
+                      "name": "Justin Kluivert",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.4204,
+                      "fair_odds": 2.38
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1582.6,
+                "elo_away": 1731.7,
+                "form_home": "UN",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1752,
+                  "draw": 0.2397,
+                  "away": 0.585,
+                  "over25": 0.559,
+                  "btts": 0.5473,
+                  "xg_home": 0.984,
+                  "xg_away": 1.94,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1139
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.1012
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0996
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1676,
+                  "draw": 0.4081,
+                  "away": 0.4244,
+                  "xg_home": 0.433,
+                  "xg_away": 0.853,
+                  "over05": 0.7236
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Axel Disasi",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2795,
+                      "fair_odds": 3.58
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "David Brooks",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.399,
+                      "fair_odds": 2.51
+                    },
+                    {
+                      "name": "Justin Kluivert",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.399,
+                      "fair_odds": 2.51
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879191",
+              "espn_event_id": "401879191",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-30T19:30Z",
+              "home": "Fulham",
+              "away": "Arsenal",
+              "finished": true,
+              "ft_home": 1,
+              "ft_away": 2,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Calvin Bassey",
+                  "team": "Fulham",
+                  "side": "home",
+                  "minute": "12'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Piero Hincapié",
+                  "team": "Arsenal",
+                  "side": "away",
+                  "minute": "20'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Christos Tzolis",
+                  "team": "Arsenal",
+                  "side": "away",
+                  "minute": "41'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": false,
+              "prediction_basis": {
+                "elo_home": 1594.3,
+                "elo_away": 1885.2,
+                "form_home": "N",
+                "form_away": "US",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.0721,
+                  "draw": 0.1623,
+                  "away": 0.7656,
+                  "over25": 0.6221,
+                  "btts": 0.4644,
+                  "xg_home": 0.686,
+                  "xg_away": 2.532,
+                  "top_scores": [
+                    {
+                      "score": "0:2",
+                      "prob": 0.1289
+                    },
+                    {
+                      "score": "0:3",
+                      "prob": 0.1088
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.0942
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.0928,
+                  "draw": 0.3487,
+                  "away": 0.5584,
+                  "xg_home": 0.302,
+                  "xg_away": 1.114,
+                  "over05": 0.7573
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Calvin Bassey",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2044,
+                      "fair_odds": 4.89
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Kai Havertz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4091,
+                      "fair_odds": 2.44
+                    },
+                    {
+                      "name": "Piero Hincapié",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4091,
+                      "fair_odds": 2.44
+                    },
+                    {
+                      "name": "Christos Tzolis",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.4091,
+                      "fair_odds": 2.44
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1594.3,
+                "elo_away": 1885.2,
+                "form_home": "N",
+                "form_away": "US",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.0751,
+                  "draw": 0.1708,
+                  "away": 0.7541,
+                  "over25": 0.5974,
+                  "btts": 0.4528,
+                  "xg_home": 0.669,
+                  "xg_away": 2.431,
+                  "top_scores": [
+                    {
+                      "score": "0:2",
+                      "prob": 0.1336
+                    },
+                    {
+                      "score": "0:3",
+                      "prob": 0.1083
+                    },
+                    {
+                      "score": "0:1",
+                      "prob": 0.1018
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.0942,
+                  "draw": 0.3594,
+                  "away": 0.5464,
+                  "xg_home": 0.294,
+                  "xg_away": 1.07,
+                  "over05": 0.7444
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Calvin Bassey",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.1998,
+                      "fair_odds": 5.0
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Kai Havertz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.3966,
+                      "fair_odds": 2.52
+                    },
+                    {
+                      "name": "Piero Hincapié",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.3966,
+                      "fair_odds": 2.52
+                    },
+                    {
+                      "name": "Christos Tzolis",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2078,
+                      "prob": 0.3966,
+                      "fair_odds": 2.52
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879188",
+              "espn_event_id": "401879188",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-30T19:30Z",
+              "home": "Manchester United",
+              "away": "Sunderland",
+              "finished": true,
+              "ft_home": 2,
+              "ft_away": 0,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Marcus Rashford",
+                  "team": "Manchester United",
+                  "side": "home",
+                  "minute": "2'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Bruno Fernandes",
+                  "team": "Manchester United",
+                  "side": "home",
+                  "minute": "67'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": false,
+              "prediction_basis": {
+                "elo_home": 1633.5,
+                "elo_away": 1631.2,
+                "form_home": "SS",
+                "form_away": "N",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.4497,
+                  "draw": 0.266,
+                  "away": 0.2844,
+                  "over25": 0.563,
+                  "btts": 0.5972,
+                  "xg_home": 1.657,
+                  "xg_away": 1.282,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1248
+                    },
+                    {
+                      "score": "2:1",
+                      "prob": 0.0932
+                    },
+                    {
+                      "score": "1:0",
+                      "prob": 0.0753
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.3402,
+                  "draw": 0.421,
+                  "away": 0.2388,
+                  "xg_home": 0.729,
+                  "xg_away": 0.564,
+                  "over05": 0.7256
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Marcus Rashford",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.3439,
+                      "prob": 0.4345,
+                      "fair_odds": 2.3
+                    },
+                    {
+                      "name": "Youri Tielemans",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.172,
+                      "prob": 0.248,
+                      "fair_odds": 4.03
+                    },
+                    {
+                      "name": "Bruno Fernandes",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.172,
+                      "prob": 0.248,
+                      "fair_odds": 4.03
+                    }
+                  ],
+                  "away": []
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1633.5,
+                "elo_away": 1631.2,
+                "form_home": "SS",
+                "form_away": "N",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.5205,
+                  "draw": 0.2595,
+                  "away": 0.22,
+                  "over25": 0.5392,
+                  "btts": 0.5585,
+                  "xg_home": 1.759,
+                  "xg_away": 1.079,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1234
+                    },
+                    {
+                      "score": "2:1",
+                      "prob": 0.0978
+                    },
+                    {
+                      "score": "1:0",
+                      "prob": 0.0908
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.3814,
+                  "draw": 0.4227,
+                  "away": 0.1959,
+                  "xg_home": 0.774,
+                  "xg_away": 0.475,
+                  "over05": 0.7132
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Marcus Rashford",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.3439,
+                      "prob": 0.4538,
+                      "fair_odds": 2.2
+                    },
+                    {
+                      "name": "Youri Tielemans",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.172,
+                      "prob": 0.261,
+                      "fair_odds": 3.83
+                    },
+                    {
+                      "name": "Bruno Fernandes",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.172,
+                      "prob": 0.261,
+                      "fair_odds": 3.83
+                    }
+                  ],
+                  "away": []
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879187",
+              "espn_event_id": "401879187",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-30T19:30Z",
+              "home": "Newcastle United",
+              "away": "Nottingham Forest",
+              "finished": true,
+              "ft_home": 2,
+              "ft_away": 2,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 1,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Harvey Barnes",
+                  "team": "Newcastle United",
+                  "side": "home",
+                  "minute": "10'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Harvey Barnes",
+                  "team": "Newcastle United",
+                  "side": "home",
+                  "minute": "20'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Liam Delap",
+                  "team": "Nottingham Forest",
+                  "side": "away",
+                  "minute": "49'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Morgan Gibbs-White",
+                  "team": "Nottingham Forest",
+                  "side": "away",
+                  "minute": "62'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": false,
+              "prediction_basis": {
+                "elo_home": 1736.3,
+                "elo_away": 1659.0,
+                "form_home": "U",
+                "form_away": "NU",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.5628,
+                  "draw": 0.2444,
+                  "away": 0.1929,
+                  "over25": 0.5658,
+                  "btts": 0.5637,
+                  "xg_home": 1.907,
+                  "xg_away": 1.046,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1156
+                    },
+                    {
+                      "score": "2:1",
+                      "prob": 0.0993
+                    },
+                    {
+                      "score": "2:0",
+                      "prob": 0.095
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.4109,
+                  "draw": 0.4091,
+                  "away": 0.18,
+                  "xg_home": 0.839,
+                  "xg_away": 0.46,
+                  "over05": 0.7272
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Harvey Barnes",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.52,
+                      "prob": 0.629,
+                      "fair_odds": 1.59
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Liam Delap",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.2401,
+                      "fair_odds": 4.16
+                    },
+                    {
+                      "name": "Morgan Gibbs-White",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.2401,
+                      "fair_odds": 4.16
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1736.3,
+                "elo_away": 1659.0,
+                "form_home": "U",
+                "form_away": "NU",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.5819,
+                  "draw": 0.2352,
+                  "away": 0.1829,
+                  "over25": 0.5877,
+                  "btts": 0.5734,
+                  "xg_home": 1.999,
+                  "xg_away": 1.052,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1105
+                    },
+                    {
+                      "score": "2:1",
+                      "prob": 0.0996
+                    },
+                    {
+                      "score": "2:0",
+                      "prob": 0.0947
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.4255,
+                  "draw": 0.3996,
+                  "away": 0.1748,
+                  "xg_home": 0.88,
+                  "xg_away": 0.463,
+                  "over05": 0.7389
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Harvey Barnes",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.52,
+                      "prob": 0.6464,
+                      "fair_odds": 1.55
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Liam Delap",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.2412,
+                      "fair_odds": 4.15
+                    },
+                    {
+                      "name": "Morgan Gibbs-White",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.2412,
+                      "fair_odds": 4.15
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879194",
+              "espn_event_id": "401879194",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-30T20:15Z",
+              "home": "Aston Villa",
+              "away": "Liverpool",
+              "finished": true,
+              "ft_home": 2,
+              "ft_away": 5,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 1,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Pau Torres",
+                  "team": "Aston Villa",
+                  "side": "home",
+                  "minute": "21'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "John McGinn",
+                  "team": "Aston Villa",
+                  "side": "home",
+                  "minute": "26'",
+                  "is_penalty": true,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Trey Nyoni",
+                  "team": "Liverpool",
+                  "side": "away",
+                  "minute": "45'+8'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Alexis Mac Allister",
+                  "team": "Liverpool",
+                  "side": "away",
+                  "minute": "62'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Federico Chiesa",
+                  "team": "Liverpool",
+                  "side": "away",
+                  "minute": "71'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Lewis Koumas",
+                  "team": "Liverpool",
+                  "side": "away",
+                  "minute": "87'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Florian Wirtz",
+                  "team": "Liverpool",
+                  "side": "away",
+                  "minute": "89'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": false,
+              "prediction_basis": {
+                "elo_home": 1757.1,
+                "elo_away": 1809.1,
+                "form_home": "N",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.3316,
+                  "draw": 0.2599,
+                  "away": 0.4086,
+                  "over25": 0.6049,
+                  "btts": 0.6354,
+                  "xg_home": 1.475,
+                  "xg_away": 1.654,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1186
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0883
+                    },
+                    {
+                      "score": "2:1",
+                      "prob": 0.0788
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.2717,
+                  "draw": 0.4094,
+                  "away": 0.319,
+                  "xg_home": 0.649,
+                  "xg_away": 0.728,
+                  "over05": 0.7477
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Pau Torres",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.321,
+                      "fair_odds": 3.11
+                    },
+                    {
+                      "name": "John McGinn",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.321,
+                      "fair_odds": 3.11
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Trey Nyoni",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2154,
+                      "fair_odds": 4.64
+                    },
+                    {
+                      "name": "Alexis Mac Allister",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2154,
+                      "fair_odds": 4.64
+                    },
+                    {
+                      "name": "Federico Chiesa",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2154,
+                      "fair_odds": 4.64
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1757.1,
+                "elo_away": 1809.1,
+                "form_home": "N",
+                "form_away": "S",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.3051,
+                  "draw": 0.252,
+                  "away": 0.4429,
+                  "over25": 0.6285,
+                  "btts": 0.6495,
+                  "xg_home": 1.458,
+                  "xg_away": 1.784,
+                  "top_scores": [
+                    {
+                      "score": "1:1",
+                      "prob": 0.1129
+                    },
+                    {
+                      "score": "1:2",
+                      "prob": 0.0908
+                    },
+                    {
+                      "score": "2:1",
+                      "prob": 0.0742
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.2572,
+                  "draw": 0.4005,
+                  "away": 0.3423,
+                  "xg_home": 0.641,
+                  "xg_away": 0.785,
+                  "over05": 0.7597
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Pau Torres",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.318,
+                      "fair_odds": 3.15
+                    },
+                    {
+                      "name": "John McGinn",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.2625,
+                      "prob": 0.318,
+                      "fair_odds": 3.15
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Trey Nyoni",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2303,
+                      "fair_odds": 4.34
+                    },
+                    {
+                      "name": "Alexis Mac Allister",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2303,
+                      "fair_odds": 4.34
+                    },
+                    {
+                      "name": "Federico Chiesa",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1467,
+                      "prob": 0.2303,
+                      "fair_odds": 4.34
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879189",
+              "espn_event_id": "401879189",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2026-12-30T20:15Z",
+              "home": "Ipswich Town",
+              "away": "Chelsea",
+              "finished": true,
+              "ft_home": 0,
+              "ft_away": 4,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Moisés Caicedo",
+                  "team": "Chelsea",
+                  "side": "away",
+                  "minute": "37'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Moisés Caicedo",
+                  "team": "Chelsea",
+                  "side": "away",
+                  "minute": "50'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Morgan Rogers",
+                  "team": "Chelsea",
+                  "side": "away",
+                  "minute": "78'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "João Pedro",
+                  "team": "Chelsea",
+                  "side": "away",
+                  "minute": "83'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": false,
+              "prediction_basis": {
+                "elo_home": 1575.6,
+                "elo_away": 1769.8,
+                "form_home": "N",
+                "form_away": "SS",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.1369,
+                  "draw": 0.1828,
+                  "away": 0.6803,
+                  "over25": 0.7192,
+                  "btts": 0.6349,
+                  "xg_home": 1.132,
+                  "xg_away": 2.605,
+                  "top_scores": [
+                    {
+                      "score": "1:2",
+                      "prob": 0.092
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.0813
+                    },
+                    {
+                      "score": "1:3",
+                      "prob": 0.0799
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1509,
+                  "draw": 0.3431,
+                  "away": 0.506,
+                  "xg_home": 0.498,
+                  "xg_away": 1.146,
+                  "over05": 0.8068
+                },
+                "scorers": {
+                  "home": [],
+                  "away": [
+                    {
+                      "name": "João Pedro",
+                      "season_goals": 4,
+                      "recent5_goals": 4,
+                      "share": 0.4536,
+                      "prob": 0.6932,
+                      "fair_odds": 1.44
+                    },
+                    {
+                      "name": "Moisés Caicedo",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2268,
+                      "prob": 0.4461,
+                      "fair_odds": 2.24
+                    },
+                    {
+                      "name": "Morgan Rogers",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1134,
+                      "prob": 0.2558,
+                      "fair_odds": 3.91
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1575.6,
+                "elo_away": 1769.8,
+                "form_home": "N",
+                "form_away": "SS",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.0773,
+                  "draw": 0.1392,
+                  "away": 0.7835,
+                  "over25": 0.7462,
+                  "btts": 0.5743,
+                  "xg_home": 0.912,
+                  "xg_away": 3.003,
+                  "top_scores": [
+                    {
+                      "score": "0:3",
+                      "prob": 0.0911
+                    },
+                    {
+                      "score": "0:2",
+                      "prob": 0.091
+                    },
+                    {
+                      "score": "1:3",
+                      "prob": 0.0831
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.1042,
+                  "draw": 0.3078,
+                  "away": 0.588,
+                  "xg_home": 0.401,
+                  "xg_away": 1.321,
+                  "over05": 0.8213
+                },
+                "scorers": {
+                  "home": [],
+                  "away": [
+                    {
+                      "name": "João Pedro",
+                      "season_goals": 4,
+                      "recent5_goals": 4,
+                      "share": 0.4536,
+                      "prob": 0.7439,
+                      "fair_odds": 1.34
+                    },
+                    {
+                      "name": "Moisés Caicedo",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2268,
+                      "prob": 0.494,
+                      "fair_odds": 2.02
+                    },
+                    {
+                      "name": "Morgan Rogers",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1134,
+                      "prob": 0.2886,
+                      "fair_odds": 3.46
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "espn_eng.1_401879182",
+              "espn_event_id": "401879182",
+              "espn_slug": "eng.1",
+              "round": null,
+              "kickoff_utc": "2027-01-01T20:00Z",
+              "home": "Leeds United",
+              "away": "Everton",
+              "finished": true,
+              "ft_home": 3,
+              "ft_away": 1,
+              "ht_home": null,
+              "ht_away": null,
+              "red_cards_home": 0,
+              "red_cards_away": 0,
+              "goals": [
+                {
+                  "scorer": "Noah Okafor",
+                  "team": "Leeds United",
+                  "side": "home",
+                  "minute": "9'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Sean Longstaff",
+                  "team": "Leeds United",
+                  "side": "home",
+                  "minute": "24'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Dominic Calvert-Lewin",
+                  "team": "Leeds United",
+                  "side": "home",
+                  "minute": "45'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                },
+                {
+                  "scorer": "Charly Alcaraz",
+                  "team": "Everton",
+                  "side": "away",
+                  "minute": "80'",
+                  "is_penalty": false,
+                  "is_own_goal": false
+                }
+              ],
+              "source": "ESPN",
+              "delta_home_pct": 0.0,
+              "locked": true,
+              "prediction_basis": {
+                "elo_home": 1804.9,
+                "elo_away": 1645.0,
+                "form_home": "SS",
+                "form_away": "UN",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.7221,
+                  "draw": 0.1889,
+                  "away": 0.089,
+                  "over25": 0.5694,
+                  "btts": 0.4586,
+                  "xg_home": 2.276,
+                  "xg_away": 0.696,
+                  "top_scores": [
+                    {
+                      "score": "2:0",
+                      "prob": 0.133
+                    },
+                    {
+                      "score": "1:0",
+                      "prob": 0.1079
+                    },
+                    {
+                      "score": "3:0",
+                      "prob": 0.1009
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.5189,
+                  "draw": 0.3768,
+                  "away": 0.1043,
+                  "xg_home": 1.002,
+                  "xg_away": 0.306,
+                  "over05": 0.7296
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.371,
+                      "fair_odds": 2.7
+                    },
+                    {
+                      "name": "Anton Stach",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.371,
+                      "fair_odds": 2.7
+                    },
+                    {
+                      "name": "James Justin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1018,
+                      "prob": 0.2068,
+                      "fair_odds": 4.83
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Charly Alcaraz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.2069,
+                      "fair_odds": 4.83
+                    }
+                  ]
+                }
+              },
+              "prediction_adaptive": {
+                "elo_home": 1804.9,
+                "elo_away": 1645.0,
+                "form_home": "SS",
+                "form_away": "UN",
+                "fatigue_home": false,
+                "fatigue_away": false,
+                "ft": {
+                  "home": 0.7187,
+                  "draw": 0.193,
+                  "away": 0.0882,
+                  "over25": 0.5506,
+                  "btts": 0.4437,
+                  "xg_home": 2.22,
+                  "xg_away": 0.669,
+                  "top_scores": [
+                    {
+                      "score": "2:0",
+                      "prob": 0.1374
+                    },
+                    {
+                      "score": "1:0",
+                      "prob": 0.1147
+                    },
+                    {
+                      "score": "3:0",
+                      "prob": 0.1017
+                    }
+                  ]
+                },
+                "ht": {
+                  "home": 0.514,
+                  "draw": 0.3835,
+                  "away": 0.1025,
+                  "xg_home": 0.977,
+                  "xg_away": 0.294,
+                  "over05": 0.7194
+                },
+                "scorers": {
+                  "home": [
+                    {
+                      "name": "Dominic Calvert-Lewin",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.3638,
+                      "fair_odds": 2.75
+                    },
+                    {
+                      "name": "Anton Stach",
+                      "season_goals": 2,
+                      "recent5_goals": 2,
+                      "share": 0.2037,
+                      "prob": 0.3638,
+                      "fair_odds": 2.75
+                    },
+                    {
+                      "name": "James Justin",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.1018,
+                      "prob": 0.2023,
+                      "fair_odds": 4.94
+                    }
+                  ],
+                  "away": [
+                    {
+                      "name": "Charly Alcaraz",
+                      "season_goals": 1,
+                      "recent5_goals": 1,
+                      "share": 0.3333,
+                      "prob": 0.1998,
+                      "fair_odds": 5.0
+                    }
+                  ]
+                }
+              }
+            },
             {
               "id": "espn_eng.1_401878728",
               "espn_event_id": "401878728",
@@ -29664,6 +31748,2090 @@
         }
       ],
       "matches": [
+        {
+          "id": "espn_eng.1_401879190",
+          "espn_event_id": "401879190",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-29T19:30Z",
+          "home": "Hull City",
+          "away": "Leeds United",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 5,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Dominic Calvert-Lewin",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "5'",
+              "is_penalty": true,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "James Justin",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "37'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Nico Elvedi",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "40'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Anton Stach",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "80'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Anton Stach",
+              "team": "Leeds United",
+              "side": "away",
+              "minute": "87'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": true,
+          "prediction_basis": {
+            "elo_home": 1723.6,
+            "elo_away": 1804.9,
+            "form_home": "N",
+            "form_away": "SS",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.2537,
+              "draw": 0.2837,
+              "away": 0.4625,
+              "over25": 0.4781,
+              "btts": 0.5261,
+              "xg_home": 1.069,
+              "xg_away": 1.518,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1356
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.1008
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0927
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2123,
+              "draw": 0.4484,
+              "away": 0.3392,
+              "xg_home": 0.47,
+              "xg_away": 0.668,
+              "over05": 0.6795
+            },
+            "scorers": {
+              "home": [],
+              "away": [
+                {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.2659,
+                  "fair_odds": 3.76
+                },
+                {
+                  "name": "Anton Stach",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.2659,
+                  "fair_odds": 3.76
+                },
+                {
+                  "name": "James Justin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1018,
+                  "prob": 0.1431,
+                  "fair_odds": 6.99
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1723.6,
+            "elo_away": 1804.9,
+            "form_home": "N",
+            "form_away": "SS",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1861,
+              "draw": 0.2575,
+              "away": 0.5564,
+              "over25": 0.5077,
+              "btts": 0.5172,
+              "xg_home": 0.939,
+              "xg_away": 1.767,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1231
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.1059
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.1043
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1711,
+              "draw": 0.4286,
+              "away": 0.4003,
+              "xg_home": 0.413,
+              "xg_away": 0.778,
+              "over05": 0.6961
+            },
+            "scorers": {
+              "home": [],
+              "away": [
+                {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.3023,
+                  "fair_odds": 3.31
+                },
+                {
+                  "name": "Anton Stach",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.3023,
+                  "fair_odds": 3.31
+                },
+                {
+                  "name": "James Justin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1018,
+                  "prob": 0.1647,
+                  "fair_odds": 6.07
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879186",
+          "espn_event_id": "401879186",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-29T19:30Z",
+          "home": "Tottenham Hotspur",
+          "away": "Brighton & Hove Albion",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 1,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Omar Marmoush",
+              "team": "Tottenham Hotspur",
+              "side": "home",
+              "minute": "4'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Charalambos Kostoulas",
+              "team": "Brighton & Hove Albion",
+              "side": "away",
+              "minute": "33'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": true,
+          "prediction_basis": {
+            "elo_home": 1715.6,
+            "elo_away": 1852.1,
+            "form_home": "U",
+            "form_away": "U",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1744,
+              "draw": 0.2642,
+              "away": 0.5614,
+              "over25": 0.4682,
+              "btts": 0.4806,
+              "xg_home": 0.852,
+              "xg_away": 1.696,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1255
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.1203
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.1126
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1601,
+              "draw": 0.4412,
+              "away": 0.3987,
+              "xg_home": 0.375,
+              "xg_away": 0.746,
+              "over05": 0.674
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Omar Marmoush",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2471,
+                  "fair_odds": 4.05
+                }
+              ],
+              "away": [
+                {
+                  "name": "Charalambos Kostoulas",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.4319,
+                  "fair_odds": 2.32
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1715.6,
+            "elo_away": 1852.1,
+            "form_home": "U",
+            "form_away": "U",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1693,
+              "draw": 0.2685,
+              "away": 0.5622,
+              "over25": 0.447,
+              "btts": 0.4615,
+              "xg_home": 0.81,
+              "xg_away": 1.655,
+              "top_scores": [
+                {
+                  "score": "0:1",
+                  "prob": 0.1282
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.1265
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.1165
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.155,
+              "draw": 0.4484,
+              "away": 0.3966,
+              "xg_home": 0.356,
+              "xg_away": 0.728,
+              "over05": 0.6618
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Omar Marmoush",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2365,
+                  "fair_odds": 4.23
+                }
+              ],
+              "away": [
+                {
+                  "name": "Charalambos Kostoulas",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.4241,
+                  "fair_odds": 2.36
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879192",
+          "espn_event_id": "401879192",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-29T20:15Z",
+          "home": "Everton",
+          "away": "Manchester City",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 0,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": true,
+          "prediction_basis": {
+            "elo_home": 1645.0,
+            "elo_away": 1829.8,
+            "form_home": "UN",
+            "form_away": "U",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1617,
+              "draw": 0.2246,
+              "away": 0.6137,
+              "over25": 0.596,
+              "btts": 0.5641,
+              "xg_home": 0.999,
+              "xg_away": 2.09,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1057
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.0996
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0995
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1608,
+              "draw": 0.3921,
+              "away": 0.4471,
+              "xg_home": 0.44,
+              "xg_away": 0.92,
+              "over05": 0.7433
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Charly Alcaraz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2833,
+                  "fair_odds": 3.53
+                }
+              ],
+              "away": []
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1645.0,
+            "elo_away": 1829.8,
+            "form_home": "UN",
+            "form_away": "U",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1495,
+              "draw": 0.2306,
+              "away": 0.62,
+              "over25": 0.5515,
+              "btts": 0.5212,
+              "xg_home": 0.893,
+              "xg_away": 1.998,
+              "top_scores": [
+                {
+                  "score": "0:2",
+                  "prob": 0.111
+                },
+                {
+                  "score": "1:1",
+                  "prob": 0.11
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.1002
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.149,
+              "draw": 0.4047,
+              "away": 0.4463,
+              "xg_home": 0.393,
+              "xg_away": 0.879,
+              "over05": 0.7197
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Charly Alcaraz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2573,
+                  "fair_odds": 3.89
+                }
+              ],
+              "away": []
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401878730",
+          "espn_event_id": "401878730",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-30T19:30Z",
+          "home": "Coventry City",
+          "away": "Brentford",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 3,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 1,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Jaidon Anthony",
+              "team": "Brentford",
+              "side": "away",
+              "minute": "5'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Jack Rudoni",
+              "team": "Coventry City",
+              "side": "home",
+              "minute": "27'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Igor Thiago",
+              "team": "Brentford",
+              "side": "away",
+              "minute": "45'",
+              "is_penalty": true,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Fábio Carvalho",
+              "team": "Brentford",
+              "side": "away",
+              "minute": "87'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1599.8,
+            "elo_away": 1786.2,
+            "form_home": "NN",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1113,
+              "draw": 0.1841,
+              "away": 0.7046,
+              "over25": 0.6536,
+              "btts": 0.5547,
+              "xg_home": 0.91,
+              "xg_away": 2.463,
+              "top_scores": [
+                {
+                  "score": "0:2",
+                  "prob": 0.1044
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.095
+                },
+                {
+                  "score": "0:3",
+                  "prob": 0.0858
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1272,
+              "draw": 0.3565,
+              "away": 0.5163,
+              "xg_home": 0.4,
+              "xg_away": 1.084,
+              "over05": 0.7733
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Ephron Mason-Clark",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.2124,
+                  "fair_odds": 4.71
+                },
+                {
+                  "name": "Jack Rudoni",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.2124,
+                  "fair_odds": 4.71
+                }
+              ],
+              "away": [
+                {
+                  "name": "Jaidon Anthony",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4006,
+                  "fair_odds": 2.5
+                },
+                {
+                  "name": "Igor Thiago",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4006,
+                  "fair_odds": 2.5
+                },
+                {
+                  "name": "Fábio Carvalho",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4006,
+                  "fair_odds": 2.5
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1599.8,
+            "elo_away": 1786.2,
+            "form_home": "NN",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.0803,
+              "draw": 0.1526,
+              "away": 0.7672,
+              "over25": 0.6961,
+              "btts": 0.5385,
+              "xg_home": 0.838,
+              "xg_away": 2.769,
+              "top_scores": [
+                {
+                  "score": "0:2",
+                  "prob": 0.1048
+                },
+                {
+                  "score": "0:3",
+                  "prob": 0.0968
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0878
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1041,
+              "draw": 0.3272,
+              "away": 0.5688,
+              "xg_home": 0.369,
+              "xg_away": 1.218,
+              "over05": 0.7955
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Ephron Mason-Clark",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.1974,
+                  "fair_odds": 5.07
+                },
+                {
+                  "name": "Jack Rudoni",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.1974,
+                  "fair_odds": 5.07
+                }
+              ],
+              "away": [
+                {
+                  "name": "Jaidon Anthony",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4375,
+                  "fair_odds": 2.29
+                },
+                {
+                  "name": "Igor Thiago",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4375,
+                  "fair_odds": 2.29
+                },
+                {
+                  "name": "Fábio Carvalho",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4375,
+                  "fair_odds": 2.29
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879193",
+          "espn_event_id": "401879193",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-30T19:30Z",
+          "home": "Crystal Palace",
+          "away": "AFC Bournemouth",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 2,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "David Brooks",
+              "team": "AFC Bournemouth",
+              "side": "away",
+              "minute": "72'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Justin Kluivert",
+              "team": "AFC Bournemouth",
+              "side": "away",
+              "minute": "90'+2'",
+              "is_penalty": true,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1582.6,
+            "elo_away": 1731.7,
+            "form_home": "UN",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1984,
+              "draw": 0.2299,
+              "away": 0.5716,
+              "over25": 0.6294,
+              "btts": 0.6135,
+              "xg_home": 1.17,
+              "xg_away": 2.078,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.105
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0983
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.084
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1884,
+              "draw": 0.3884,
+              "away": 0.4232,
+              "xg_home": 0.515,
+              "xg_away": 0.914,
+              "over05": 0.7605
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Axel Disasi",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.3228,
+                  "fair_odds": 3.1
+                }
+              ],
+              "away": [
+                {
+                  "name": "David Brooks",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.4204,
+                  "fair_odds": 2.38
+                },
+                {
+                  "name": "Justin Kluivert",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.4204,
+                  "fair_odds": 2.38
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1582.6,
+            "elo_away": 1731.7,
+            "form_home": "UN",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1752,
+              "draw": 0.2397,
+              "away": 0.585,
+              "over25": 0.559,
+              "btts": 0.5473,
+              "xg_home": 0.984,
+              "xg_away": 1.94,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1139
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.1012
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0996
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1676,
+              "draw": 0.4081,
+              "away": 0.4244,
+              "xg_home": 0.433,
+              "xg_away": 0.853,
+              "over05": 0.7236
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Axel Disasi",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2795,
+                  "fair_odds": 3.58
+                }
+              ],
+              "away": [
+                {
+                  "name": "David Brooks",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.399,
+                  "fair_odds": 2.51
+                },
+                {
+                  "name": "Justin Kluivert",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.399,
+                  "fair_odds": 2.51
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879191",
+          "espn_event_id": "401879191",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-30T19:30Z",
+          "home": "Fulham",
+          "away": "Arsenal",
+          "finished": true,
+          "ft_home": 1,
+          "ft_away": 2,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Calvin Bassey",
+              "team": "Fulham",
+              "side": "home",
+              "minute": "12'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Piero Hincapié",
+              "team": "Arsenal",
+              "side": "away",
+              "minute": "20'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Christos Tzolis",
+              "team": "Arsenal",
+              "side": "away",
+              "minute": "41'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1594.3,
+            "elo_away": 1885.2,
+            "form_home": "N",
+            "form_away": "US",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.0721,
+              "draw": 0.1623,
+              "away": 0.7656,
+              "over25": 0.6221,
+              "btts": 0.4644,
+              "xg_home": 0.686,
+              "xg_away": 2.532,
+              "top_scores": [
+                {
+                  "score": "0:2",
+                  "prob": 0.1289
+                },
+                {
+                  "score": "0:3",
+                  "prob": 0.1088
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.0942
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.0928,
+              "draw": 0.3487,
+              "away": 0.5584,
+              "xg_home": 0.302,
+              "xg_away": 1.114,
+              "over05": 0.7573
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Calvin Bassey",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2044,
+                  "fair_odds": 4.89
+                }
+              ],
+              "away": [
+                {
+                  "name": "Kai Havertz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4091,
+                  "fair_odds": 2.44
+                },
+                {
+                  "name": "Piero Hincapié",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4091,
+                  "fair_odds": 2.44
+                },
+                {
+                  "name": "Christos Tzolis",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.4091,
+                  "fair_odds": 2.44
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1594.3,
+            "elo_away": 1885.2,
+            "form_home": "N",
+            "form_away": "US",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.0751,
+              "draw": 0.1708,
+              "away": 0.7541,
+              "over25": 0.5974,
+              "btts": 0.4528,
+              "xg_home": 0.669,
+              "xg_away": 2.431,
+              "top_scores": [
+                {
+                  "score": "0:2",
+                  "prob": 0.1336
+                },
+                {
+                  "score": "0:3",
+                  "prob": 0.1083
+                },
+                {
+                  "score": "0:1",
+                  "prob": 0.1018
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.0942,
+              "draw": 0.3594,
+              "away": 0.5464,
+              "xg_home": 0.294,
+              "xg_away": 1.07,
+              "over05": 0.7444
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Calvin Bassey",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.1998,
+                  "fair_odds": 5.0
+                }
+              ],
+              "away": [
+                {
+                  "name": "Kai Havertz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.3966,
+                  "fair_odds": 2.52
+                },
+                {
+                  "name": "Piero Hincapié",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.3966,
+                  "fair_odds": 2.52
+                },
+                {
+                  "name": "Christos Tzolis",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2078,
+                  "prob": 0.3966,
+                  "fair_odds": 2.52
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879188",
+          "espn_event_id": "401879188",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-30T19:30Z",
+          "home": "Manchester United",
+          "away": "Sunderland",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 0,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Marcus Rashford",
+              "team": "Manchester United",
+              "side": "home",
+              "minute": "2'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Bruno Fernandes",
+              "team": "Manchester United",
+              "side": "home",
+              "minute": "67'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1633.5,
+            "elo_away": 1631.2,
+            "form_home": "SS",
+            "form_away": "N",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.4497,
+              "draw": 0.266,
+              "away": 0.2844,
+              "over25": 0.563,
+              "btts": 0.5972,
+              "xg_home": 1.657,
+              "xg_away": 1.282,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1248
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0932
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.0753
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3402,
+              "draw": 0.421,
+              "away": 0.2388,
+              "xg_home": 0.729,
+              "xg_away": 0.564,
+              "over05": 0.7256
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Marcus Rashford",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.3439,
+                  "prob": 0.4345,
+                  "fair_odds": 2.3
+                },
+                {
+                  "name": "Youri Tielemans",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.172,
+                  "prob": 0.248,
+                  "fair_odds": 4.03
+                },
+                {
+                  "name": "Bruno Fernandes",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.172,
+                  "prob": 0.248,
+                  "fair_odds": 4.03
+                }
+              ],
+              "away": []
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1633.5,
+            "elo_away": 1631.2,
+            "form_home": "SS",
+            "form_away": "N",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5205,
+              "draw": 0.2595,
+              "away": 0.22,
+              "over25": 0.5392,
+              "btts": 0.5585,
+              "xg_home": 1.759,
+              "xg_away": 1.079,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1234
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0978
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.0908
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.3814,
+              "draw": 0.4227,
+              "away": 0.1959,
+              "xg_home": 0.774,
+              "xg_away": 0.475,
+              "over05": 0.7132
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Marcus Rashford",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.3439,
+                  "prob": 0.4538,
+                  "fair_odds": 2.2
+                },
+                {
+                  "name": "Youri Tielemans",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.172,
+                  "prob": 0.261,
+                  "fair_odds": 3.83
+                },
+                {
+                  "name": "Bruno Fernandes",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.172,
+                  "prob": 0.261,
+                  "fair_odds": 3.83
+                }
+              ],
+              "away": []
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879187",
+          "espn_event_id": "401879187",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-30T19:30Z",
+          "home": "Newcastle United",
+          "away": "Nottingham Forest",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 2,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 1,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Harvey Barnes",
+              "team": "Newcastle United",
+              "side": "home",
+              "minute": "10'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Harvey Barnes",
+              "team": "Newcastle United",
+              "side": "home",
+              "minute": "20'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Liam Delap",
+              "team": "Nottingham Forest",
+              "side": "away",
+              "minute": "49'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Morgan Gibbs-White",
+              "team": "Nottingham Forest",
+              "side": "away",
+              "minute": "62'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1736.3,
+            "elo_away": 1659.0,
+            "form_home": "U",
+            "form_away": "NU",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5628,
+              "draw": 0.2444,
+              "away": 0.1929,
+              "over25": 0.5658,
+              "btts": 0.5637,
+              "xg_home": 1.907,
+              "xg_away": 1.046,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1156
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0993
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.095
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4109,
+              "draw": 0.4091,
+              "away": 0.18,
+              "xg_home": 0.839,
+              "xg_away": 0.46,
+              "over05": 0.7272
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Harvey Barnes",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.52,
+                  "prob": 0.629,
+                  "fair_odds": 1.59
+                }
+              ],
+              "away": [
+                {
+                  "name": "Liam Delap",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.2401,
+                  "fair_odds": 4.16
+                },
+                {
+                  "name": "Morgan Gibbs-White",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.2401,
+                  "fair_odds": 4.16
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1736.3,
+            "elo_away": 1659.0,
+            "form_home": "U",
+            "form_away": "NU",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.5819,
+              "draw": 0.2352,
+              "away": 0.1829,
+              "over25": 0.5877,
+              "btts": 0.5734,
+              "xg_home": 1.999,
+              "xg_away": 1.052,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1105
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0996
+                },
+                {
+                  "score": "2:0",
+                  "prob": 0.0947
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.4255,
+              "draw": 0.3996,
+              "away": 0.1748,
+              "xg_home": 0.88,
+              "xg_away": 0.463,
+              "over05": 0.7389
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Harvey Barnes",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.52,
+                  "prob": 0.6464,
+                  "fair_odds": 1.55
+                }
+              ],
+              "away": [
+                {
+                  "name": "Liam Delap",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.2412,
+                  "fair_odds": 4.15
+                },
+                {
+                  "name": "Morgan Gibbs-White",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.2412,
+                  "fair_odds": 4.15
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879194",
+          "espn_event_id": "401879194",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-30T20:15Z",
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "finished": true,
+          "ft_home": 2,
+          "ft_away": 5,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 1,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Pau Torres",
+              "team": "Aston Villa",
+              "side": "home",
+              "minute": "21'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "John McGinn",
+              "team": "Aston Villa",
+              "side": "home",
+              "minute": "26'",
+              "is_penalty": true,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Trey Nyoni",
+              "team": "Liverpool",
+              "side": "away",
+              "minute": "45'+8'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Alexis Mac Allister",
+              "team": "Liverpool",
+              "side": "away",
+              "minute": "62'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Federico Chiesa",
+              "team": "Liverpool",
+              "side": "away",
+              "minute": "71'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Lewis Koumas",
+              "team": "Liverpool",
+              "side": "away",
+              "minute": "87'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Florian Wirtz",
+              "team": "Liverpool",
+              "side": "away",
+              "minute": "89'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1757.1,
+            "elo_away": 1809.1,
+            "form_home": "N",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3316,
+              "draw": 0.2599,
+              "away": 0.4086,
+              "over25": 0.6049,
+              "btts": 0.6354,
+              "xg_home": 1.475,
+              "xg_away": 1.654,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1186
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0883
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0788
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2717,
+              "draw": 0.4094,
+              "away": 0.319,
+              "xg_home": 0.649,
+              "xg_away": 0.728,
+              "over05": 0.7477
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Pau Torres",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.321,
+                  "fair_odds": 3.11
+                },
+                {
+                  "name": "John McGinn",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.321,
+                  "fair_odds": 3.11
+                }
+              ],
+              "away": [
+                {
+                  "name": "Trey Nyoni",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2154,
+                  "fair_odds": 4.64
+                },
+                {
+                  "name": "Alexis Mac Allister",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2154,
+                  "fair_odds": 4.64
+                },
+                {
+                  "name": "Federico Chiesa",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2154,
+                  "fair_odds": 4.64
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1757.1,
+            "elo_away": 1809.1,
+            "form_home": "N",
+            "form_away": "S",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.3051,
+              "draw": 0.252,
+              "away": 0.4429,
+              "over25": 0.6285,
+              "btts": 0.6495,
+              "xg_home": 1.458,
+              "xg_away": 1.784,
+              "top_scores": [
+                {
+                  "score": "1:1",
+                  "prob": 0.1129
+                },
+                {
+                  "score": "1:2",
+                  "prob": 0.0908
+                },
+                {
+                  "score": "2:1",
+                  "prob": 0.0742
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.2572,
+              "draw": 0.4005,
+              "away": 0.3423,
+              "xg_home": 0.641,
+              "xg_away": 0.785,
+              "over05": 0.7597
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Pau Torres",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.318,
+                  "fair_odds": 3.15
+                },
+                {
+                  "name": "John McGinn",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.2625,
+                  "prob": 0.318,
+                  "fair_odds": 3.15
+                }
+              ],
+              "away": [
+                {
+                  "name": "Trey Nyoni",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2303,
+                  "fair_odds": 4.34
+                },
+                {
+                  "name": "Alexis Mac Allister",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2303,
+                  "fair_odds": 4.34
+                },
+                {
+                  "name": "Federico Chiesa",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1467,
+                  "prob": 0.2303,
+                  "fair_odds": 4.34
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879189",
+          "espn_event_id": "401879189",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2026-12-30T20:15Z",
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "finished": true,
+          "ft_home": 0,
+          "ft_away": 4,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Moisés Caicedo",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "37'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Moisés Caicedo",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "50'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Morgan Rogers",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "78'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "João Pedro",
+              "team": "Chelsea",
+              "side": "away",
+              "minute": "83'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": false,
+          "prediction_basis": {
+            "elo_home": 1575.6,
+            "elo_away": 1769.8,
+            "form_home": "N",
+            "form_away": "SS",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.1369,
+              "draw": 0.1828,
+              "away": 0.6803,
+              "over25": 0.7192,
+              "btts": 0.6349,
+              "xg_home": 1.132,
+              "xg_away": 2.605,
+              "top_scores": [
+                {
+                  "score": "1:2",
+                  "prob": 0.092
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.0813
+                },
+                {
+                  "score": "1:3",
+                  "prob": 0.0799
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1509,
+              "draw": 0.3431,
+              "away": 0.506,
+              "xg_home": 0.498,
+              "xg_away": 1.146,
+              "over05": 0.8068
+            },
+            "scorers": {
+              "home": [],
+              "away": [
+                {
+                  "name": "João Pedro",
+                  "season_goals": 4,
+                  "recent5_goals": 4,
+                  "share": 0.4536,
+                  "prob": 0.6932,
+                  "fair_odds": 1.44
+                },
+                {
+                  "name": "Moisés Caicedo",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2268,
+                  "prob": 0.4461,
+                  "fair_odds": 2.24
+                },
+                {
+                  "name": "Morgan Rogers",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1134,
+                  "prob": 0.2558,
+                  "fair_odds": 3.91
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1575.6,
+            "elo_away": 1769.8,
+            "form_home": "N",
+            "form_away": "SS",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.0773,
+              "draw": 0.1392,
+              "away": 0.7835,
+              "over25": 0.7462,
+              "btts": 0.5743,
+              "xg_home": 0.912,
+              "xg_away": 3.003,
+              "top_scores": [
+                {
+                  "score": "0:3",
+                  "prob": 0.0911
+                },
+                {
+                  "score": "0:2",
+                  "prob": 0.091
+                },
+                {
+                  "score": "1:3",
+                  "prob": 0.0831
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.1042,
+              "draw": 0.3078,
+              "away": 0.588,
+              "xg_home": 0.401,
+              "xg_away": 1.321,
+              "over05": 0.8213
+            },
+            "scorers": {
+              "home": [],
+              "away": [
+                {
+                  "name": "João Pedro",
+                  "season_goals": 4,
+                  "recent5_goals": 4,
+                  "share": 0.4536,
+                  "prob": 0.7439,
+                  "fair_odds": 1.34
+                },
+                {
+                  "name": "Moisés Caicedo",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2268,
+                  "prob": 0.494,
+                  "fair_odds": 2.02
+                },
+                {
+                  "name": "Morgan Rogers",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1134,
+                  "prob": 0.2886,
+                  "fair_odds": 3.46
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "espn_eng.1_401879182",
+          "espn_event_id": "401879182",
+          "espn_slug": "eng.1",
+          "round": null,
+          "kickoff_utc": "2027-01-01T20:00Z",
+          "home": "Leeds United",
+          "away": "Everton",
+          "finished": true,
+          "ft_home": 3,
+          "ft_away": 1,
+          "ht_home": null,
+          "ht_away": null,
+          "red_cards_home": 0,
+          "red_cards_away": 0,
+          "goals": [
+            {
+              "scorer": "Noah Okafor",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "9'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Sean Longstaff",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "24'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Dominic Calvert-Lewin",
+              "team": "Leeds United",
+              "side": "home",
+              "minute": "45'",
+              "is_penalty": false,
+              "is_own_goal": false
+            },
+            {
+              "scorer": "Charly Alcaraz",
+              "team": "Everton",
+              "side": "away",
+              "minute": "80'",
+              "is_penalty": false,
+              "is_own_goal": false
+            }
+          ],
+          "source": "ESPN",
+          "delta_home_pct": 0.0,
+          "locked": true,
+          "prediction_basis": {
+            "elo_home": 1804.9,
+            "elo_away": 1645.0,
+            "form_home": "SS",
+            "form_away": "UN",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.7221,
+              "draw": 0.1889,
+              "away": 0.089,
+              "over25": 0.5694,
+              "btts": 0.4586,
+              "xg_home": 2.276,
+              "xg_away": 0.696,
+              "top_scores": [
+                {
+                  "score": "2:0",
+                  "prob": 0.133
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.1079
+                },
+                {
+                  "score": "3:0",
+                  "prob": 0.1009
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.5189,
+              "draw": 0.3768,
+              "away": 0.1043,
+              "xg_home": 1.002,
+              "xg_away": 0.306,
+              "over05": 0.7296
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.371,
+                  "fair_odds": 2.7
+                },
+                {
+                  "name": "Anton Stach",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.371,
+                  "fair_odds": 2.7
+                },
+                {
+                  "name": "James Justin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1018,
+                  "prob": 0.2068,
+                  "fair_odds": 4.83
+                }
+              ],
+              "away": [
+                {
+                  "name": "Charly Alcaraz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.2069,
+                  "fair_odds": 4.83
+                }
+              ]
+            }
+          },
+          "prediction_adaptive": {
+            "elo_home": 1804.9,
+            "elo_away": 1645.0,
+            "form_home": "SS",
+            "form_away": "UN",
+            "fatigue_home": false,
+            "fatigue_away": false,
+            "ft": {
+              "home": 0.7187,
+              "draw": 0.193,
+              "away": 0.0882,
+              "over25": 0.5506,
+              "btts": 0.4437,
+              "xg_home": 2.22,
+              "xg_away": 0.669,
+              "top_scores": [
+                {
+                  "score": "2:0",
+                  "prob": 0.1374
+                },
+                {
+                  "score": "1:0",
+                  "prob": 0.1147
+                },
+                {
+                  "score": "3:0",
+                  "prob": 0.1017
+                }
+              ]
+            },
+            "ht": {
+              "home": 0.514,
+              "draw": 0.3835,
+              "away": 0.1025,
+              "xg_home": 0.977,
+              "xg_away": 0.294,
+              "over05": 0.7194
+            },
+            "scorers": {
+              "home": [
+                {
+                  "name": "Dominic Calvert-Lewin",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.3638,
+                  "fair_odds": 2.75
+                },
+                {
+                  "name": "Anton Stach",
+                  "season_goals": 2,
+                  "recent5_goals": 2,
+                  "share": 0.2037,
+                  "prob": 0.3638,
+                  "fair_odds": 2.75
+                },
+                {
+                  "name": "James Justin",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.1018,
+                  "prob": 0.2023,
+                  "fair_odds": 4.94
+                }
+              ],
+              "away": [
+                {
+                  "name": "Charly Alcaraz",
+                  "season_goals": 1,
+                  "recent5_goals": 1,
+                  "share": 0.3333,
+                  "prob": 0.1998,
+                  "fair_odds": 5.0
+                }
+              ]
+            }
+          }
+        },
         {
           "id": "espn_eng.1_401878728",
           "espn_event_id": "401878728",
