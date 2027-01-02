@@ -710,7 +710,20 @@ def fetch_espn_league(espn_slug: str, now: datetime, season: int, history: dict)
             cursor = w_end + timedelta(days=1)
 
     seen_recent = {}
-    windows = [(-10, -3), (-2, 4), (5, 12), (13, 20), (21, 29), (30, 38)]
+    # Tagweise Abfrage für den nahen Zeitraum (-3 bis +10 Tage), damit ESPN keine Folgetage abschneidet
+    for offset in range(-3, 11):
+        d_day = (now + timedelta(days=offset)).strftime("%Y%m%d")
+        events_raw = fetch_espn_scoreboard_events(espn_slug, d_day, d_day, timeout=12)
+        for ev in events_raw:
+            parsed = parse_espn_event(ev, espn_slug)
+            if not parsed:
+                continue
+            seen_recent[parsed["id"]] = parsed
+            if parsed["finished"]:
+                cached_map[parsed["id"]] = parsed
+
+    # Weitere Vorschaufenster für spätere Spieltage
+    windows = [(-10, -4), (11, 20), (21, 29), (30, 38)]
     for d_from, d_to in windows:
         d1 = (now + timedelta(days=d_from)).strftime("%Y%m%d")
         d2 = (now + timedelta(days=d_to)).strftime("%Y%m%d")
@@ -734,8 +747,10 @@ def fetch_espn_league(espn_slug: str, now: datetime, season: int, history: dict)
                 cached_map[parsed["id"]] = parsed
 
     cutoff_display = now - timedelta(days=4)
+    merged_recent = dict(cached_map)
+    merged_recent.update(seen_recent)
     display_events = [
-        m for m in seen_recent.values()
+        m for m in merged_recent.values()
         if (parse_iso_dt(m.get("kickoff_utc")) or now) >= cutoff_display
     ]
 
