@@ -1,17 +1,17 @@
 {
   "schema_version": "3.3",
-  "generated_at": "2027-01-01T23:14:19Z",
+  "generated_at": "2027-01-02T06:44:45Z",
   "season": "2026/27",
   "learning_summary": {
     "total_audited": 7,
-    "newly_audited": 1,
+    "newly_audited": 0,
     "basis_brier": 0.25112,
     "adaptive_brier": 0.25698,
     "scorer_audited": 2,
     "scorer_hits": 1,
     "scorer_brier": 0.37757,
     "scorer_calib": 1.0,
-    "note": "1 neue Spiele ausgewertet (gesamt: 7). 1x mit Torschuss-Daten angereichert."
+    "note": "0 neue Spiele ausgewertet (gesamt: 7)."
   },
   "audit_log": [
     {
